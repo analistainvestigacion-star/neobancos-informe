@@ -1,47 +1,64 @@
-## II. Las entidades
+## II. La vertical en cifras
 
-### Tamaño: activos y patrimonio
+<!-- analisis:entidades-sintesis -->
+En {{anio}}, los neobancos y las billeteras digitales vigilados por la SFC crecieron {{veces:activo:universo:sis_ec}} veces más rápido que los establecimientos de crédito, ganaron participación en el sistema y redujeron su pérdida agregada con una solvencia holgada. Es la foto de una vertical joven que ya pasó la etapa de arranque y entra en la de escala.
+<!-- /analisis -->
+
+### Tamaño y crecimiento
 <!-- analisis:tamano -->
-Las entidades del universo sumaron activos por {{v:activo:universo:informe:billones}} a {{corte}}, apenas {{part:activo:universo:sis_total:informe}} del sistema. Lo que las distingue es la velocidad: el saldo de activos {{verbo:activo:universo}} {{crec:activo:universo}} en el año, frente a {{crec:activo:sis_ec}} de los establecimientos de crédito.
+A {{mes:informe}}, las entidades de la vertical sumaban activos por {{v:activo:universo:informe:billones}}, frente a {{v:activo:universo:base:billones}} un año antes. El crecimiento fue de {{crec:activo:universo}}, mientras los establecimientos de crédito crecieron {{crec:activo:sis_ec}}.
 
-El crecimiento está concentrado. {{lider:activo:informe}} reúne {{conc:activo:informe:1}} de los activos del grupo y las tres entidades más grandes, {{conc:activo:informe:3}}. Por eso el desempeño agregado depende en buena medida de una sola entidad.
+Con ese ritmo, la vertical pasó de {{part:activo:universo:sis_total:base}} a {{part:activo:universo:sis_total:informe}} de los activos del sistema en un solo año. Es todavía una porción pequeña, pero es la que más rápido gana terreno: cada punto de participación representa clientes que eligieron un canal digital para manejar su dinero.
 
-Por licencia, las compañías de financiamiento digitales suman {{v:activo:grupo_cf:informe:billones}}, el banco digital {{v:activo:grupo_banco:informe:billones}} y las SEDPE {{v:activo:grupo_sedpe:informe:billones}}. Entre las entidades que ya operaban en {{base}}, la de mayor crecimiento fue {{mas_crec:activo}}.
-
-Después del corte llegaron nuevas licencias: Addi y Plata como compañías de financiamiento y Revolut como banco. Sus series empiezan cuando comienzan a reportar, por lo que no entran en las comparaciones anuales.
+El crecimiento es amplio. Las compañías de financiamiento digitales, que concentran el grueso del balance, crecieron {{crec:activo:grupo_cf}}; las SEDPE, especializadas en pagos y depósitos electrónicos, {{crec:activo:grupo_sedpe}}.
 <!-- /analisis -->
 
 ```grafico
-{"id": "activos", "tipo": "barras", "indicador": "activo", "fecha": "informe", "formato": "milm", "rotulo": "Activos", "titulo": "{{lider:activo:informe}} concentra {{conc:activo:informe:1}} de los activos del grupo"}
+{"id": "activos_crec", "tipo": "barras", "indicador": "activo", "crec": true, "formato": "pct", "entidades": ["universo", "grupo_cf", "grupo_sedpe", "sis_ec"], "rotulo": "Crecimiento anual de los activos, {{base}} a {{corte}}", "titulo": "Los activos de la vertical crecieron {{crec:activo:universo}}; los de los establecimientos de crédito, {{crec:activo:sis_ec}}"}
 ```
 
 ```grafico
-{"id": "activos_crec", "tipo": "barras", "indicador": "activo", "crec": true, "formato": "pct", "comparadores": ["sis_ec"], "rotulo": "Crecimiento anual de los activos", "titulo": "Los activos del grupo crecieron {{crec:activo:universo}}; los de los establecimientos de crédito, {{crec:activo:sis_ec}}", "nota": "Solo entidades con activos en ambos cortes. La línea punteada es el crecimiento de los establecimientos de crédito."}
+{"id": "activos_indice", "tipo": "lineas", "indicador": "activo", "indice": "2024-12-31", "entidades": ["universo", "sis_ec"], "rotulo": "Evolución de los activos desde {{base}}", "titulo": "La vertical mantiene un ritmo de crecimiento muy superior al del sistema", "nota": "Índice: el valor de cada serie en {{base}} es 100. Incluye las entidades que empezaron a reportar después de esa fecha."}
 ```
 
-```grafico
-{"id": "activos_part", "tipo": "lineas", "indicador": "activo", "part_de": "sis_total", "entidades": ["universo", "grupo_cf", "grupo_banco"], "formato": "pct", "escala_libre": true, "rotulo": "Participación en los activos del sistema", "titulo": "El grupo pasó de {{part:activo:universo:sis_total:base}} a {{part:activo:universo:sis_total:informe}} de los activos del sistema en un año"}
-```
+### Participación en el sistema financiero
+<!-- analisis:participacion -->
+La ganancia de participación se ve en todos los frentes del balance. En depósitos, la vertical pasó de {{part:depositos_total:universo:sis_total:base}} a {{part:depositos_total:universo:sis_total:informe}} del sistema; en tarjetas de crédito vigentes ya reúne {{part:tarjetas_credito:universo:sis_total:informe}} del total del país.
 
-### Rentabilidad y solidez
-<!-- analisis:solidez -->
-La expansión todavía no se traduce en utilidades para el grupo. En {{anio}} registró un resultado neto de {{v:utilidad:universo:informe:milm}}, equivalente a {{ratio:utilidad:patrimonio:universo:informe}} de su patrimonio. Los establecimientos de crédito obtuvieron {{ratio:utilidad:patrimonio:sis_ec:informe}}.
-
-Es el patrón de entidades en etapa de crecimiento, que invierten en adquirir clientes y en tecnología antes de alcanzar escala. Algunas ya reportan utilidades: tanto entidades de crédito con más trayectoria como negocios de pagos.
-
-La pérdida no compromete la solidez. La relación de solvencia total del universo fue {{v:solvencia:universo:informe:dec}} %, frente a {{v:solvencia:sis_ec:informe:dec}} % de los establecimientos de crédito y un mínimo regulatorio de nueve por ciento. El patrimonio conjunto llegó a {{v:patrimonio:universo:informe:billones}}.
+Ese contraste entre el peso en el balance y el peso en productos es propio de los modelos digitales: atienden a muchas personas con saldos moderados. Por eso su huella en el número de clientes y de cuentas es mayor que su huella en pesos.
 <!-- /analisis -->
 
 ```grafico
-{"id": "roe", "tipo": "barras", "ratio": ["utilidad", "patrimonio"], "fecha": "informe", "formato": "pct", "comparadores": ["sis_ec"], "incluir_ceros": true, "rotulo": "Resultado del año sobre patrimonio", "titulo": "El grupo cerró {{anio}} con un resultado de {{ratio:utilidad:patrimonio:universo:informe}} sobre su patrimonio", "nota": "Utilidad o pérdida acumulada del año sobre el patrimonio al cierre. La línea punteada corresponde a los establecimientos de crédito."}
+{"id": "participacion", "tipo": "lineas", "indicador": "activo", "part_de": "sis_total", "entidades": ["universo"], "formato": "pct", "escala_libre": true, "desde": "2024-01-31", "rotulo": "Participación de la vertical en los activos del sistema", "titulo": "La vertical llegó a {{part:activo:universo:sis_total:ultimo}} de los activos del sistema en {{fecha:activo}}", "nota": "Sistema: establecimientos de crédito y SEDPE."}
 ```
+
+### Patrimonio y solvencia
+<!-- analisis:solvencia -->
+El crecimiento se apoya en capital. El patrimonio conjunto de la vertical llegó a {{v:patrimonio:universo:informe:billones}} a {{mes:informe}}, y la relación de solvencia total de las entidades que la reportan fue {{v:solvencia:universo:informe:dec}} %, frente a {{v:solvencia:sis_ec:informe:dec}} % de los establecimientos de crédito.
+
+Ambas cifras están muy por encima del mínimo regulatorio. Las entidades digitales crecen con colchones de capital comparables a los de la banca tradicional, una señal de la disciplina con que se ha construido el segmento.
+<!-- /analisis -->
 
 ```grafico
-{"id": "solvencia", "tipo": "barras", "indicador": "solvencia", "fecha": "informe", "formato": "tasa", "unidad": "Relación de solvencia total (%)", "comparadores": ["sis_ec"], "rotulo": "Solvencia", "titulo": "La solvencia del grupo ({{v:solvencia:universo:informe:dec}} %) supera el mínimo regulatorio de nueve por ciento", "nota": "Las SEDPE no reportan relación de solvencia en este formato."}
+{"id": "solvencia", "tipo": "barras", "indicador": "solvencia", "fecha": "informe", "formato": "tasa", "unidad": "Relación de solvencia total (%)", "entidades": ["universo", "sis_ec"], "rotulo": "Relación de solvencia total", "titulo": "La solvencia de la vertical ({{v:solvencia:universo:informe:dec}} %) está a la par con la del sistema ({{v:solvencia:sis_ec:informe:dec}} %)", "nota": "Las SEDPE no reportan relación de solvencia en este formato."}
 ```
 
-### Fichas por entidad
+### El camino a la rentabilidad
+<!-- analisis:rentabilidad -->
+Construir una entidad financiera digital exige invertir primero en tecnología, en seguridad y en adquirir clientes, y recoger después. La vertical está en esa transición. Su resultado neto pasó de {{v:utilidad:universo:base:milm}} en {{mes:base}} a {{v:utilidad:universo:informe:milm}} en {{mes:informe}}: la pérdida se redujo en un año.
 
-```grafico
-{"tipo": "fichas"}
-```
+La tendencia continuó después del corte. A {{mes:utilidad}}, el resultado acumulado del año de la vertical fue {{v:utilidad:universo:ultimo:milm}}, mientras su patrimonio llegaba a {{v:patrimonio:universo:ultimo:billones}}.
+<!-- /analisis -->
+
+<!-- contexto:rentabilidad-contexto -->
+La experiencia internacional muestra que llegar a la rentabilidad toma tiempo. El Banco Central Europeo encontró que los bancos digitales gastan en tecnología 2,4 % de sus activos, frente a 1,3 % de la banca tradicional, y en mercadeo 0,9 % frente a 0,3 % (BCE, 2025). Son inversiones de etapa temprana que se diluyen a medida que crece la base de clientes.
+
+El Banco Central de Brasil, que sigue el segmento desde hace años, señala que el crédito es la vía hacia la rentabilidad de las entidades digitales, una vez construyen su base de clientes (Banco Central do Brasil, 2022). La trayectoria de la vertical colombiana, con pérdidas que se reducen y una cartera que se acelera, es coherente con esa secuencia.
+<!-- /contexto -->
+
+### Después del corte: nuevas licencias
+<!-- analisis:despues -->
+La vertical siguió creciendo después del corte del informe. En {{mes:activo}}, sus activos sumaban {{v:activo:universo:ultimo:billones}}, {{crec12:activo:universo}} más que un año antes, con {{n_ent:activo:ultimo}} entidades reportando información.
+
+Parte de ese impulso viene de las licencias otorgadas en 2025 y 2026, que suman un banco digital y nuevas compañías de financiamiento. Sus cifras entran en las series recientes, pero no en las comparaciones anuales de este informe.
+<!-- /analisis -->

@@ -16,14 +16,20 @@ universo o comparador sis_ec/sis_bancos/sis_cf/sis_sedpe; corte = informe | base
   {{part:indicador:ent:comparador:corte}} participación de ent en el comparador
   {{ratio:numerador:denominador:ent:corte}} cociente en porcentaje
   {{verbo:indicador:ent}}                "creció" o "se redujo"
-  {{lider:indicador:corte}}              entidad con el mayor valor
   {{n_ent:indicador:corte}}              número de entidades con dato
-  {{conc:indicador:corte:n}}             participación de las n entidades más grandes en el universo
-  {{rank:indicador:ent:corte}}           posición de la entidad en el universo
   {{crec_rel:indicador:ent:comparador}}  diferencia de crecimiento en puntos porcentuales
   {{veces:indicador:ent:comparador}}     cuántas veces creció ent frente al comparador
-  {{mas_crec:indicador}}                 entidad con mayor crecimiento anual
+  {{ratio_anual:num:den:ent:informe:fmt}}  cociente de las sumas del año (den puede ser "a+b")
+  {{crec12:indicador:ent}}               último dato frente al mismo mes del año anterior
+  {{mes:informe|base|indicador}}         mes en letras ("diciembre de 2025")
   {{nombre:ent}} {{corte}} {{base}} {{anio}} {{fecha:indicador}} {{csv}}
+
+Regla del gremio: el informe presenta la vertical en agregado. Los marcadores y las gráficas solo
+pueden usar universo, grupo_cf, grupo_sedpe y los comparadores del sistema (sis_*); nunca una entidad.
+
+Bloques de contexto (<!-- contexto:id --> ... <!-- /contexto -->): hechos externos (normas, Banco de
+la República, Reporte de Inclusión Financiera...). Pueden llevar cifras literales, pero cada párrafo
+con cifras debe citar su fuente entre paréntesis con el año, p. ej. "(Banco de la República, 2026)".
 """
 from __future__ import annotations
 
@@ -36,10 +42,12 @@ from .fuentes_jefe import RAIZ
 from .transform import PROC, Universo
 
 SECCIONES = RAIZ / "content" / "secciones"
-BLOQUE = re.compile(r"(<!-- analisis:(?P<id>[\w-]+) -->\n)(?P<texto>.*?)(\n<!-- /analisis -->)", re.S)
+BLOQUE = re.compile(r"(<!-- (?P<tipo>analisis|contexto):(?P<id>[\w-]+) -->\n)(?P<texto>.*?)(\n<!-- /(?P=tipo) -->)", re.S)
 MARCADOR = re.compile(r"\{\{([^}]+)\}\}")
 OPS = {"v", "crec", "crec_anual", "anual", "part", "ratio", "verbo", "fecha", "nombre", "corte", "base", "anio",
-       "lider", "n_ent", "csv", "conc", "rank", "crec_rel", "veces", "mas_crec"}
+       "n_ent", "csv", "crec_rel", "veces", "crec12", "mes", "ratio_anual"}
+AGREGADOS = re.compile(r"^(universo|grupo_cf|grupo_sedpe|sis_\w+)$")
+CITA = re.compile(r"\([^()]*\b(19|20)\d{2}\b[^()]*\)")
 PALABRAS_OK = {"informe", "base", "ultimo", "anual", "billones", "milm", "millones", "miles", "pct", "tasa",
                "entero", "pp", "dec"}
 
@@ -48,7 +56,7 @@ def leer_bloques() -> dict[str, dict]:
     out = {}
     for f in sorted(SECCIONES.glob("*.md")):
         for m in BLOQUE.finditer(f.read_text(encoding="utf-8")):
-            out[m["id"]] = {"archivo": f.name, "texto": m["texto"]}
+            out[m["id"]] = {"archivo": f.name, "texto": m["texto"], "tipo": m["tipo"]}
     return out
 
 
@@ -67,10 +75,18 @@ def tabla_cifras(u: Universo) -> pd.DataFrame:
     return pd.DataFrame(filas)
 
 
-def validar_texto(texto: str, indicadores: set[str], entidades: set[str]) -> list[str]:
+def validar_texto(texto: str, indicadores: set[str], entidades: set[str], tipo: str = "analisis") -> list[str]:
     errores = []
+    if tipo == "contexto":
+        for par in [p for p in re.split(r"\n\s*\n", texto) if p.strip()]:
+            sin_normas = re.sub(r"\b(Ley|Decreto|Circular Externa|Resolución( Externa)?)\s+[\d.]+\s+de\s+\d{4}\b", "", par)
+            if re.search(r"\d", re.sub(r"\b(19|20)\d{2}\b", "", MARCADOR.sub("", sin_normas))) and not CITA.search(par):
+                errores.append(f"párrafo de contexto con cifras sin fuente citada: «{' '.join(par.split()[:6])}…»")
+        texto_cifras = ""
+    else:
+        texto_cifras = texto
     # Se permiten años de hechos pasados y números de normas (no cambian con los datos).
-    estatico = re.sub(r"\b(Ley|Decreto|Circular Externa|Resolución)\s+\d+\s+de\s+\d{4}\b", "", MARCADOR.sub("", texto))
+    estatico = re.sub(r"\b(Ley|Decreto|Circular Externa|Resolución)\s+\d+\s+de\s+\d{4}\b", "", MARCADOR.sub("", texto_cifras))
     estatico = re.sub(r"\b(19|20)\d{2}\b", "", estatico)
     estatico = re.sub(r"\bformatos?\s+\d+(?:\s*,\s*\d+)*(?:\s+y\s+\d+)?", "", estatico)  # formatos de la SFC
     estatico = re.sub(r"(?m)^\s*\d+\.\s", "", estatico)  # numeración de listas
@@ -85,7 +101,10 @@ def validar_texto(texto: str, indicadores: set[str], entidades: set[str]) -> lis
         if p[0] not in OPS:
             errores.append(f"marcador desconocido {{{{{expr}}}}}")
             continue
-        for x in p[1:]:
+        for x in [y for z in p[1:] for y in z.split("+")]:
+            if x in entidades and not AGREGADOS.match(x):
+                errores.append(f"cifra de una entidad '{x}' en {{{{{expr}}}}} (solo agregados)")
+                continue
             if x in indicadores or x in entidades or x in PALABRAS_OK or re.fullmatch(r"\d{4}(-\d{2})?|\d{1,2}", x):
                 continue
             errores.append(f"referencia inexistente '{x}' en {{{{{expr}}}}}")
@@ -97,7 +116,7 @@ def validar_texto(texto: str, indicadores: set[str], entidades: set[str]) -> lis
 MAX_PALABRAS_PARRAFO = 120     # objetivo 40-90
 MAX_CIFRAS_PARRAFO = 4
 MAX_PALABRAS_ORACION = 40      # objetivo <= 35
-OPS_CIFRA = {"v", "crec", "crec_anual", "anual", "part", "ratio", "conc", "crec_rel", "veces"}
+OPS_CIFRA = {"v", "crec", "crec_anual", "anual", "part", "ratio", "crec_rel", "veces", "crec12", "ratio_anual"}
 GENERICAS = ("evidencia la diversidad", "consolidándose como", "consolidandose como", "juega un papel",
              "cabe resaltar", "es importante destacar")
 
@@ -133,17 +152,59 @@ def validar_graficas(indicadores: set[str], entidades: set[str]) -> list[str]:
     for f in sorted(SECCIONES.glob("*.md")):
         for cuerpo in re.findall(r"```grafico\s*\n(.*?)```", f.read_text(encoding="utf-8"), re.S):
             spec = json.loads(cuerpo)
-            if spec.get("tipo") in ("tabla_entidades", "fichas"):
+            if spec.get("tipo") == "fichas":
+                errores.append(f"{f.name}: las fichas por entidad no se publican")
                 continue
+            if spec.get("tipo") in ("tabla_entidades", "universo"):
+                continue
+            ents = spec.get("entidades", []) + spec.get("comparadores", [])
+            if spec.get("tipo") in ("barras", "lineas", "apiladas") and not spec.get("entidades"):
+                errores.append(f"{f.name}: {spec.get('id')} debe listar las series agregadas en 'entidades'")
+            for x in ents:
+                if not AGREGADOS.match(x):
+                    errores.append(f"{f.name}: {spec.get('id')} usa la entidad '{x}' (solo agregados)")
             if not spec.get("titulo"):
                 errores.append(f"{f.name}: gráfica sin título ({spec.get('id')})")
-            for campo in ("titulo", "nota"):
+            for campo in ("titulo", "nota", "rotulo"):
                 for expr in MARCADOR.findall(spec.get(campo, "")):
                     p = expr.split(":")
                     malos = [x for x in p[1:] if not (x in indicadores or x in entidades or x in PALABRAS_OK
                                                       or re.fullmatch(r"\d{4}(-\d{2})?|\d{1,2}", x))]
                     if p[0] not in OPS or malos:
                         errores.append(f"{f.name}: marcador inválido en {campo} de {spec.get('id')}: {{{{{expr}}}}}")
+    return errores
+
+
+def validar_landing(indicadores: set[str], entidades: set[str]) -> list[str]:
+    """Marcadores del landing (content/landing.yaml): válidos y solo de agregados."""
+    import yaml
+    ruta = RAIZ / "content" / "landing.yaml"
+    if not ruta.exists():
+        return []
+    textos: list[str] = []
+
+    def recorrer(x):
+        if isinstance(x, str):
+            textos.append(x)
+        elif isinstance(x, dict):
+            for v in x.values():
+                recorrer(v)
+        elif isinstance(x, list):
+            for v in x:
+                recorrer(v)
+    recorrer(yaml.safe_load(ruta.read_text(encoding="utf-8")))
+    errores = []
+    for t in textos:
+        for expr in MARCADOR.findall(t):
+            p = expr.split(":")
+            for x in p[1:]:
+                if x in entidades and not AGREGADOS.match(x):
+                    errores.append(f"landing: cifra de una entidad en {{{{{expr}}}}}")
+                elif not (x in indicadores or x in entidades or x in PALABRAS_OK
+                          or re.fullmatch(r"\d{4}(-\d{2})?|\d{1,2}", x)):
+                    errores.append(f"landing: referencia inexistente '{x}' en {{{{{expr}}}}}")
+            if p[0] not in OPS:
+                errores.append(f"landing: marcador desconocido {{{{{expr}}}}}")
     return errores
 
 
@@ -163,11 +224,11 @@ def main(argv: list[str]) -> int:
     if cmd == "validar":
         malos = 0
         for k, v in leer_bloques().items():
-            errores = validar_texto(v["texto"], indicadores, entidades)
+            errores = validar_texto(v["texto"], indicadores, entidades, v["tipo"])
             if errores:
                 malos += 1
                 print(f"✗ {k} ({v['archivo']}): {'; '.join(errores)}")
-        for e in validar_graficas(indicadores, entidades):
+        for e in validar_graficas(indicadores, entidades) + validar_landing(indicadores, entidades):
             malos += 1
             print(f"✗ {e}")
         print("Textos OK" if not malos else f"{malos} problema(s)")

@@ -1,0 +1,90 @@
+# Landing del informe (estructura de los landings de informes de Colombia Fintech, modelo Cripto 2026).
+# Los textos admiten marcadores {{...}} (ver etl/textos.py); se resuelven con los datos de cada mes.
+# Regla del gremio: solo cifras de la vertical en agregado y del sistema; nunca por entidad.
+
+kicker: "Informe · Datos a {{mes:activo}}"
+titulo: "Fintech Snapshot 2025: Neobancos y Billeteras Digitales"
+subtitulo: "La banca digital colombiana, medida con cifras oficiales"
+lede: >-
+  Los neobancos y las billeteras digitales vigilados por la Superintendencia Financiera ya administran
+  {{v:activo:universo:informe:billones}} en activos y {{v:bm_cuentas:universo:informe:millones}} de depósitos
+  de bajo monto. Este informe mide su tamaño, a cuántas personas atienden, cómo captan y prestan, y qué aportan
+  a la inclusión financiera del país, con datos de la SFC y de Fogafín que se actualizan cada mes.
+specs:
+  - "7 capítulos"
+  - "Datos SFC y Fogafín"
+  - "Actualización mensual"
+  - "Descarga libre"
+botones:
+  principal: "Leer el informe"
+  secundario: "Ver qué incluye"
+portada:
+  kicker: "Fintech Snapshot 2025"
+  titulo: "Neobancos y Billeteras Digitales"
+  subtitulo: "Datos a {{mes:informe}}"
+  cifra: "{{crec:activo:universo}}"
+  texto: "crecieron los activos de la vertical en {{anio}}"
+
+cifras:
+  kicker: "{{mes:base}} a {{mes:informe}}"
+  titulo: "La banca digital crece más rápido que el sistema"
+  subtitulo: >-
+    Seis cifras del informe sobre el crecimiento de la vertical, el uso de sus cuentas y su aporte a la
+    inclusión financiera.
+  items:
+    - valor: "{{crec:activo:universo}}"
+      vs: "vs {{crec:activo:sis_ec}}"
+      texto: "crecieron los activos de los neobancos y billeteras digitales en {{anio}}, frente al ritmo de los establecimientos de crédito."
+      fuente: "SFC, CUIF ({{anio}})"
+    - valor: "{{v:bm_cuentas:universo:informe:millones}}"
+      texto: "de depósitos de bajo monto administra la vertical: {{part:bm_cuentas:universo:sis_total:informe}} de los del país."
+      fuente: "SFC, inclusión financiera ({{anio}})"
+    - valor: "{{ratio:bm_activos:bm_cuentas:universo:informe}}"
+      vs: "vs {{ratio:bm_activos:bm_cuentas:sis_ec:informe}}"
+      texto: "de esos depósitos de bajo monto están activos, muy por encima del promedio de los establecimientos de crédito."
+      fuente: "SFC, inclusión financiera ({{anio}})"
+    - valor: "{{v:clientes_ahorro:universo:informe:millones}}"
+      texto: "de clientes de ahorro tenía la vertical a {{mes:informe}}, {{crec:clientes_ahorro:universo}} más que un año antes."
+      fuente: "SFC, captaciones por rangos ({{anio}})"
+    - valor: "{{crec_anual:operaciones:universo}}"
+      texto: "crecieron las operaciones realizadas en los canales de la vertical en {{anio}}: {{anual:operaciones:universo:informe:millones}} en el año."
+      fuente: "SFC, formato 444 ({{anio}})"
+    - valor: "{{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}}"
+      vs: "vs {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:informe}}"
+      texto: "fue la cartera de consumo vencida de la vertical, por debajo de la de los establecimientos de crédito."
+      fuente: "SFC, distribución de cartera ({{anio}})"
+
+cita:
+  texto: "Las cuentas digitales no se abren para olvidarlas: se usan para pagar, transferir y ahorrar todos los días"
+  pie: "Lo que muestran los datos de uso, en una frase"
+
+contenido:
+  kicker: "Contenido"
+  titulo: "Qué encontrará en el informe"
+  subtitulo: "Siete capítulos que van del marco de licencias a la inclusión financiera y las recomendaciones del gremio."
+  capitulos:
+    - titulo: "Introducción y metodología"
+      texto: "Qué son los neobancos y las billeteras digitales, cómo se licencian en Colombia, qué entidades incluye el informe y cómo se miden."
+    - titulo: "La vertical en cifras"
+      texto: "Tamaño, crecimiento, participación en el sistema, patrimonio, solvencia y camino a la rentabilidad."
+    - titulo: "Clientes y cuentas"
+      texto: "Cuántas personas atiende la vertical, con qué productos y qué tanto usan sus cuentas."
+    - titulo: "Depósitos"
+      texto: "Ahorro, CDT y depósitos electrónicos: crecimiento, composición, saldos y tasas frente al sistema."
+    - titulo: "Crédito"
+      texto: "Cartera, calidad, desembolsos, tasas y tarjetas: cómo la vertical convierte depósitos en crédito."
+    - titulo: "Inclusión y uso"
+      texto: "Depósitos de bajo monto, titulares por sexo, transacciones, crédito para mujeres y canales."
+    - titulo: "Conclusiones y recomendaciones"
+      texto: "Los hallazgos principales y las propuestas del gremio para que la vertical siga creciendo."
+
+cierre:
+  titulo: "Descargue los datos del informe"
+  specs: "CSV · Actualización mensual · Sin registro"
+  texto: >-
+    Todas las cifras del informe, en agregado y con su fuente, se pueden descargar y reutilizar. Se
+    recalculan cada mes con los datos abiertos de la Superintendencia Financiera y de Fogafín.
+  boton: "Descargar los datos (CSV)"
+  cita: >-
+    Cita sugerida: Colombia Fintech (2026). <em>Fintech Snapshot 2025: Neobancos y Billeteras Digitales</em>.
+    Datos de la SFC y Fogafín actualizados a {{mes:activo}}.

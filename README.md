@@ -29,7 +29,9 @@ El paquete original descarga solo las 19 asociadas. El informe web compara al gr
 ## Editar el informe
 
 - **Universo:** `scripts/neobancos/entidades.csv` (el mismo de la automatización). Grupos y comparadores del sistema: `config/entidades.yaml`.
-- **Textos y gráficas:** `content/secciones/*.md`. Las cifras van como marcadores, por ejemplo `{{v:depositos_total:universo:informe:billones}}`; la lista completa está al inicio de `etl/textos.py`. Las gráficas son bloques ` ```grafico ` con un JSON.
+- **Textos y gráficas:** `content/secciones/*.md`. Las cifras van como marcadores, por ejemplo `{{v:depositos_total:universo:informe:billones}}`; la lista completa está al inicio de `etl/textos.py`. Las gráficas son bloques ` ```grafico ` con un JSON. Los bloques `<!-- contexto:id -->` llevan hechos externos con su fuente citada (normas, Banco de la República, Reporte de Inclusión Financiera); las fuentes de cada uno están en `CF/insumos-neobancos/investigacion-*.md` (fuera del repo).
+- **Landing:** `content/landing.yaml` (hero, seis cifras, cita, contenido y cierre con cita sugerida), con el diseño de los landings de informes del gremio (modelo Cripto 2026). Las tipografías "CF Wasa" y "CF Supply Mono" se usan si la página de WordPress las define (como la de Cripto); el repo no las incluye.
+- **Solo agregados:** el informe presenta la vertical en conjunto y la compara con el sistema. `etl/publish.py` publica solo el total del universo, los grupos de licencia con al menos tres entidades y los totales del sistema; `etl/textos.py validar` rechaza marcadores o gráficas con una entidad.
 - **Revisión mensual de los textos:** en Claude Code, desde la carpeta CF, `/actualizar-textos-neobancos`. `python -m etl.textos validar` verifica las reglas de la guía de estilo.
 - **Nombres de canales del formato 444:** `config/canales_444.yaml` (pendiente).
 

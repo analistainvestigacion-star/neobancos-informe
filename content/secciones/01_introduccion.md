@@ -1,51 +1,67 @@
 ## I. Introducción y metodología
 
-### En síntesis
 <!-- analisis:sintesis -->
-Los neobancos y las billeteras digitales vigiladas por la Superintendencia Financiera de Colombia (SFC) siguen siendo un segmento pequeño frente al sistema, pero crecen varias veces más rápido. Atienden a millones de personas, en buena parte con depósitos de bajo monto, y captan mucho más de lo que prestan.
+Los neobancos y las billeteras digitales se han convertido en una de las verticales más dinámicas del sistema financiero colombiano. Crecen varias veces más rápido que el sistema, atienden a millones de personas con cuentas que se usan todos los días y llevan el ahorro, los pagos y el crédito formal a quienes antes estaban por fuera.
 <!-- /analisis -->
 
 ```cifras
-[{"valor": "{{v:activo:universo:informe:billones}}", "texto": "activos a {{corte}} ({{n_ent:activo:informe}} entidades)"},
- {"valor": "{{crec:activo:universo}}", "texto": "crecimiento anual de los activos (establecimientos de crédito: {{crec:activo:sis_ec}})"},
- {"valor": "{{v:depositos_total:universo:informe:billones}}", "texto": "depósitos a {{corte}} ({{part:depositos_total:universo:sis_total:informe}} del sistema)"},
- {"valor": "{{v:bm_cuentas:universo:informe:millones}}", "texto": "depósitos de bajo monto a {{corte}} ({{ratio:bm_activos:bm_cuentas:universo:informe}} activos)"},
- {"valor": "{{ratio:cartera_bruta:depositos_total:universo:informe}}", "texto": "de los depósitos se presta (establecimientos de crédito: {{ratio:cartera_bruta:depositos_total:sis_ec:informe}})"}]
+[{"valor": "{{v:activo:universo:informe:billones}}", "texto": "en activos a {{mes:informe}}, {{crec:activo:universo}} más que un año antes", "fuente": "SFC, CUIF"},
+ {"valor": "{{v:depositos_total:universo:informe:billones}}", "texto": "en depósitos, {{part:depositos_total:universo:sis_total:informe}} del sistema", "fuente": "SFC, CUIF"},
+ {"valor": "{{v:bm_cuentas:universo:informe:millones}}", "texto": "de depósitos de bajo monto, {{ratio:bm_activos:bm_cuentas:universo:informe}} de ellos activos", "fuente": "SFC, inclusión financiera"},
+ {"valor": "{{v:tarjetas_credito:universo:informe:millones}}", "texto": "de tarjetas de crédito vigentes, {{part:tarjetas_credito:universo:sis_total:informe}} de las del país", "fuente": "SFC, tarjetas"}]
 ```
 
-### Objetivo y alcance
-<!-- analisis:intro -->
-Este informe mide el tamaño, el crecimiento y el aporte a la inclusión financiera de los neobancos y las billeteras digitales vigiladas por la SFC. Responde cuatro preguntas con cifras oficiales: qué tan grandes son frente al sistema, a cuántas personas atienden, cómo se fondean y cuánto prestan, y qué tan sana es su cartera.
+### Por qué este informe
+<!-- contexto:por-que -->
+Colombia vive un momento de cambio en la forma en que las personas guardan, mueven y piden dinero. El 6 de octubre de 2025 entró en operación plena Bre-B, el sistema de pagos inmediatos interoperado del Banco de la República. En su primer año movió más de 1.700 millones de transferencias (Banco de la República, citado por El Universal, 2026).
 
-Las cifras se recalculan cada mes con los datos abiertos de la SFC y de Fogafín. Los textos de análisis se revisan con cada actualización.
-<!-- /analisis -->
+En abril de 2026 entró en vigor el régimen obligatorio de finanzas abiertas (Decreto 368 de 2026), y entre 2025 y 2026 la Superintendencia Financiera autorizó nuevas licencias para entidades digitales. Los neobancos y las billeteras están en el centro de esos cambios.
 
-### Contexto
-<!-- analisis:contexto -->
-El segmento digital se construyó por tres vías de licencia. La de banco permite captar todo tipo de depósitos y prestar. La de compañía de financiamiento también capta y presta, con un capital mínimo menor, y es la que eligieron varias de las entidades más grandes del grupo.
+En ese contexto, Colombia Fintech publica este informe como un bien público: una medición periódica, con datos oficiales y abiertos, del tamaño y la evolución de la vertical. Su propósito es ofrecer a reguladores, entidades, academia y medios una base común de cifras para conversar sobre su futuro.
+<!-- /contexto -->
 
-La tercera es la sociedad especializada en depósitos y pagos electrónicos (SEDPE), creada por la Ley 1735 de 2014 del Congreso de la República. Puede ofrecer depósitos electrónicos, pagos, giros y transferencias, pero no otorgar crédito. Esta diferencia de licencias explica buena parte de los contrastes que muestra el informe.
-<!-- /analisis -->
+### Qué son los neobancos y las billeteras digitales
+<!-- contexto:que-son -->
+En este informe, un neobanco es una entidad vigilada por la SFC que ofrece depósitos, pagos y, según su licencia, crédito, a través de canales digitales y sin red de oficinas. Una billetera digital es un depósito electrónico o de bajo monto que se abre y se usa desde el celular para guardar dinero, pagar y transferir.
+
+Ambos modelos comparten tres rasgos: apertura remota y simplificada, operación sobre tecnología propia y una relación con el cliente que ocurre casi por completo en la aplicación. Eso les permite atender a menor costo a personas que la banca tradicional no alcanzaba: adquirir un cliente digital cuesta entre 5 % y 15 % de lo que cuesta en un banco tradicional (CGAP, 2020).
+<!-- /contexto -->
+
+### Tres licencias, un mismo propósito
+<!-- contexto:licencias -->
+La vertical se construyó por tres vías de licencia, todas vigiladas por la SFC. El banco puede captar en cualquier tipo de depósito y otorgar crédito. La compañía de financiamiento también capta y presta, con un capital mínimo menor: $37.984 millones en 2026, frente a $147.407 millones para un banco (SFC, capitales mínimos, 2026).
+
+La sociedad especializada en depósitos y pagos electrónicos (SEDPE), creada por la Ley 1735 de 2014, capta mediante depósitos electrónicos y presta servicios de pagos, transferencias y giros, pero no otorga crédito. Su capital mínimo es de $11.196 millones en 2026 (SFC, capitales mínimos, 2026). Desde la expedición del Decreto 1069 de 2025, las SEDPE también pueden actuar como adquirentes.
+
+Los depósitos de la vertical están amparados por el seguro de depósitos de Fogafín, con una cobertura de hasta $50 millones por persona en cada entidad, también en las SEDPE (Fogafín, resoluciones JD 001 y 002 de 2026).
+
+El producto de entrada de muchas billeteras es el depósito de bajo monto: apertura simplificada y sin presencia física, con saldo y débitos mensuales de hasta 8 salarios mínimos (Decreto 222 de 2020).
+
+La historia de la vertical es reciente. Las primeras SEDPE recibieron su autorización de funcionamiento entre 2017 y 2019, el primer banco digital del universo en 2021 y las compañías de financiamiento digitales, sobre todo desde 2022. Entre 2025 y 2026, la SFC autorizó cuatro nuevas licencias de la vertical (SFC, resoluciones de autorización, 2017-2026).
+<!-- /contexto -->
 
 ### Universo
-El universo incluye {{n_ent:activo:informe}} entidades con información a {{corte}}: bancos digitales, compañías de financiamiento digitales y SEDPE. Las entidades con licencia de 2026 aparecen en las series recientes, no en las comparaciones anuales.
+<!-- analisis:universo -->
+El universo son las asociadas de Colombia Fintech vigiladas por la SFC que operan como banco digital, compañía de financiamiento digital o sociedad especializada en depósitos y pagos electrónicos (SEDPE). A {{mes:informe}}, {{n_ent:activo:informe}} de ellas reportaban información; las que recibieron su licencia en 2026 aparecen en las series recientes.
+<!-- /analisis -->
 
 ```grafico
-{"tipo": "tabla_entidades"}
+{"tipo": "universo"}
 ```
 
 ### Fuentes, corte y comparabilidad
 <!-- analisis:metodologia -->
-Las comparaciones anuales usan el corte de {{corte}} frente a {{base}}; las series llegan hasta el último dato publicado. Las fuentes son la SFC (CUIF, captaciones por rangos, distribución de cartera, formatos 414, 441 y 444, tarjetas, solvencia e inclusión financiera) y Fogafín (productos y depositantes).
+Todas las cifras provienen de datos abiertos de la Superintendencia Financiera de Colombia (SFC) y de Fogafín, publicados en datos.gov.co, con cálculos de Colombia Fintech. Las comparaciones anuales usan el corte de {{mes:informe}} frente a {{mes:base}}; las series llegan hasta el último dato publicado y se actualizan cada mes.
 
-El sistema de referencia son los establecimientos de crédito: bancos, corporaciones financieras, compañías de financiamiento y cooperativas financieras. Las participaciones se calculan además sobre el sistema con las SEDPE incluidas.
+El informe presenta la vertical en agregado y la compara con el sistema. El sistema de referencia son los establecimientos de crédito: bancos, corporaciones financieras, compañías de financiamiento y cooperativas financieras. Las participaciones se calculan sobre el sistema con las SEDPE incluidas.
 
-Tres advertencias de comparabilidad. Fogafín publica cortes trimestrales sin diciembre, por lo que se usa el más cercano anterior. Inclusión financiera es trimestral. La calificación por riesgo no se reporta para toda la cartera. Daviplata y Pibank operan dentro de Davivienda y Banco Pichincha y no se publican por separado.
+Fogafín publica cortes trimestrales sin diciembre, por lo que se usa el más cercano disponible. Los datos de inclusión financiera son trimestrales. La calificación de la cartera por categorías de riesgo no se analiza, porque solo una parte de la cartera de la vertical la reporta.
 <!-- /analisis -->
 
 ### Definiciones
-- **Cliente:** titular de al menos un producto de depósito en la entidad, según captaciones por rangos. La suma entre entidades cuenta más de una vez a quien tenga productos en varias.
+- **Cliente:** titular de al menos un producto de depósito en la entidad, según los reportes de captaciones de la SFC. La suma entre entidades cuenta más de una vez a quien tenga productos en varias.
 - **Depositante:** persona con al menos un depósito en la entidad, según Fogafín; no se repite entre productos de la misma entidad.
-- **Cuenta activa:** producto con movimientos en el periodo definido por cada fuente (Fogafín o SFC).
-- **Depósito de bajo monto:** producto de trámite simplificado, con límites de saldo y de transacciones mensuales.
-- **Indicador de cartera vencida:** cartera con mora frente a la cartera total del producto.
+- **Cuenta activa:** producto con movimientos en el periodo definido por cada fuente.
+- **Depósito de bajo monto:** producto de apertura simplificada, con límites de saldo y de transacciones mensuales.
+- **Cartera de consumo vencida:** cartera de consumo en mora sobre la cartera de consumo total.
+- **Vertical:** conjunto de neobancos y billeteras digitales del universo, sumados.

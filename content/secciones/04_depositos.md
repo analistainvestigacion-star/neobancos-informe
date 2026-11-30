@@ -1,75 +1,64 @@
 ## IV. Depósitos
 
-### Saldo por producto
-<!-- analisis:depositos -->
-Los depósitos del universo sumaron {{v:depositos_total:universo:informe:billones}} a {{corte}}. De ese total, {{v:dep_ahorro_total:universo:informe:billones}} estaban en ahorro, {{v:dep_cdt:universo:informe:billones}} en CDT y {{v:dep_electronicos:universo:informe:billones}} en depósitos electrónicos.
+<!-- analisis:depositos-sintesis -->
+Los depósitos son el corazón del modelo: miden la confianza de las personas en las entidades digitales. En {{anio}}, los de la vertical crecieron {{crec:depositos_total:universo}}, impulsados por cuentas de ahorro remuneradas que se abren y se usan desde el celular y por un salto en los CDT digitales.
+<!-- /analisis -->
 
-La composición difiere de la del sistema. El ahorro pesa {{ratio:dep_ahorro_total:depositos_total:universo:informe}} de los depósitos del grupo, frente a {{ratio:dep_ahorro_total:depositos_total:sis_ec:informe}} en los establecimientos de crédito, y no hay cuentas corrientes. El modelo se apoya en cuentas de ahorro remuneradas que se abren y se usan desde el celular.
+### Saldo y composición
+<!-- analisis:saldo -->
+A {{mes:informe}}, los depósitos de la vertical sumaban {{v:depositos_total:universo:informe:billones}}: {{v:dep_ahorro_total:universo:informe:billones}} en cuentas de ahorro, {{v:dep_cdt:universo:informe:billones}} en CDT y {{v:dep_electronicos:universo:informe:billones}} en depósitos electrónicos.
+
+La composición es distinta a la del sistema. El ahorro pesa {{ratio:dep_ahorro_total:depositos_total:universo:informe}} de los depósitos de la vertical, frente a {{ratio:dep_ahorro_total:depositos_total:sis_ec:informe}} en los establecimientos de crédito, y no hay cuentas corrientes. El modelo se apoya en un producto sencillo, remunerado y disponible todo el tiempo.
 <!-- /analisis -->
 
 ```grafico
-{"id": "dep_producto", "tipo": "apiladas", "fecha": "informe", "formato": "milm", "rotulo": "Depósitos por producto y entidad", "titulo": "El ahorro es el principal producto de depósito del grupo",
+{"id": "dep_composicion", "tipo": "apiladas", "proporcion": true, "fecha": "informe", "entidades": ["universo", "sis_ec"], "rotulo": "Composición de los depósitos, {{corte}}", "titulo": "El ahorro pesa {{ratio:dep_ahorro_total:depositos_total:universo:informe}} de los depósitos de la vertical",
  "indicadores": [{"id": "dep_ahorro_total", "nombre": "Ahorro"}, {"id": "dep_cdt", "nombre": "CDT"}, {"id": "dep_electronicos", "nombre": "Depósitos electrónicos"}, {"id": "dep_cuenta_corriente", "nombre": "Cuenta corriente"}]}
 ```
 
-```grafico
-{"id": "dep_composicion", "tipo": "apiladas", "proporcion": true, "fecha": "informe", "rotulo": "Composición de los depósitos", "titulo": "El ahorro pesa {{ratio:dep_ahorro_total:depositos_total:universo:informe}} de los depósitos del grupo y {{ratio:dep_ahorro_total:depositos_total:sis_ec:informe}} en los establecimientos de crédito",
- "entidades": ["universo", "grupo_cf", "grupo_banco", "grupo_sedpe"], "comparadores": ["sis_ec"],
- "indicadores": [{"id": "dep_ahorro_total", "nombre": "Ahorro"}, {"id": "dep_cdt", "nombre": "CDT"}, {"id": "dep_electronicos", "nombre": "Depósitos electrónicos"}, {"id": "dep_cuenta_corriente", "nombre": "Cuenta corriente"}]}
-```
+### Crecimiento
+<!-- analisis:dep-crecimiento -->
+El saldo pasó de {{v:depositos_total:universo:base:billones}} a {{v:depositos_total:universo:informe:billones}} en un año: {{crec:depositos_total:universo}}, frente a {{crec:depositos_total:sis_ec}} de los establecimientos de crédito.
 
-### Crecimiento 2024-2025
-<!-- analisis:dep_crec -->
-El saldo de depósitos del grupo {{verbo:depositos_total:universo}} {{crec:depositos_total:universo}} entre {{base}} y {{corte}}, frente a {{crec:depositos_total:sis_ec}} de los establecimientos de crédito: una diferencia de {{crec_rel:depositos_total:universo:sis_ec}}. Parte del salto se explica por entidades que empezaron a captar durante el periodo.
+Los CDT fueron el motor del año: su saldo creció {{crec:dep_cdt:universo}} y las emisiones sumaron {{anual:cdt_emitido:universo:informe:billones}} en {{anio}}, {{crec_anual:cdt_emitido:universo}} más que el año anterior. Que el ahorro a plazo llegue a canales digitales indica que la confianza en estas entidades ya no se limita a la cuenta transaccional.
 <!-- /analisis -->
 
 ```grafico
-{"id": "dep_crec", "tipo": "barras", "indicador": "depositos_total", "crec": true, "formato": "pct", "comparadores": ["sis_ec"], "rotulo": "Crecimiento anual de los depósitos", "titulo": "Los depósitos del grupo crecieron {{crec:depositos_total:universo}}; los de los establecimientos de crédito, {{crec:depositos_total:sis_ec}}", "nota": "Solo entidades con depósitos en ambos cortes."}
+{"id": "dep_crec", "tipo": "barras", "indicador": "depositos_total", "crec": true, "formato": "pct", "entidades": ["universo", "grupo_cf", "grupo_sedpe", "sis_ec"], "rotulo": "Crecimiento anual de los depósitos, {{base}} a {{corte}}", "titulo": "Los depósitos de la vertical crecieron {{crec:depositos_total:universo}}; los del sistema, {{crec:depositos_total:sis_ec}}"}
 ```
 
 ```grafico
-{"id": "dep_serie", "tipo": "lineas", "indicador": "depositos_total", "entidades": ["universo", "grupo_cf", "grupo_banco", "grupo_sedpe"], "formato": "billones", "rotulo": "Evolución de los depósitos", "titulo": "Los depósitos del grupo llegaron a {{v:depositos_total:universo:ultimo:billones}} en {{fecha:depositos_total}}"}
+{"id": "dep_part", "tipo": "lineas", "indicador": "depositos_total", "part_de": "sis_total", "entidades": ["universo"], "formato": "pct", "escala_libre": true, "desde": "2024-01-31", "rotulo": "Participación en los depósitos del sistema", "titulo": "La vertical reúne {{part:depositos_total:universo:sis_total:ultimo}} de los depósitos del sistema en {{fecha:depositos_total}}", "nota": "Sistema: establecimientos de crédito y SEDPE."}
 ```
 
-### Participación en el sistema financiero
-<!-- analisis:dep_part -->
-El universo pasó a representar {{part:depositos_total:universo:sis_total:informe}} de los depósitos del sistema, con las SEDPE incluidas, frente a {{part:depositos_total:universo:sis_total:base}} un año antes. En depósitos electrónicos, el producto de las SEDPE, su peso es mucho mayor: {{part:dep_electronicos:universo:sis_total:informe}}.
+<!-- contexto:depositos-contexto -->
+Las entidades digitales compiten por depósitos con tasa en todo el mundo. El Banco de Pagos Internacionales encontró que los bancos digitales pagan más por los depósitos y ajustan sus tasas más rápido (BIS, documento de trabajo 1357, 2026). La razón: sus clientes comparan con facilidad y pueden cambiar de entidad desde el celular. Para el ahorrador, el resultado es un mejor rendimiento; para el sistema, más competencia.
+
+Esa competencia se sostiene en estructuras de costos distintas: sin red de oficinas, el costo de atender a cada cliente es menor y una parte de ese ahorro se traslada a la tasa que recibe el depositante (CGAP, 2020).
+<!-- /contexto -->
+
+### Saldos por cuenta
+<!-- analisis:saldo-promedio -->
+Una cuenta de ahorro de la vertical tenía en promedio {{ratio:saldo_capt_ahorro:cuentas_ahorro:universo:informe:millones}} de pesos a {{mes:informe}}, frente a {{ratio:saldo_capt_ahorro:cuentas_ahorro:sis_ec:informe:millones}} de pesos en los establecimientos de crédito. La mayoría de las cuentas tiene saldos por debajo de tres salarios mínimos.
+
+Son saldos de personas que empiezan a construir un ahorro, no de grandes ahorradores. Ahí está buena parte del aporte de la vertical: lleva el ahorro formal y remunerado a segmentos que antes lo tenían en efectivo o no lo tenían.
 <!-- /analisis -->
 
 ```grafico
-{"id": "dep_part", "tipo": "lineas", "indicador": "depositos_total", "part_de": "sis_total", "entidades": ["universo"], "formato": "pct", "escala_libre": true, "rotulo": "Participación en los depósitos del sistema", "titulo": "El grupo pasó de {{part:depositos_total:universo:sis_total:base}} a {{part:depositos_total:universo:sis_total:informe}} de los depósitos del sistema"}
+{"id": "rangos", "tipo": "rangos", "rotulo": "Cuentas de depósito por rango de saldo (SMMLV)", "titulo": "La gran mayoría de las cuentas de la vertical tiene saldos menores a tres salarios mínimos", "nota": "Total de la vertical: ahorro, CDT y depósitos electrónicos."}
 ```
 
-### Saldo promedio y distribución por rangos de saldo
-<!-- analisis:saldo_prom -->
-El saldo promedio por cuenta de ahorro en el universo fue de {{ratio:saldo_capt_ahorro:cuentas_ahorro:universo:informe:entero}} pesos, frente a {{ratio:saldo_capt_ahorro:cuentas_ahorro:sis_ec:informe:entero}} pesos en los establecimientos de crédito. En depósitos electrónicos baja a {{ratio:saldo_capt_depelec:cuentas_depelec:universo:informe:entero}} pesos.
+### Tasas: el ahorro remunerado
+<!-- analisis:tasas -->
+Las entidades digitales compiten por depósitos pagando por ellos. En {{mes:informe}}, la tasa promedio ponderada del ahorro en la vertical fue {{v:tasa_ahorro:universo:informe:tasa}}, frente a {{v:tasa_ahorro:sis_ec:informe:tasa}} en los establecimientos de crédito. En {{mes:tasa_ahorro}}, la diferencia se mantenía: {{v:tasa_ahorro:universo:ultimo:tasa}} frente a {{v:tasa_ahorro:sis_ec:ultimo:tasa}}.
 
-Estos saldos confirman que los depósitos electrónicos funcionan más como medio de pago que como ahorro. La gran mayoría de las cuentas del grupo tiene saldos inferiores a tres salarios mínimos.
+Para el cliente, esa diferencia es rendimiento real sobre el dinero del día a día. En CDT, en cambio, las tasas de la vertical están en línea con las del mercado en casi todos los plazos.
 <!-- /analisis -->
 
 ```grafico
-{"id": "saldo_prom", "tipo": "barras", "ratio": ["saldo_capt_ahorro", "cuentas_ahorro"], "fecha": "informe", "formato": "millones", "unidad": "Millones de pesos por cuenta", "comparadores": ["sis_ec"], "fuente": "SFC, captaciones por rangos", "rotulo": "Saldo promedio por cuenta de ahorro", "titulo": "Una cuenta de ahorro del grupo tiene en promedio {{ratio:saldo_capt_ahorro:cuentas_ahorro:universo:informe:millones}} de pesos"}
+{"id": "tasa_ahorro", "tipo": "lineas", "indicador": "tasa_ahorro", "entidades": ["universo", "sis_ec"], "formato": "tasa", "escala_libre": true, "desde": "2023-01-31", "rotulo": "Tasa pagada por los depósitos de ahorro", "titulo": "El ahorro de la vertical rinde {{v:tasa_ahorro:universo:ultimo:tasa}}; el del sistema, {{v:tasa_ahorro:sis_ec:ultimo:tasa}}", "fuente": "SFC, tasas de captación por monto (formato 441)"}
 ```
 
 ```grafico
-{"id": "rangos", "tipo": "rangos", "rotulo": "Cuentas de depósito por rango de saldo (SMMLV)", "titulo": "Casi todas las cuentas del grupo tienen menos de tres salarios mínimos"}
-```
-
-### Tasas y montos de CDT
-<!-- analisis:cdt -->
-Las entidades digitales compiten por depósitos con tasa. En {{corte}} pagaron en promedio {{v:tasa_ahorro:universo:informe:tasa}} por el ahorro, frente a {{v:tasa_ahorro:sis_ec:informe:tasa}} en los establecimientos de crédito. Como el ahorro es la mayor parte de sus depósitos, su costo de fondeo es más alto que el de la banca tradicional.
-
-En CDT, en cambio, las tasas del grupo están en línea con las del mercado: {{v:tasa_cdt:universo:informe:tasa}} frente a {{v:tasa_cdt:sis_ec:informe:tasa}}. En {{anio}} el grupo emitió CDT por {{anual:cdt_emitido:universo:informe:billones}}.
-<!-- /analisis -->
-
-```grafico
-{"id": "tasa_ahorro", "tipo": "lineas", "indicador": "tasa_ahorro", "entidades": ["universo", "sis_ec", "sis_bancos"], "formato": "tasa", "escala_libre": true, "rotulo": "Tasa pagada por los depósitos de ahorro", "titulo": "El grupo paga por el ahorro {{v:tasa_ahorro:universo:informe:tasa}}; los establecimientos de crédito, {{v:tasa_ahorro:sis_ec:informe:tasa}}", "nota": "Promedio ponderado por saldo de las tasas reportadas en el formato 441."}
-```
-
-```grafico
-{"id": "cdt_plazos", "tipo": "cdt_plazos", "fecha": "informe", "fuente": "SFC, formato 441", "rotulo": "Tasa de los CDT emitidos por plazo", "titulo": "En CDT, las tasas del grupo son similares a las del mercado en casi todos los plazos", "nota": "Solo plazos con emisiones relevantes del grupo (al menos 0,5 % de lo emitido)."}
-```
-
-```grafico
-{"id": "tasa_cdt", "tipo": "lineas", "indicador": "tasa_cdt", "entidades": ["universo", "sis_ec"], "formato": "tasa", "escala_libre": true, "rotulo": "Tasa de captación en CDT", "titulo": "La tasa promedio de los CDT del grupo sigue la del mercado"}
+{"id": "cdt_plazos", "tipo": "cdt_plazos", "fecha": "informe", "rotulo": "Tasa de los CDT emitidos por plazo, {{corte}}", "titulo": "En CDT, las tasas de la vertical son similares a las del mercado", "nota": "Solo plazos con emisiones de la vertical en el mes."}
 ```

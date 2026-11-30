@@ -1,77 +1,83 @@
 ## V. Crédito
 
-### Cartera por modalidad y crecimiento
+<!-- analisis:credito-sintesis -->
+El crédito es la siguiente etapa de la vertical. Su cartera crece más rápido que la del sistema, con una mora de consumo por debajo del promedio, y la proporción de los depósitos que se convierte en préstamos va en aumento. El espacio para crecer es grande: hoy la vertical presta menos de lo que capta.
+<!-- /analisis -->
+
+### Cartera y crecimiento
 <!-- analisis:cartera -->
-La cartera bruta del universo sumó {{v:cartera_bruta:universo:informe:billones}} a {{corte}} y {{verbo:cartera_bruta:universo}} {{crec:cartera_bruta:universo}} en el año, frente a {{crec:cartera_bruta:sis_ec}} de los establecimientos de crédito. Es casi toda de consumo ({{ratio:cartera_consumo:cartera_bruta:universo:informe}}), con un peso muy alto de la tarjeta de crédito.
+La cartera bruta de la vertical sumó {{v:cartera_bruta:universo:informe:billones}} a {{mes:informe}}, {{crec:cartera_bruta:universo}} más que un año antes, frente a {{crec:cartera_bruta:sis_ec}} de los establecimientos de crédito. Es sobre todo crédito de consumo ({{ratio:cartera_consumo:cartera_bruta:universo:informe}}), con un peso alto de la tarjeta de crédito.
 
-El rasgo que más distingue al grupo es la baja intermediación. Por cada peso captado presta {{ratio:cartera_bruta:depositos_total:universo:informe}}; los establecimientos de crédito prestan {{ratio:cartera_bruta:depositos_total:sis_ec:informe}}. El resto de los recursos se mantiene en liquidez e inversiones.
-
-La brecha indica que la captación avanzó más rápido que la capacidad de originar crédito con riesgo controlado. También muestra el espacio que tiene el segmento para crecer en crédito.
+El ritmo se aceleró después del corte. En {{mes:cartera_bruta}}, la cartera llegaba a {{v:cartera_bruta:universo:ultimo:billones}}, {{crec12:cartera_bruta:universo}} más que un año antes, con el aporte de las nuevas licencias de crédito digital.
 <!-- /analisis -->
 
 ```grafico
-{"id": "cartera_modalidad", "tipo": "apiladas", "fecha": "informe", "formato": "milm", "rotulo": "Cartera bruta por modalidad", "titulo": "El consumo es {{ratio:cartera_consumo:cartera_bruta:universo:informe}} de la cartera del grupo",
+{"id": "cartera_serie", "tipo": "lineas", "indicador": "cartera_bruta", "indice": "2024-12-31", "entidades": ["universo", "sis_ec"], "rotulo": "Evolución de la cartera bruta desde {{base}}", "titulo": "La cartera de la vertical crece a un ritmo varias veces mayor que la del sistema", "nota": "Índice: el valor de cada serie en {{base}} es 100. Incluye las entidades que empezaron a reportar después de esa fecha."}
+```
+
+```grafico
+{"id": "cartera_modalidad", "tipo": "apiladas", "proporcion": true, "fecha": "informe", "entidades": ["universo", "sis_ec"], "rotulo": "Cartera bruta por modalidad, {{corte}}", "titulo": "El consumo es {{ratio:cartera_consumo:cartera_bruta:universo:informe}} de la cartera de la vertical",
  "indicadores": [{"id": "cartera_consumo", "nombre": "Consumo"}, {"id": "cartera_comercial", "nombre": "Comercial"}, {"id": "cartera_microcredito", "nombre": "Microcrédito"}, {"id": "cartera_vivienda", "nombre": "Vivienda"}]}
 ```
 
-```grafico
-{"id": "intermediacion", "tipo": "barras", "ratio": ["cartera_bruta", "depositos_total"], "fecha": "informe", "formato": "pct", "comparadores": ["sis_ec"], "rotulo": "Cartera bruta sobre depósitos", "titulo": "El grupo presta {{ratio:cartera_bruta:depositos_total:universo:informe}} de lo que capta; los establecimientos de crédito, {{ratio:cartera_bruta:depositos_total:sis_ec:informe}}", "nota": "Solo entidades que otorgan crédito. La línea punteada corresponde a los establecimientos de crédito."}
-```
+### De los depósitos al crédito
+<!-- analisis:intermediacion -->
+A {{mes:informe}}, la cartera de la vertical equivalía a {{ratio:cartera_bruta:depositos_total:universo:informe}} de sus depósitos; en los establecimientos de crédito, a {{ratio:cartera_bruta:depositos_total:sis_ec:informe}}. La diferencia refleja una etapa: varias entidades empezaron por la cuenta y los pagos, y construyen su oferta de crédito a medida que conocen a sus clientes.
+
+La brecha se está cerrando. En {{mes:cartera_bruta}}, la relación llegó a {{ratio:cartera_bruta:depositos_total:universo:ultimo}}. Los recursos que aún no se prestan se mantienen en liquidez e inversiones, un colchón que respalda a los depositantes y que es, a la vez, la base del crédito que viene.
+<!-- /analisis -->
 
 ```grafico
-{"id": "cartera_serie", "tipo": "lineas", "indicador": "cartera_bruta", "entidades": ["universo", "grupo_cf", "grupo_banco"], "formato": "billones", "rotulo": "Evolución de la cartera bruta", "titulo": "La cartera del grupo llegó a {{v:cartera_bruta:universo:ultimo:billones}} en {{fecha:cartera_bruta}}"}
+{"id": "intermediacion", "tipo": "lineas", "ratio": ["cartera_bruta", "depositos_total"], "entidades": ["universo", "sis_ec"], "formato": "pct", "escala_libre": true, "desde": "2024-01-31", "rotulo": "Cartera bruta sobre depósitos", "titulo": "La vertical presta una proporción creciente de lo que capta: {{ratio:cartera_bruta:depositos_total:universo:ultimo}} en {{fecha:cartera_bruta}}"}
 ```
 
-### Calidad de cartera: mora y calificación por riesgo
+<!-- contexto:intermediacion-contexto -->
+La secuencia de captar primero y prestar después es común a los neobancos de la región. En Brasil, el banco central documentó que las entidades digitales ganaron primero clientes, con relaciones activas que pasaron de 54 a 261 millones, y luego avanzaron hacia el crédito (Banco Central do Brasil, 2022).
+
+Para prestar a personas sin historial crediticio, la información alternativa es clave: los datos transaccionales mejoran la evaluación del riesgo justo donde la información tradicional no alcanza (BIS, documento de trabajo 834, 2019). El régimen obligatorio de finanzas abiertas del Decreto 368 de 2026 abre esa puerta en Colombia.
+<!-- /contexto -->
+
+### Calidad de la cartera
 <!-- analisis:calidad -->
-La cartera de consumo vencida fue {{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}} de la cartera de consumo del universo a {{corte}}. En los establecimientos de crédito fue {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:informe}} y en las compañías de financiamiento, {{ratio:cartera_vencida:cartera_consumo_dist:sis_cf:informe}}.
+La cartera de consumo vencida fue {{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}} de la cartera de consumo de la vertical a {{mes:informe}}. En los establecimientos de crédito fue {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:informe}} y en las compañías de financiamiento, {{ratio:cartera_vencida:cartera_consumo_dist:sis_cf:informe}}.
 
-Es una señal de que la originación digital funciona, aunque se dirige a clientes con menos historial crediticio. Con todo, una cartera que crece rápido muestra menos mora de la que tendrá cuando madure.
-
-La calificación por riesgo debe leerse con cautela: solo {{ratio:cartera_calif_total:cartera_dist_total:universo:informe}} de la cartera del grupo la reporta. Sobre esa porción, las categorías B a E suman {{ratio:cartera_calif_be:cartera_calif_total:universo:informe}}, frente a {{ratio:cartera_calif_be:cartera_calif_total:sis_ec:informe}} en los establecimientos de crédito.
+El resultado es valioso porque la vertical atiende a muchas personas con poco historial crediticio. Los modelos de riesgo que usan datos transaccionales y de comportamiento digital permiten prestar a ese público sin deteriorar la calidad de la cartera. Como toda cartera joven, su mora se seguirá de cerca a medida que madure.
 <!-- /analisis -->
 
 ```grafico
-{"id": "icv", "tipo": "barras", "ratio": ["cartera_vencida", "cartera_consumo_dist"], "fecha": "informe", "formato": "pct", "comparadores": ["sis_ec"], "fuente": "SFC, distribución de cartera por producto", "rotulo": "Cartera de consumo vencida", "titulo": "La mora de consumo del grupo ({{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}}) frente a la de los establecimientos de crédito ({{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:informe}})"}
+{"id": "icv_serie", "tipo": "lineas", "ratio": ["cartera_vencida", "cartera_consumo_dist"], "entidades": ["universo", "sis_ec", "sis_cf"], "formato": "pct", "escala_libre": true, "desde": "2024-01-31", "fuente": "SFC, distribución de cartera por producto", "rotulo": "Cartera de consumo vencida", "titulo": "La mora de consumo de la vertical fue {{ratio:cartera_vencida:cartera_consumo_dist:universo:ultimo}} en {{fecha:cartera_vencida}}", "nota": "Cartera vencida sobre cartera de consumo."}
 ```
 
-```grafico
-{"id": "icv_serie", "tipo": "lineas", "ratio": ["cartera_vencida", "cartera_consumo_dist"], "entidades": ["universo", "sis_ec", "sis_cf"], "formato": "pct", "escala_libre": true, "fuente": "SFC, distribución de cartera por producto", "rotulo": "Evolución de la cartera de consumo vencida", "titulo": "Mora de consumo: {{ratio:cartera_vencida:cartera_consumo_dist:universo:ultimo}} en el grupo y {{ratio:cartera_vencida:cartera_consumo_dist:sis_cf:ultimo}} en las compañías de financiamiento ({{fecha:cartera_vencida}})"}
-```
-
-```grafico
-{"id": "calificacion", "tipo": "apiladas", "proporcion": true, "fecha": "informe", "comparadores": ["sis_ec"], "rotulo": "Cartera calificada por categoría de riesgo", "titulo": "Solo {{ratio:cartera_calif_total:cartera_dist_total:universo:informe}} de la cartera del grupo reporta calificación por riesgo",
- "indicadores": [{"id": "cartera_calif_a", "nombre": "A"}, {"id": "cartera_calif_b", "nombre": "B"}, {"id": "cartera_calif_c", "nombre": "C"}, {"id": "cartera_calif_d", "nombre": "D"}, {"id": "cartera_calif_e", "nombre": "E"}],
- "nota": "Solo la cartera con calificación reportada; algunas entidades no la reportan para todos sus productos."}
-```
-
-### Desembolsos, número de créditos y tasas frente al sistema
+### Desembolsos y tasas
 <!-- analisis:desembolsos -->
-En {{anio}}, las entidades del universo desembolsaron {{anual:desembolsos:universo:informe:billones}} en {{anual:creditos:universo:informe:miles}} créditos, sin contar el uso de tarjetas de crédito.
+En {{anio}}, las entidades de la vertical desembolsaron {{anual:desembolsos:universo:informe:billones}} en {{anual:creditos:universo:informe:miles}} créditos, sin contar el uso de tarjetas de crédito. De ese monto, {{anual:desembolsos_consumo:universo:informe:billones}} fueron crédito de consumo y {{anual:desembolsos_comercial:universo:informe:billones}} crédito comercial.
 
-La tasa promedio ponderada de los créditos de consumo fue {{v:tasa_consumo:universo:ultimo:tasa}} en {{fecha:tasa_consumo}}, frente a {{v:tasa_consumo:sis_ec:ultimo:tasa}} en los establecimientos de crédito. La diferencia refleja el perfil de riesgo de los clientes y el peso de los créditos de bajo monto y corto plazo.
+Las tarjetas de crédito de la vertical, por su parte, registraron utilizaciones por {{anual:desembolsos_tc:universo:informe:billones}} en el año.
+<!-- /analisis -->
+
+<!-- analisis:tasas-credito -->
+La tasa promedio ponderada de los créditos de consumo de la vertical fue {{v:tasa_consumo:universo:ultimo:tasa}} en {{mes:tasa_consumo}}, frente a {{v:tasa_consumo:sis_ec:ultimo:tasa}} en los establecimientos de crédito y {{v:tasa_consumo:sis_cf:ultimo:tasa}} en las compañías de financiamiento.
+
+La comparación debe leerse con el perfil de cada cartera. Una parte importante de los clientes de la vertical tiene poco historial crediticio y un perfil de riesgo distinto al de la clientela bancaria tradicional. Para muchos de ellos, la alternativa no es un crédito bancario más barato, sino el crédito informal.
 <!-- /analisis -->
 
 ```grafico
-{"id": "desembolsos", "tipo": "barras", "indicador": "desembolsos", "anual": "informe", "formato": "milm", "rotulo": "Desembolsos del año por entidad (sin tarjetas)", "titulo": "Desembolsos de crédito del grupo por entidad en {{anio}}"}
+{"id": "tasa_consumo", "tipo": "lineas", "indicador": "tasa_consumo", "entidades": ["universo", "sis_ec", "sis_cf"], "formato": "tasa", "escala_libre": true, "rotulo": "Tasa de los desembolsos de consumo", "titulo": "Tasa del crédito de consumo: {{v:tasa_consumo:universo:ultimo:tasa}} en la vertical en {{fecha:tasa_consumo}}", "nota": "Promedio ponderado por monto de los desembolsos de consumo, sin tarjetas de crédito."}
 ```
 
-```grafico
-{"id": "tasa_consumo", "tipo": "lineas", "indicador": "tasa_consumo", "entidades": ["universo", "sis_ec", "sis_bancos"], "formato": "tasa", "escala_libre": true, "rotulo": "Tasa de los desembolsos de consumo", "titulo": "El crédito de consumo del grupo cuesta {{v:tasa_consumo:universo:ultimo:tasa}}; el de los establecimientos de crédito, {{v:tasa_consumo:sis_ec:ultimo:tasa}}"}
-```
+<!-- contexto:tasas-contexto -->
+Las tasas del crédito en Colombia tienen un techo legal. La SFC certifica cada mes el interés bancario corriente por modalidad, y la tasa de usura equivale a 1,5 veces ese valor (Decreto 455 de 2023). Para consumo y ordinario, la usura fue 25,02 % efectivo anual en diciembre de 2025 y 28,34 % en noviembre de 2026 (SFC, resoluciones 2134 de 2025 y 1707 de 2026).
+
+El crédito de consumo de bajo monto, de hasta 106 UVT y apertura simplificada, tiene una certificación propia, porque su costo de originación y cobranza por peso prestado es mayor: su tasa de usura fue 71,82 % en noviembre de 2026 (SFC, 2026). Es la herramienta que la regulación creó para ofrecer una alternativa formal al crédito informal (Decreto 1459 de 2022).
+<!-- /contexto -->
 
 ### Tarjetas de crédito y débito
 <!-- analisis:tarjetas -->
-El universo tenía {{v:tarjetas_credito:universo:informe:millones}} de tarjetas de crédito vigentes a {{corte}}, {{part:tarjetas_credito:universo:sis_total:informe}} de las del sistema, y {{v:tarjetas_debito:universo:informe:millones}} de tarjetas débito.
+La tarjeta de crédito es la puerta de entrada al crédito en la vertical. A {{mes:informe}} había {{v:tarjetas_credito:universo:informe:millones}} de tarjetas de crédito vigentes, {{crec:tarjetas_credito:universo}} más que un año antes; en el sistema crecieron {{crec:tarjetas_credito:sis_ec}}. La vertical ya reúne {{part:tarjetas_credito:universo:sis_total:informe}} de las tarjetas de crédito del país.
 
-En el mes del corte, el valor promedio de una compra con sus tarjetas de crédito fue de {{ratio:tc_compras_monto:tc_compras_n:universo:informe:entero}} pesos, frente a {{ratio:tc_compras_monto:tc_compras_n:sis_ec:informe:entero}} pesos en el sistema. Tickets más bajos indican un uso más cotidiano de la tarjeta.
+A eso se suman {{v:tarjetas_debito:universo:informe:millones}} de tarjetas débito. El valor promedio de una compra con tarjeta de crédito de la vertical fue de {{ratio:tc_compras_monto:tc_compras_n:universo:informe:entero}} pesos, frente a {{ratio:tc_compras_monto:tc_compras_n:sis_ec:informe:entero}} pesos en el sistema: compras más pequeñas y frecuentes.
 <!-- /analisis -->
 
 ```grafico
-{"id": "tarjetas", "tipo": "apiladas", "fecha": "informe", "formato": "millones", "rotulo": "Tarjetas vigentes", "titulo": "El grupo tiene {{v:tarjetas_credito:universo:informe:millones}} de tarjetas de crédito vigentes",
- "indicadores": [{"id": "tarjetas_credito", "nombre": "Crédito"}, {"id": "tarjetas_debito", "nombre": "Débito"}]}
-```
-
-```grafico
-{"id": "ticket_tc", "tipo": "barras", "ratio": ["tc_compras_monto", "tc_compras_n"], "fecha": "informe", "formato": "miles", "unidad": "Miles de pesos por compra", "comparadores": ["sis_ec"], "rotulo": "Valor promedio de las compras con tarjeta de crédito", "titulo": "Una compra con tarjeta de crédito del grupo vale en promedio {{ratio:tc_compras_monto:tc_compras_n:universo:informe:miles}} pesos"}
+{"id": "tarjetas_part", "tipo": "lineas", "indicador": "tarjetas_credito", "part_de": "sis_total", "entidades": ["universo"], "formato": "pct", "escala_libre": true, "desde": "2024-01-31", "rotulo": "Participación en las tarjetas de crédito vigentes del país", "titulo": "La vertical tiene {{part:tarjetas_credito:universo:sis_total:ultimo}} de las tarjetas de crédito del país en {{fecha:tarjetas_credito}}"}
 ```
