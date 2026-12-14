@@ -3,8 +3,8 @@
 # Regla del gremio: solo cifras de la vertical en agregado y del sistema; nunca por entidad.
 # Cada cifra va al corte del informe y, después, con el dato más reciente disponible.
 
-kicker: "Informe · Datos a {{mes:activo}}"
-titulo: "Fintech Snapshot 2025: Neobancos y Billeteras Digitales"
+kicker: "Informe vivo · Actualización mensual"
+titulo: "Fintech Snapshot: Neobancos y Billeteras Digitales"
 subtitulo: >-
   Tamaño, clientes, depósitos, crédito e inclusión financiera de los neobancos y las billeteras digitales
   vigilados por la Superintendencia Financiera de Colombia
@@ -23,9 +23,9 @@ botones:
   principal: "Leer el informe"
   secundario: "Ver el contenido"
 portada:
-  kicker: "Fintech Snapshot 2025"
+  kicker: "Fintech Snapshot"
   titulo: "Neobancos y Billeteras Digitales"
-  subtitulo: "Datos a {{mes:informe}}"
+  subtitulo: "Informe vivo con datos de la SFC y Fogafín"
   cifra: "{{crec:depositos_total:universo}}"
   texto: "crecieron los depósitos de la vertical en {{anio}}"
 
@@ -100,5 +100,5 @@ cierre:
     los datos abiertos de la Superintendencia Financiera de Colombia y de Fogafín.
   boton: "Descargar los datos (CSV)"
   cita: >-
-    Cita sugerida: Colombia Fintech (2026). <em>Fintech Snapshot 2025: Neobancos y Billeteras Digitales</em>.
-    Datos de la SFC y Fogafín actualizados a {{mes:activo}}.
+    Cita sugerida: Colombia Fintech. <em>Fintech Snapshot: Neobancos y Billeteras Digitales</em>. Informe en
+    línea con datos de la SFC y Fogafín que se actualizan cada mes.
