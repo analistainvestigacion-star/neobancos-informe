@@ -20,6 +20,9 @@ universo o comparador sis_ec/sis_bancos/sis_cf/sis_sedpe; corte = informe | base
   {{crec_rel:indicador:ent:comparador}}  diferencia de crecimiento en puntos porcentuales
   {{veces:indicador:ent:comparador}}     cuántas veces creció ent frente al comparador
   {{ratio_anual:num:den:ent:informe:fmt}}  cociente de las sumas del año (den puede ser "a+b")
+  {{ytd:ind:ent:fmt}} {{crec_ytd:ind:ent}} {{ratio_ytd:num:den:ent}}  año corrido al último mes (y vs. mismo periodo)
+  {{veces_txt:ind:ent:comp[:ultimo]}}    "cuatro" (veces más rápido), redondeado
+  {{mes_en:ind:ent:corte}}               mes del dato realmente usado (p. ej. Fogafín sin diciembre)
   {{crec12:indicador:ent}}               último dato frente al mismo mes del año anterior
   {{mes:informe|base|indicador}}         mes en letras ("diciembre de 2025")
   {{nombre:ent}} {{corte}} {{base}} {{anio}} {{fecha:indicador}} {{csv}}
@@ -45,9 +48,12 @@ SECCIONES = RAIZ / "content" / "secciones"
 BLOQUE = re.compile(r"(<!-- (?P<tipo>analisis|contexto):(?P<id>[\w-]+) -->\n)(?P<texto>.*?)(\n<!-- /(?P=tipo) -->)", re.S)
 MARCADOR = re.compile(r"\{\{([^}]+)\}\}")
 OPS = {"v", "crec", "crec_anual", "anual", "part", "ratio", "verbo", "fecha", "nombre", "corte", "base", "anio",
-       "n_ent", "csv", "crec_rel", "veces", "crec12", "mes", "ratio_anual"}
+       "n_ent", "csv", "crec_rel", "veces", "crec12", "mes", "ratio_anual", "ytd", "crec_ytd", "ratio_ytd", "veces_txt", "mes_en"}
 AGREGADOS = re.compile(r"^(universo|grupo_cf|grupo_sedpe|sis_\w+)$")
 CITA = re.compile(r"\([^()]*\b(19|20)\d{2}\b[^()]*\)")
+# Bloques de contexto con cifras del gremio que no llevan cita entre paréntesis (decisión del usuario):
+# datos de Bre-B de la hoja interna de Colombia Fintech.
+SIN_CITA = {"por-que", "breb-contexto"}
 PALABRAS_OK = {"informe", "base", "ultimo", "anual", "billones", "milm", "millones", "miles", "pct", "tasa",
                "entero", "pp", "dec"}
 
@@ -75,13 +81,16 @@ def tabla_cifras(u: Universo) -> pd.DataFrame:
     return pd.DataFrame(filas)
 
 
-def validar_texto(texto: str, indicadores: set[str], entidades: set[str], tipo: str = "analisis") -> list[str]:
+def validar_texto(texto: str, indicadores: set[str], entidades: set[str], tipo: str = "analisis",
+                  bloque: str = "") -> list[str]:
     errores = []
-    if tipo == "contexto":
+    if tipo == "contexto" and bloque not in SIN_CITA:
         for par in [p for p in re.split(r"\n\s*\n", texto) if p.strip()]:
             sin_normas = re.sub(r"\b(Ley|Decreto|Circular Externa|Resolución( Externa)?)\s+[\d.]+\s+de\s+\d{4}\b", "", par)
             if re.search(r"\d", re.sub(r"\b(19|20)\d{2}\b", "", MARCADOR.sub("", sin_normas))) and not CITA.search(par):
                 errores.append(f"párrafo de contexto con cifras sin fuente citada: «{' '.join(par.split()[:6])}…»")
+        texto_cifras = ""
+    elif tipo == "contexto":
         texto_cifras = ""
     else:
         texto_cifras = texto
@@ -114,9 +123,10 @@ def validar_texto(texto: str, indicadores: set[str], entidades: set[str], tipo: 
 
 # Reglas de la guía de estilo (insumos-neobancos/guia-estilo-informes-cf.md), verificables:
 MAX_PALABRAS_PARRAFO = 120     # objetivo 40-90
-MAX_CIFRAS_PARRAFO = 4
+MAX_CIFRAS_PARRAFO = 6     # cada dato va al corte del informe y con el último dato (14-dic-2026)
 MAX_PALABRAS_ORACION = 40      # objetivo <= 35
-OPS_CIFRA = {"v", "crec", "crec_anual", "anual", "part", "ratio", "crec_rel", "veces", "crec12", "ratio_anual"}
+OPS_CIFRA = {"v", "crec", "crec_anual", "anual", "part", "ratio", "crec_rel", "veces", "crec12", "ratio_anual",
+             "ytd", "crec_ytd", "ratio_ytd"}
 GENERICAS = ("evidencia la diversidad", "consolidándose como", "consolidandose como", "juega un papel",
              "cabe resaltar", "es importante destacar")
 
@@ -224,7 +234,7 @@ def main(argv: list[str]) -> int:
     if cmd == "validar":
         malos = 0
         for k, v in leer_bloques().items():
-            errores = validar_texto(v["texto"], indicadores, entidades, v["tipo"])
+            errores = validar_texto(v["texto"], indicadores, entidades, v["tipo"], k)
             if errores:
                 malos += 1
                 print(f"✗ {k} ({v['archivo']}): {'; '.join(errores)}")

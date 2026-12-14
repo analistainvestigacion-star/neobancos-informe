@@ -6,11 +6,11 @@ Los neobancos y las billeteras digitales vigilados por la SFC dejaron de ser una
 
 ### Hallazgos principales
 <!-- analisis:hallazgos -->
-- **Crecimiento sostenido.** Los activos de la vertical crecieron {{crec:activo:universo}} en {{anio}}, frente a {{crec:activo:sis_ec}} de los establecimientos de crédito, y su participación en el sistema subió a {{part:activo:universo:sis_total:informe}}.
-- **Confianza de los ahorradores.** Los depósitos crecieron {{crec:depositos_total:universo}} y los clientes de ahorro {{crec:clientes_ahorro:universo}}; los CDT digitales se consolidaron como una nueva vía de ahorro a plazo.
-- **Cuentas que se usan.** {{ratio:bm_activos:bm_cuentas:universo:informe}} de los depósitos de bajo monto de la vertical están activos, frente a {{ratio:bm_activos:bm_cuentas:sis_ec:informe}} en los establecimientos de crédito.
-- **Inclusión con enfoque de género.** Las mujeres son titulares de {{ratio:bm_mujeres:bm_titulares_sexo:universo:informe}} de los depósitos de bajo monto de la vertical.
-- **Solidez.** La solvencia de la vertical ({{v:solvencia:universo:informe:dec}} %) está a la par con la del sistema, y su mora de consumo ({{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}}) es menor.
+- **Crecimiento sostenido.** Los depósitos de la vertical crecieron {{crec:depositos_total:universo}} en {{anio}}, {{veces_txt:depositos_total:universo:sis_total}} veces el ritmo del sistema ({{crec:depositos_total:sis_total}}), y su participación en los depósitos del sistema subió de {{part:depositos_total:universo:sis_total:base}} a {{part:depositos_total:universo:sis_total:informe}}. En {{mes:depositos_total}} crecían {{crec12:depositos_total:universo}} anual y la participación llegó a {{part:depositos_total:universo:sis_total:ultimo}}.
+- **Confianza de los ahorradores.** Los clientes de ahorro crecieron {{crec:clientes_ahorro:universo}} en {{anio}} y el saldo de CDT creció {{crec:dep_cdt:universo}}: los CDT digitales se consolidaron como una nueva vía de ahorro a plazo. En {{mes:clientes_ahorro}}, los clientes de ahorro crecían {{crec12:clientes_ahorro:universo}} anual.
+- **Cuentas que se usan.** {{ratio:bm_activos:bm_cuentas:universo:informe}} de los depósitos de bajo monto de la vertical están activos, frente a {{ratio:bm_activos:bm_cuentas:sis_ec:informe}} en los establecimientos de crédito. En {{mes:bm_activos}}: {{ratio:bm_activos:bm_cuentas:universo:ultimo}} frente a {{ratio:bm_activos:bm_cuentas:sis_ec:ultimo}}.
+- **Inclusión con enfoque de género.** Las mujeres son titulares de {{ratio:bm_mujeres:bm_titulares_sexo:universo:informe}} de los depósitos de bajo monto de la vertical; en {{mes:bm_mujeres}}, de {{ratio:bm_mujeres:bm_titulares_sexo:universo:ultimo}}.
+- **Solidez.** La solvencia de la vertical ({{v:solvencia:universo:informe:dec}} %) está a la par con la del sistema, y su mora de consumo ({{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}}) es menor. En {{mes:solvencia}}: solvencia de {{v:solvencia:universo:ultimo:dec}} % y mora de consumo de {{ratio:cartera_vencida:cartera_consumo_dist:universo:ultimo}}.
 - **Crédito en expansión.** La relación entre cartera y depósitos pasó de {{ratio:cartera_bruta:depositos_total:universo:informe}} en {{mes:informe}} a {{ratio:cartera_bruta:depositos_total:universo:ultimo}} en {{mes:cartera_bruta}}.
 <!-- /analisis -->
 
@@ -24,7 +24,7 @@ Las recomendaciones buscan que la vertical siga creciendo con la misma solidez. 
 4. **Depósitos de bajo monto a la medida del uso digital.** Revisar los límites de saldo y de débitos mensuales (8 salarios mínimos) y el tratamiento del gravamen a los movimientos financieros. El objetivo es que no frenen el uso de estas cuentas en pagos y transferencias (Decreto 222 de 2020; Estatuto Tributario, artículo 879). Autoridades: Ministerio de Hacienda y Congreso de la República.
 5. **Interoperabilidad plena.** Asegurar que las SEDPE y las entidades digitales se conecten a Bre-B en igualdad de condiciones; en enero de 2026 participaban cuatro SEDPE (Banco de la República, 2026). Instrumento: Resolución Externa 6 de 2023 de la Junta Directiva del Banco de la República y Decreto 1069 de 2025. Autoridades: Banco de la República y Ministerio de Hacienda.
 6. **Confianza y protección frente al fraude.** Impulsar una estrategia nacional contra el fraude en finanzas digitales, con intercambio de información entre entidades y con el sector de telecomunicaciones (CGAP, 2026). Autoridades: SFC, Ministerio TIC y sector financiero.
-7. **Más información pública y comparable.** Publicar en datos abiertos el diccionario de canales del formato 444 y las fechas de autorización de las licencias, y armonizar la definición de cuenta activa entre la SFC y Fogafín (SFC y Fogafín, 2026). Autoridades: SFC y Fogafín.
+7. **Más información pública y comparable.** Publicar en datos abiertos el diccionario de canales del formato 444 y las fechas de autorización de las licencias, y armonizar la definición de cuenta activa entre la SFC y Fogafín. Autoridades: SFC y Fogafín.
 <!-- /contexto -->
 
 ### Referencias

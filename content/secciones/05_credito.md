@@ -6,7 +6,7 @@ El crédito es la siguiente etapa de la vertical. Su cartera crece más rápido 
 
 ### Cartera y crecimiento
 <!-- analisis:cartera -->
-La cartera bruta de la vertical sumó {{v:cartera_bruta:universo:informe:billones}} a {{mes:informe}}, {{crec:cartera_bruta:universo}} más que un año antes, frente a {{crec:cartera_bruta:sis_ec}} de los establecimientos de crédito. Es sobre todo crédito de consumo ({{ratio:cartera_consumo:cartera_bruta:universo:informe}}), con un peso alto de la tarjeta de crédito.
+La cartera bruta de la vertical sumó {{v:cartera_bruta:universo:informe:billones}} a {{mes:informe}}, {{crec:cartera_bruta:universo}} más que un año antes, frente a {{crec:cartera_bruta:sis_ec}} de los establecimientos de crédito. Es sobre todo crédito de consumo ({{ratio:cartera_consumo:cartera_bruta:universo:informe}}), con un peso alto de la tarjeta de crédito. En {{mes:cartera_bruta}}, el consumo era {{ratio:cartera_consumo:cartera_bruta:universo:ultimo}} de la cartera.
 
 El ritmo se aceleró después del corte. En {{mes:cartera_bruta}}, la cartera llegaba a {{v:cartera_bruta:universo:ultimo:billones}}, {{crec12:cartera_bruta:universo}} más que un año antes, con el aporte de las nuevas licencias de crédito digital.
 <!-- /analisis -->
@@ -24,7 +24,7 @@ El ritmo se aceleró después del corte. En {{mes:cartera_bruta}}, la cartera ll
 <!-- analisis:intermediacion -->
 A {{mes:informe}}, la cartera de la vertical equivalía a {{ratio:cartera_bruta:depositos_total:universo:informe}} de sus depósitos; en los establecimientos de crédito, a {{ratio:cartera_bruta:depositos_total:sis_ec:informe}}. La diferencia refleja una etapa: varias entidades empezaron por la cuenta y los pagos, y construyen su oferta de crédito a medida que conocen a sus clientes.
 
-La brecha se está cerrando. En {{mes:cartera_bruta}}, la relación llegó a {{ratio:cartera_bruta:depositos_total:universo:ultimo}}. Los recursos que aún no se prestan se mantienen en liquidez e inversiones, un colchón que respalda a los depositantes y que es, a la vez, la base del crédito que viene.
+La brecha se está cerrando. En {{mes:cartera_bruta}}, la relación llegó a {{ratio:cartera_bruta:depositos_total:universo:ultimo}}, frente a {{ratio:cartera_bruta:depositos_total:sis_ec:ultimo}} en los establecimientos de crédito. Los recursos que aún no se prestan se mantienen en liquidez e inversiones, un colchón que respalda a los depositantes y que es, a la vez, la base del crédito que viene.
 <!-- /analisis -->
 
 ```grafico
@@ -39,7 +39,7 @@ Para prestar a personas sin historial crediticio, la información alternativa es
 
 ### Calidad de la cartera
 <!-- analisis:calidad -->
-La cartera de consumo vencida fue {{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}} de la cartera de consumo de la vertical a {{mes:informe}}. En los establecimientos de crédito fue {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:informe}} y en las compañías de financiamiento, {{ratio:cartera_vencida:cartera_consumo_dist:sis_cf:informe}}.
+La cartera de consumo vencida fue {{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}} de la cartera de consumo de la vertical a {{mes:informe}}. En los establecimientos de crédito fue {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:informe}} y en las compañías de financiamiento, {{ratio:cartera_vencida:cartera_consumo_dist:sis_cf:informe}}. En {{mes:cartera_vencida}}: {{ratio:cartera_vencida:cartera_consumo_dist:universo:ultimo}} en la vertical, {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:ultimo}} en los establecimientos de crédito y {{ratio:cartera_vencida:cartera_consumo_dist:sis_cf:ultimo}} en las compañías de financiamiento.
 
 El resultado es valioso porque la vertical atiende a muchas personas con poco historial crediticio. Los modelos de riesgo que usan datos transaccionales y de comportamiento digital permiten prestar a ese público sin deteriorar la calidad de la cartera. Como toda cartera joven, su mora se seguirá de cerca a medida que madure.
 <!-- /analisis -->
@@ -52,11 +52,13 @@ El resultado es valioso porque la vertical atiende a muchas personas con poco hi
 <!-- analisis:desembolsos -->
 En {{anio}}, las entidades de la vertical desembolsaron {{anual:desembolsos:universo:informe:billones}} en {{anual:creditos:universo:informe:miles}} créditos, sin contar el uso de tarjetas de crédito. De ese monto, {{anual:desembolsos_consumo:universo:informe:billones}} fueron crédito de consumo y {{anual:desembolsos_comercial:universo:informe:billones}} crédito comercial.
 
-Las tarjetas de crédito de la vertical, por su parte, registraron utilizaciones por {{anual:desembolsos_tc:universo:informe:billones}} en el año.
+Entre enero y {{mes:desembolsos}}, con el aporte de las nuevas licencias, desembolsaron {{ytd:desembolsos:universo:billones}} en {{ytd:creditos:universo:miles}} créditos: {{ytd:desembolsos_consumo:universo:billones}} en consumo y {{ytd:desembolsos_comercial:universo:billones}} en crédito comercial.
+
+Las tarjetas de crédito de la vertical, por su parte, registraron utilizaciones por {{anual:desembolsos_tc:universo:informe:billones}} en el año. Entre enero y {{mes:desembolsos_tc}} sumaron {{ytd:desembolsos_tc:universo:billones}}, {{crec_ytd:desembolsos_tc:universo}} más que en el mismo periodo de {{anio}}.
 <!-- /analisis -->
 
 <!-- analisis:tasas-credito -->
-La tasa promedio ponderada de los créditos de consumo de la vertical fue {{v:tasa_consumo:universo:ultimo:tasa}} en {{mes:tasa_consumo}}, frente a {{v:tasa_consumo:sis_ec:ultimo:tasa}} en los establecimientos de crédito y {{v:tasa_consumo:sis_cf:ultimo:tasa}} en las compañías de financiamiento.
+La tasa promedio ponderada de los créditos de consumo de la vertical fue {{v:tasa_consumo:universo:informe:tasa}} en {{mes:informe}}, frente a {{v:tasa_consumo:sis_ec:informe:tasa}} en los establecimientos de crédito y {{v:tasa_consumo:sis_cf:informe:tasa}} en las compañías de financiamiento. En {{mes:tasa_consumo}} fue {{v:tasa_consumo:universo:ultimo:tasa}}, frente a {{v:tasa_consumo:sis_ec:ultimo:tasa}} y {{v:tasa_consumo:sis_cf:ultimo:tasa}}.
 
 La comparación debe leerse con el perfil de cada cartera. Una parte importante de los clientes de la vertical tiene poco historial crediticio y un perfil de riesgo distinto al de la clientela bancaria tradicional. Para muchos de ellos, la alternativa no es un crédito bancario más barato, sino el crédito informal.
 <!-- /analisis -->
@@ -75,7 +77,11 @@ El crédito de consumo de bajo monto, de hasta 106 UVT y apertura simplificada, 
 <!-- analisis:tarjetas -->
 La tarjeta de crédito es la puerta de entrada al crédito en la vertical. A {{mes:informe}} había {{v:tarjetas_credito:universo:informe:millones}} de tarjetas de crédito vigentes, {{crec:tarjetas_credito:universo}} más que un año antes; en el sistema crecieron {{crec:tarjetas_credito:sis_ec}}. La vertical ya reúne {{part:tarjetas_credito:universo:sis_total:informe}} de las tarjetas de crédito del país.
 
+En {{mes:tarjetas_credito}} eran {{v:tarjetas_credito:universo:ultimo:millones}}, {{crec12:tarjetas_credito:universo}} más que un año antes, y {{part:tarjetas_credito:universo:sis_total:ultimo}} de las del país.
+
 A eso se suman {{v:tarjetas_debito:universo:informe:millones}} de tarjetas débito. El valor promedio de una compra con tarjeta de crédito de la vertical fue de {{ratio:tc_compras_monto:tc_compras_n:universo:informe:entero}} pesos, frente a {{ratio:tc_compras_monto:tc_compras_n:sis_ec:informe:entero}} pesos en el sistema: compras más pequeñas y frecuentes.
+
+En {{mes:tarjetas_debito}} había {{v:tarjetas_debito:universo:ultimo:millones}} de tarjetas débito y la compra promedio con tarjeta de crédito fue de {{ratio:tc_compras_monto:tc_compras_n:universo:ultimo:entero}} pesos, frente a {{ratio:tc_compras_monto:tc_compras_n:sis_ec:ultimo:entero}} pesos en el sistema.
 <!-- /analisis -->
 
 ```grafico

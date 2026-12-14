@@ -69,6 +69,24 @@ def _csv(clave: str) -> pd.DataFrame:
     return pd.read_csv(ruta, dtype=str, keep_default_na=False, low_memory=False)
 
 
+def _inicio_mes_extraccion(claves: list[str]) -> str:
+    """Primer día del mes en que se descargó la fuente (el mes en curso llega incompleto y no se usa).
+
+    Se toma la descarga más antigua de las claves; si no hay registro, el mes actual.
+    """
+    import json
+    reg = RAW / "_extraccion.json"
+    fechas = []
+    if reg.exists():
+        e = json.loads(reg.read_text(encoding="utf-8"))
+        for c in claves:
+            x = e.get(c, {})
+            if isinstance(x, dict) and x.get("extraido"):
+                fechas.append(str(x["extraido"])[:7])
+    mes = min(fechas) if fechas else pd.Timestamp.today().strftime("%Y-%m")
+    return mes + "-01"
+
+
 def _par(universo: str | list[str], sistema: str | list[str], renombrar: dict | None = None) -> pd.DataFrame:
     partes = []
     for claves, nivel in ((universo, "entidad"), (sistema, "sistema")):
@@ -90,8 +108,8 @@ def _414() -> pd.DataFrame:
     df["_semana"] = df["fecha_corte"].str.slice(0, 10)
     mejor = df.groupby(["nivel", "_semana"])["_prioridad"].transform("min")
     df = df[df["_prioridad"] == mejor].drop(columns=["_prioridad", "_semana"])
-    # Semanal: el mes en curso llega incompleto y no se usa (igual que en el 441).
-    inicio_mes = pd.Timestamp.today().strftime("%Y-%m-01")
+    # Semanal: el mes de la descarga llega incompleto y no se usa (igual que en el 441).
+    inicio_mes = _inicio_mes_extraccion(["tasas_colocacion_recientes", "tasas_colocacion_recientes_sistema"])
     return df[df["fecha_corte"].str.slice(0, 10) < inicio_mes]
 
 
@@ -101,8 +119,8 @@ def _441() -> pd.DataFrame:
         return df
     # La fuente del universo trae también los días con tasa 0; sin tasa no hay costo que ponderar.
     df = df[pd.to_numeric(df["tasa_x_monto"], errors="coerce").fillna(0) != 0]
-    # El 441 es diario: el mes en curso llega incompleto y no se usa (docs/neobancos, sección 7).
-    inicio_mes = pd.Timestamp.today().strftime("%Y-%m-01")
+    # El 441 es diario: el mes de la descarga llega incompleto y no se usa (docs/neobancos, sección 7).
+    inicio_mes = _inicio_mes_extraccion(["tasas_captacion", "tasas_captacion_sistema"])
     return df[df["fechacorte"].str.slice(0, 10) < inicio_mes]
 
 

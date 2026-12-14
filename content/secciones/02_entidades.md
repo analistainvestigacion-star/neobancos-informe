@@ -1,16 +1,20 @@
 ## II. La vertical en cifras
 
 <!-- analisis:entidades-sintesis -->
-En {{anio}}, los neobancos y las billeteras digitales vigilados por la SFC crecieron {{veces:activo:universo:sis_ec}} veces más rápido que los establecimientos de crédito, ganaron participación en el sistema y redujeron su pérdida agregada con una solvencia holgada. Es la foto de una vertical joven que ya pasó la etapa de arranque y entra en la de escala.
+En {{anio}}, los depósitos de los neobancos y las billeteras digitales vigilados por la SFC crecieron {{crec:depositos_total:universo}}, {{veces_txt:depositos_total:universo:sis_total}} veces más rápido que los del sistema financiero ({{crec:depositos_total:sis_total}}). La vertical ganó participación en el sistema y redujo su pérdida agregada, con una solvencia a la par con la de los establecimientos de crédito.
+
+Con el último dato, de {{mes:depositos_total}}, los depósitos crecían {{crec12:depositos_total:universo}} anual, frente a {{crec12:depositos_total:sis_total}} del sistema.
 <!-- /analisis -->
 
 ### Tamaño y crecimiento
 <!-- analisis:tamano -->
 A {{mes:informe}}, las entidades de la vertical sumaban activos por {{v:activo:universo:informe:billones}}, frente a {{v:activo:universo:base:billones}} un año antes. El crecimiento fue de {{crec:activo:universo}}, mientras los establecimientos de crédito crecieron {{crec:activo:sis_ec}}.
 
-Con ese ritmo, la vertical pasó de {{part:activo:universo:sis_total:base}} a {{part:activo:universo:sis_total:informe}} de los activos del sistema en un solo año. Es todavía una porción pequeña, pero es la que más rápido gana terreno: cada punto de participación representa clientes que eligieron un canal digital para manejar su dinero.
+En {{mes:activo}} sumaban {{v:activo:universo:ultimo:billones}}, {{crec12:activo:universo}} más que un año antes; el sistema creció {{crec12:activo:sis_total}}.
 
-El crecimiento es amplio. Las compañías de financiamiento digitales, que concentran el grueso del balance, crecieron {{crec:activo:grupo_cf}}; las SEDPE, especializadas en pagos y depósitos electrónicos, {{crec:activo:grupo_sedpe}}.
+Con ese ritmo, la vertical pasó de {{part:activo:universo:sis_total:base}} a {{part:activo:universo:sis_total:informe}} de los activos del sistema en un solo año, y llegó a {{part:activo:universo:sis_total:ultimo}} en {{mes:activo}}. Es todavía una porción pequeña, pero es la que más rápido gana terreno: cada punto de participación representa clientes que eligieron un canal digital para manejar su dinero.
+
+El crecimiento es amplio. Las compañías de financiamiento digitales, que concentran el grueso del balance, crecieron {{crec:activo:grupo_cf}}; las SEDPE, especializadas en pagos y depósitos electrónicos, {{crec:activo:grupo_sedpe}}. En los doce meses a {{mes:activo}}, los dos grupos crecieron {{crec12:activo:grupo_cf}} y {{crec12:activo:grupo_sedpe}}.
 <!-- /analisis -->
 
 ```grafico
@@ -23,18 +27,18 @@ El crecimiento es amplio. Las compañías de financiamiento digitales, que conce
 
 ### Participación en el sistema financiero
 <!-- analisis:participacion -->
-La ganancia de participación se ve en todos los frentes del balance. En depósitos, la vertical pasó de {{part:depositos_total:universo:sis_total:base}} a {{part:depositos_total:universo:sis_total:informe}} del sistema; en tarjetas de crédito vigentes ya reúne {{part:tarjetas_credito:universo:sis_total:informe}} del total del país.
+La ganancia de participación se ve en todos los frentes del balance. En depósitos, la vertical pasó de {{part:depositos_total:universo:sis_total:base}} a {{part:depositos_total:universo:sis_total:informe}} del sistema; en tarjetas de crédito vigentes ya reúne {{part:tarjetas_credito:universo:sis_total:informe}} del total del país. En {{mes:depositos_total}}, esas participaciones eran {{part:depositos_total:universo:sis_total:ultimo}} y {{part:tarjetas_credito:universo:sis_total:ultimo}}.
 
 Ese contraste entre el peso en el balance y el peso en productos es propio de los modelos digitales: atienden a muchas personas con saldos moderados. Por eso su huella en el número de clientes y de cuentas es mayor que su huella en pesos.
 <!-- /analisis -->
 
 ```grafico
-{"id": "participacion", "tipo": "lineas", "indicador": "activo", "part_de": "sis_total", "entidades": ["universo"], "formato": "pct", "escala_libre": true, "desde": "2024-01-31", "rotulo": "Participación de la vertical en los activos del sistema", "titulo": "La vertical llegó a {{part:activo:universo:sis_total:ultimo}} de los activos del sistema en {{fecha:activo}}", "nota": "Sistema: establecimientos de crédito y SEDPE."}
+{"id": "participacion", "tipo": "lineas", "indicador": "depositos_total", "part_de": "sis_total", "entidades": ["universo"], "formato": "pct", "escala_libre": true, "desde": "2024-01-31", "rotulo": "Participación de la vertical en los depósitos del sistema", "titulo": "La vertical llegó a {{part:depositos_total:universo:sis_total:ultimo}} de los depósitos del sistema en {{fecha:depositos_total}}", "nota": "Sistema: establecimientos de crédito y SEDPE."}
 ```
 
 ### Patrimonio y solvencia
 <!-- analisis:solvencia -->
-El crecimiento se apoya en capital. El patrimonio conjunto de la vertical llegó a {{v:patrimonio:universo:informe:billones}} a {{mes:informe}}, y la relación de solvencia total de las entidades que la reportan fue {{v:solvencia:universo:informe:dec}} %, frente a {{v:solvencia:sis_ec:informe:dec}} % de los establecimientos de crédito.
+El crecimiento se apoya en capital. El patrimonio conjunto de la vertical llegó a {{v:patrimonio:universo:informe:billones}} a {{mes:informe}}, y la relación de solvencia total de las entidades que la reportan fue {{v:solvencia:universo:informe:dec}} %, frente a {{v:solvencia:sis_ec:informe:dec}} % de los establecimientos de crédito. En {{mes:solvencia}}, el patrimonio era {{v:patrimonio:universo:ultimo:billones}} y la solvencia, {{v:solvencia:universo:ultimo:dec}} %, frente a {{v:solvencia:sis_ec:ultimo:dec}} % de los establecimientos de crédito.
 
 Ambas cifras están muy por encima del mínimo regulatorio. Las entidades digitales crecen con colchones de capital comparables a los de la banca tradicional, una señal de la disciplina con que se ha construido el segmento.
 <!-- /analisis -->
@@ -45,7 +49,7 @@ Ambas cifras están muy por encima del mínimo regulatorio. Las entidades digita
 
 ### El camino a la rentabilidad
 <!-- analisis:rentabilidad -->
-Construir una entidad financiera digital exige invertir primero en tecnología, en seguridad y en adquirir clientes, y recoger después. La vertical está en esa transición. Su resultado neto pasó de {{v:utilidad:universo:base:milm}} en {{mes:base}} a {{v:utilidad:universo:informe:milm}} en {{mes:informe}}: la pérdida se redujo en un año.
+Construir una entidad financiera digital exige invertir primero en tecnología, en seguridad y en adquirir clientes, para luego recoger los réditos. La vertical está en esa transición. Su resultado neto pasó de {{v:utilidad:universo:base:milm}} en {{mes:base}} a {{v:utilidad:universo:informe:milm}} en {{mes:informe}}: la pérdida se redujo en un año.
 
 La tendencia continuó después del corte. A {{mes:utilidad}}, el resultado acumulado del año de la vertical fue {{v:utilidad:universo:ultimo:milm}}, mientras su patrimonio llegaba a {{v:patrimonio:universo:ultimo:billones}}.
 <!-- /analisis -->

@@ -13,10 +13,14 @@ Las brechas que quedan son territoriales y de crédito. En las zonas rurales dis
 <!-- /contexto -->
 
 ### Depósitos de bajo monto
-<!-- analisis:bajo-monto -->
-Los depósitos de bajo monto son productos de apertura simplificada, pensados para quienes llegan por primera vez al sistema financiero. A {{mes:informe}}, la vertical administraba {{v:bm_cuentas:universo:informe:millones}} de estos depósitos, {{part:bm_cuentas:universo:sis_total:informe}} de los del país, con un crecimiento de {{crec:bm_cuentas:universo}} en el año.
+<!-- contexto:bajo-monto-definicion -->
+Los depósitos de bajo monto son productos de apertura simplificada y sin presencia física, pensados para quienes llegan por primera vez al sistema financiero. Los pueden ofrecer los bancos, las compañías de financiamiento, las SEDPE y las cooperativas autorizadas, y su saldo y sus débitos mensuales no pueden superar 8 salarios mínimos (Decreto 222 de 2020). Son la base de muchas billeteras digitales.
+<!-- /contexto -->
 
-Lo que más distingue a la vertical es el uso: {{ratio:bm_activos:bm_cuentas:universo:informe}} de sus depósitos de bajo monto estaban activos, frente a {{ratio:bm_activos:bm_cuentas:sis_ec:informe}} en los establecimientos de crédito. Son cuentas que las personas usan, no cuentas abiertas y olvidadas.
+<!-- analisis:bajo-monto -->
+A {{mes:informe}}, la vertical administraba {{v:bm_cuentas:universo:informe:millones}} de estos depósitos, {{part:bm_cuentas:universo:sis_total:informe}} de los del país, con un crecimiento de {{crec:bm_cuentas:universo}} en el año. En {{mes:bm_cuentas}} eran {{v:bm_cuentas:universo:ultimo:millones}}, {{part:bm_cuentas:universo:sis_total:ultimo}} de los del país.
+
+Lo que más distingue a la vertical es el uso: {{ratio:bm_activos:bm_cuentas:universo:informe}} de sus depósitos de bajo monto estaban activos, frente a {{ratio:bm_activos:bm_cuentas:sis_ec:informe}} en los establecimientos de crédito. En {{mes:bm_activos}}: {{ratio:bm_activos:bm_cuentas:universo:ultimo}} frente a {{ratio:bm_activos:bm_cuentas:sis_ec:ultimo}}. Son cuentas que las personas usan, no cuentas abiertas y olvidadas.
 <!-- /analisis -->
 
 ```grafico
@@ -29,7 +33,7 @@ Lo que más distingue a la vertical es el uso: {{ratio:bm_activos:bm_cuentas:uni
 
 ### Mujeres titulares
 <!-- analisis:sexo -->
-Las mujeres son titulares de {{ratio:bm_mujeres:bm_titulares_sexo:universo:informe}} de los depósitos de bajo monto de la vertical, calculado sobre los titulares con sexo reportado. En las cuentas de ahorro de la vertical, la participación femenina es {{ratio:ctas_ahorro_mujeres:ctas_ahorro_total:universo:informe}} del total de cuentas.
+Las mujeres son titulares de {{ratio:bm_mujeres:bm_titulares_sexo:universo:informe}} de los depósitos de bajo monto de la vertical, calculado sobre los titulares con sexo reportado. En las cuentas de ahorro de la vertical, la participación femenina es {{ratio:ctas_ahorro_mujeres:ctas_ahorro_total:universo:informe}} del total de cuentas. En {{mes:bm_mujeres}}: {{ratio:bm_mujeres:bm_titulares_sexo:universo:ultimo}} en bajo monto y {{ratio:ctas_ahorro_mujeres:ctas_ahorro_total:universo:ultimo}} en ahorro.
 
 En un país donde la brecha de género en el acceso a productos financieros persiste, los canales digitales ayudan a reducirla: quitan barreras de desplazamiento, de horario y de trámite que pesan más sobre las mujeres.
 <!-- /analisis -->
@@ -41,11 +45,11 @@ En un país donde la brecha de género en el acceso a productos financieros pers
 
 ### Para qué se usan
 <!-- analisis:transacciones -->
-En el último trimestre de {{anio}}, los depósitos de bajo monto de la vertical registraron {{v:bm_trx_total:universo:informe:millones}} de transacciones por {{v:bm_trx_total_monto:universo:informe:billones}}.
+En el último trimestre de {{anio}}, los depósitos de bajo monto de la vertical registraron {{v:bm_trx_total:universo:informe:millones}} de transacciones por {{v:bm_trx_total_monto:universo:informe:billones}}. En el trimestre terminado en {{mes:bm_trx_total}} fueron {{v:bm_trx_total:universo:ultimo:millones}} de transacciones por {{v:bm_trx_total_monto:universo:ultimo:billones}}.
 
-Las transferencias dominan: las recibidas fueron {{ratio:bm_trx_recibo:bm_trx_total:universo:informe}} de las operaciones y las enviadas, {{ratio:bm_trx_envio:bm_trx_total:universo:informe}}.
+Las transferencias dominan: las recibidas fueron {{ratio:bm_trx_recibo:bm_trx_total:universo:informe}} de las operaciones y las enviadas, {{ratio:bm_trx_envio:bm_trx_total:universo:informe}}. En el trimestre terminado en {{mes:bm_trx_total}}: {{ratio:bm_trx_recibo:bm_trx_total:universo:ultimo}} y {{ratio:bm_trx_envio:bm_trx_total:universo:ultimo}}.
 
-Los pagos sumaron {{ratio:bm_trx_pago:bm_trx_total:universo:informe}} de las transacciones, más que en los establecimientos de crédito ({{ratio:bm_trx_pago:bm_trx_total:sis_ec:informe}}). Los retiros fueron apenas {{ratio:bm_trx_retiro:bm_trx_total:universo:informe}}: el dinero circula sin salir a efectivo.
+Los pagos sumaron {{ratio:bm_trx_pago:bm_trx_total:universo:informe}} de las transacciones, más que en los establecimientos de crédito ({{ratio:bm_trx_pago:bm_trx_total:sis_ec:informe}}). Los retiros fueron apenas {{ratio:bm_trx_retiro:bm_trx_total:universo:informe}}: el dinero circula sin salir a efectivo. En el trimestre terminado en {{mes:bm_trx_total}}, los pagos fueron {{ratio:bm_trx_pago:bm_trx_total:universo:ultimo}} (establecimientos de crédito: {{ratio:bm_trx_pago:bm_trx_total:sis_ec:ultimo}}) y los retiros, {{ratio:bm_trx_retiro:bm_trx_total:universo:ultimo}}.
 <!-- /analisis -->
 
 ```grafico
@@ -55,7 +59,7 @@ Los pagos sumaron {{ratio:bm_trx_pago:bm_trx_total:universo:informe}} de las tra
 
 ### Crédito para mujeres
 <!-- analisis:credito-sexo -->
-En {{anio}}, las mujeres recibieron {{anual:desembolsos_mujer:universo:informe:milm}} en desembolsos de la vertical, sin contar tarjetas de crédito: {{ratio_anual:desembolsos_mujer:desembolsos_mujer+desembolsos_hombre:universo:informe}} del monto otorgado a personas naturales y {{ratio_anual:creditos_mujer:creditos_mujer+creditos_hombre:universo:informe}} del número de créditos.
+En {{anio}}, las mujeres recibieron {{anual:desembolsos_mujer:universo:informe:milm}} en desembolsos de la vertical, sin contar tarjetas de crédito: {{ratio_anual:desembolsos_mujer:desembolsos_mujer+desembolsos_hombre:universo:informe}} del monto otorgado a personas naturales y {{ratio_anual:creditos_mujer:creditos_mujer+creditos_hombre:universo:informe}} del número de créditos. Entre enero y {{mes:desembolsos_mujer}} recibieron {{ytd:desembolsos_mujer:universo:billones}}: {{ratio_ytd:desembolsos_mujer:desembolsos_mujer+desembolsos_hombre:universo}} del monto y {{ratio_ytd:creditos_mujer:creditos_mujer+creditos_hombre:universo}} de los créditos.
 
 Sus créditos son, en promedio, más pequeños que los de los hombres. Ampliar el monto al que acceden las mujeres, con información crediticia alternativa y productos a su medida, es una de las tareas pendientes para la vertical y para el sistema.
 <!-- /analisis -->
@@ -68,9 +72,9 @@ Por eso pesa que la mayoría de los titulares de depósitos de bajo monto de la 
 
 ### Operaciones en los canales
 <!-- analisis:canales -->
-Las operaciones son el mejor termómetro del uso. En {{anio}}, los canales de las entidades de la vertical registraron {{anual:operaciones:universo:informe:millones}} de operaciones por {{anual:monto_operaciones:universo:informe:billones}}, {{crec_anual:operaciones:universo}} más operaciones que el año anterior.
+Las operaciones muestran cuánto se usan los productos. En {{anio}}, los canales de las entidades de la vertical registraron {{anual:operaciones:universo:informe:millones}} de operaciones por {{anual:monto_operaciones:universo:informe:billones}}, {{crec_anual:operaciones:universo}} más operaciones que el año anterior.
 
-El crecimiento continuó después del corte: en {{mes:operaciones}}, la vertical registró {{v:operaciones:universo:ultimo:millones}} de operaciones en un solo mes.
+Entre enero y {{mes:operaciones}} fueron {{ytd:operaciones:universo:millones}} de operaciones por {{ytd:monto_operaciones:universo:billones}}, {{crec_ytd:operaciones:universo}} más que en el mismo periodo de {{anio}}. Solo en {{mes:operaciones}}, la vertical registró {{v:operaciones:universo:ultimo:millones}} de operaciones.
 <!-- /analisis -->
 
 ```grafico
@@ -80,7 +84,7 @@ El crecimiento continuó después del corte: en {{mes:operaciones}}, la vertical
 <!-- contexto:breb-contexto -->
 Las operaciones digitales ya dominan el sistema financiero colombiano: en 2025, 82,8 % de las operaciones se hizo por canales no presenciales, y las aplicaciones móviles concentraron 70 % del total (SFC, informe de operaciones, 2026).
 
-Bre-B aceleró esa tendencia. Entre el 6 de octubre de 2025 y enero de 2026, la mitad de sus operaciones se originó en depósitos de bajo monto (Banco de la República, 2026). Es el producto en el que la vertical tiene su mayor presencia. En su primer año superó los 116 millones de llaves registradas y movió $262 billones (Banco de la República, citado por El País, 2026).
+Bre-B aceleró esa tendencia. Entre el 6 de octubre de 2025 y enero de 2026, la mitad de sus operaciones se originó en depósitos de bajo monto (Banco de la República, 2026). Es el producto en el que la vertical tiene su mayor presencia. A septiembre de 2026 tenía 115,9 millones de llaves registradas de 36,1 millones de clientes, y en sus primeros doce meses movió $257,6 billones.
 
 Para los neobancos y las billeteras, la interoperabilidad es una oportunidad: el dinero de sus clientes puede llegar a cualquier entidad del país en segundos, y los pagos entre personas y comercios dejan de depender del efectivo.
 <!-- /contexto -->

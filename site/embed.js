@@ -81,6 +81,29 @@
     return n ? t : null;
   }
   function anioInforme() { return +D.meta.corte_informe.slice(0, 4); }
+  // Año corrido: suma de enero al último mes publicado; atras=1 da el mismo periodo del año anterior.
+  function ytd(ind, ent, atras) {
+    var u = D.ultimo[ind]; if (!u) return null;
+    var y = +u.slice(0, 4) - (atras || 0), m = u.slice(5, 7), s = serie(ind, ent), t = 0, n = 0;
+    for (var i = 0; i < s.length; i++) {
+      var f = s[i][0];
+      if (+f.slice(0, 4) === y && f.slice(5, 7) <= m) { t += s[i][1]; n++; }
+    }
+    return n ? t : null;
+  }
+  function crec12(ind, ent) {
+    var fu = D.ultimo[ind], fa = fu ? (+fu.slice(0, 4) - 1) + fu.slice(4, 7) : null;
+    var u1 = valor(ind, ent, "ultimo"), u0 = fa ? valor(ind, ent, fa) : null;
+    return u1 !== null && u0 ? u1 / u0 - 1 : null;
+  }
+  function fechaDato(ind, ent, corte) {
+    var f = resolverFecha(ind, corte), s = serie(ind, ent), mejor = null;
+    for (var i = 0; i < s.length; i++) {
+      if (s[i][0] === f) return f;
+      if (s[i][0] < f && mesesEntre(s[i][0], f) <= 3) mejor = s[i][0];
+    }
+    return mejor;
+  }
 
   // ------------------------------------------------------------- formatos
   var nf = function (d) { return new Intl.NumberFormat("es-CO", { maximumFractionDigits: d, minimumFractionDigits: d }); };
@@ -141,12 +164,30 @@
         case "v": return fmt(valor(p[1], p[2], p[3]), p[4]);
         case "crec": return fmt(crec(p[1], p[2]), "pct");
         case "crec_anual": return fmt(crecAnual(p[1], p[2]), "pct");
-        case "crec12": {
-          // Último dato frente al mismo mes del año anterior.
-          var fu = D.ultimo[p[1]], fa = fu ? (+fu.slice(0, 4) - 1) + fu.slice(4, 7) : null;
-          var u1 = valor(p[1], p[2], "ultimo"), u0 = fa ? valor(p[1], p[2], fa) : null;
-          return fmt(u1 !== null && u0 ? u1 / u0 - 1 : null, "pct");
+        case "ytd": return fmt(ytd(p[1], p[2], 0), p[3]);
+        case "crec_ytd": {
+          var y1 = ytd(p[1], p[2], 0), y0 = ytd(p[1], p[2], 1);
+          return fmt(y1 !== null && y0 ? y1 / y0 - 1 : null, "pct");
         }
+        case "ratio_ytd": {
+          var rn = ytd(p[1], p[3], 0), rd = p[2].split("+").reduce(function (t, i) {
+            var x = ytd(i, p[3], 0); return t === null || x === null ? null : t + x; }, 0);
+          return fmt(rn !== null && rd ? rn / rd : null, p[4] || "pct");
+        }
+        case "veces_txt": {
+          // {{veces_txt:ind:ent:comp[:ultimo]}} "cuatro" (redondeado), para frases como "cuatro veces más rápido".
+          var a1, a2;
+          if (p[4] === "ultimo") { a1 = crec12(p[1], p[2]); a2 = crec12(p[1], p[3]); }
+          else { a1 = crec(p[1], p[2]); a2 = crec(p[1], p[3]); }
+          if (a1 === null || !a2) return "n.d.";
+          var k = Math.round(a1 / a2);
+          return ["cero", "una", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez"][k] || String(k);
+        }
+        case "mes_en": {
+          // Mes del dato que realmente se usa en un corte (p. ej. Fogafín no publica diciembre).
+          return fmtMes(fechaDato(p[1], p[2] || "universo", p[3] || "informe"));
+        }
+        case "crec12": return fmt(crec12(p[1], p[2]), "pct");
         case "anual": return fmt(anual(p[1], p[2], p[3] === "informe" || !p[3] ? anioInforme() : p[3]), p[4]);
         case "part": {
           var a = valor(p[1], p[2], p[4]), b = valor(p[1], p[3], p[4]);
@@ -382,6 +423,7 @@
       (c.unidad ? ' <span class="nb-stat-u">' + rellenar(c.unidad) + "</span>" : "") +
       (c.vs ? ' <span class="nb-stat-vs">' + rellenar(c.vs) + "</span>" : "") + "</p>" +
       '<p class="nb-stat-l">' + rellenar(c.texto) + "</p>" +
+      (c.reciente ? '<p class="nb-stat-l2">' + rellenar(c.reciente) + "</p>" : "") +
       (c.fuente ? '<p class="nb-stat-src">Fuente: ' + rellenar(c.fuente) + "</p>" : "") + "</div>";
   }
 
@@ -438,6 +480,8 @@
     "#cf-neobancos .nb-stat-u{font-size:.5em;font-weight:400;letter-spacing:0}",
     "#cf-neobancos .nb-stat-vs{font-size:.42em;font-weight:400;color:var(--muted);letter-spacing:0}",
     "#cf-neobancos .nb-stat-l{font-size:1rem;line-height:1.55;margin-bottom:16px}",
+    "#cf-neobancos .nb-stat-l2{font-size:.9rem;line-height:1.5;color:var(--muted);margin:-6px 0 16px;padding-top:10px;border-top:1px solid var(--line)}",
+    "#cf-neobancos .nb-stats-src{margin-top:22px;line-height:1.6}",
     "#cf-neobancos .nb-stat-src{margin-top:auto;font-family:var(--mono);font-weight:500;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-ink)}",
     // cita
     "#cf-neobancos .nb-quote{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(120deg,var(--cream) 0%,var(--lime) 100%);padding:90px 40px}",
@@ -552,7 +596,8 @@
       h += '<section class="nb-sec-stats"><div class="nb-inner"><p class="nb-mono nb-kicker">' + rellenar(L.cifras.kicker) + "</p>" +
         '<h2 class="nb-h2">' + rellenar(L.cifras.titulo) + "</h2>" +
         '<p class="nb-h2-sub">' + rellenar(L.cifras.subtitulo) + "</p>" +
-        '<div class="nb-stats">' + (L.cifras.items || []).map(tarjeta).join("") + "</div></div></section>";
+        '<div class="nb-stats">' + (L.cifras.items || []).map(tarjeta).join("") + "</div>" +
+        (L.cifras.fuente ? '<p class="nb-stat-src nb-stats-src">' + rellenar(L.cifras.fuente) + "</p>" : "") + "</div></section>";
     }
     if (L.cita) {
       h += '<section class="nb-quote"><div class="nb-inner"><figure><blockquote><p>«' + rellenar(L.cita.texto) + "»</p></blockquote>" +

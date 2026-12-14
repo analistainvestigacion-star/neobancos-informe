@@ -451,7 +451,10 @@ COCIENTES = [("patrimonio_tecnico", "_den_solv", "solvencia", 100)]
 
 
 # Sumas derivadas: (nombre, [componentes])
-SUMAS = [("bm_titulares_sexo", ["bm_mujeres", "bm_hombres"])]
+SUMAS = [("bm_titulares_sexo", ["bm_mujeres", "bm_hombres"]),
+         # Clientes de depósitos sumados por producto (una persona con dos productos cuenta dos veces,
+         # igual en la vertical y en el sistema).
+         ("clientes_dep_total", ["clientes_ahorro", "clientes_cdt", "clientes_depelec", "clientes_ctacte"])]
 
 
 def calcular_tasas(df: pd.DataFrame) -> pd.DataFrame:

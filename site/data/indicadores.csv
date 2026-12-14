@@ -13944,6 +13944,672 @@ sis_total,2026-06-30,clientes_ctacte,2618948.0,"SFC, captaciones por rangos",Sis
 sis_total,2026-07-31,clientes_ctacte,2617798.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
 sis_total,2026-08-31,clientes_ctacte,2614654.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
 sis_total,2026-09-30,clientes_ctacte,2612070.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+grupo_cf,2015-01-31,clientes_dep_total,29534.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-02-28,clientes_dep_total,30251.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-03-31,clientes_dep_total,31177.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-04-30,clientes_dep_total,31886.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-05-31,clientes_dep_total,32795.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-06-30,clientes_dep_total,33525.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-07-31,clientes_dep_total,34344.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-08-31,clientes_dep_total,35084.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-09-30,clientes_dep_total,36232.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-10-31,clientes_dep_total,29571.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-11-30,clientes_dep_total,30634.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2015-12-31,clientes_dep_total,39316.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-01-31,clientes_dep_total,39993.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-02-29,clientes_dep_total,40810.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-03-31,clientes_dep_total,41362.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-04-30,clientes_dep_total,42438.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-05-31,clientes_dep_total,43334.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-06-30,clientes_dep_total,44016.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-07-31,clientes_dep_total,44608.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-08-31,clientes_dep_total,45453.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-09-30,clientes_dep_total,46152.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-10-31,clientes_dep_total,47137.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-11-30,clientes_dep_total,48173.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2016-12-31,clientes_dep_total,49047.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-01-31,clientes_dep_total,49612.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-02-28,clientes_dep_total,49982.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-03-31,clientes_dep_total,50301.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-04-30,clientes_dep_total,50122.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-05-31,clientes_dep_total,50326.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-06-30,clientes_dep_total,50486.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-07-31,clientes_dep_total,50675.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-08-31,clientes_dep_total,50803.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-09-30,clientes_dep_total,50914.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-10-31,clientes_dep_total,51157.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-11-30,clientes_dep_total,51347.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2017-12-31,clientes_dep_total,51513.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-01-31,clientes_dep_total,51795.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-02-28,clientes_dep_total,52049.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-03-31,clientes_dep_total,52431.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-04-30,clientes_dep_total,52698.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-05-31,clientes_dep_total,52901.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-06-30,clientes_dep_total,53202.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-07-31,clientes_dep_total,53435.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-08-31,clientes_dep_total,53687.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-09-30,clientes_dep_total,53876.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-10-31,clientes_dep_total,54153.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-11-30,clientes_dep_total,54410.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2018-12-31,clientes_dep_total,54551.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-01-31,clientes_dep_total,54842.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-02-28,clientes_dep_total,55142.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-03-31,clientes_dep_total,55443.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-04-30,clientes_dep_total,55640.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-05-31,clientes_dep_total,55993.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-06-30,clientes_dep_total,56172.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-07-31,clientes_dep_total,56332.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-08-31,clientes_dep_total,56623.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-09-30,clientes_dep_total,56918.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-10-31,clientes_dep_total,57204.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-11-30,clientes_dep_total,57866.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2019-12-31,clientes_dep_total,57666.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-01-31,clientes_dep_total,57858.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-02-29,clientes_dep_total,57937.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-03-31,clientes_dep_total,58194.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-04-30,clientes_dep_total,58401.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-05-31,clientes_dep_total,42138.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-06-30,clientes_dep_total,44982.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-07-31,clientes_dep_total,52329.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-08-31,clientes_dep_total,56854.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-09-30,clientes_dep_total,68218.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-10-31,clientes_dep_total,89600.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-11-30,clientes_dep_total,93072.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2020-12-31,clientes_dep_total,103247.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-01-31,clientes_dep_total,105850.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-02-28,clientes_dep_total,106715.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-03-31,clientes_dep_total,111726.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-04-30,clientes_dep_total,125403.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-05-31,clientes_dep_total,129633.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-06-30,clientes_dep_total,135953.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-07-31,clientes_dep_total,151237.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-08-31,clientes_dep_total,163296.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-09-30,clientes_dep_total,170619.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-10-31,clientes_dep_total,179357.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-11-30,clientes_dep_total,187130.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2021-12-31,clientes_dep_total,198893.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-01-31,clientes_dep_total,209429.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-02-28,clientes_dep_total,233155.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-03-31,clientes_dep_total,241366.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-04-30,clientes_dep_total,246662.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-05-31,clientes_dep_total,251406.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-06-30,clientes_dep_total,258040.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-07-31,clientes_dep_total,261841.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-08-31,clientes_dep_total,276733.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-09-30,clientes_dep_total,280032.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-10-31,clientes_dep_total,282171.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-11-30,clientes_dep_total,281257.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2022-12-31,clientes_dep_total,281225.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-01-31,clientes_dep_total,284417.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-02-28,clientes_dep_total,292131.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-03-31,clientes_dep_total,357205.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-04-30,clientes_dep_total,394170.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-05-31,clientes_dep_total,431532.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-06-30,clientes_dep_total,1482300.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-07-31,clientes_dep_total,1528249.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-08-31,clientes_dep_total,1583454.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-09-30,clientes_dep_total,1621188.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-10-31,clientes_dep_total,1658903.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-11-30,clientes_dep_total,1689742.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2023-12-31,clientes_dep_total,1703239.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-01-31,clientes_dep_total,1718998.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-02-29,clientes_dep_total,1733179.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-03-31,clientes_dep_total,1747442.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-04-30,clientes_dep_total,1754966.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-05-31,clientes_dep_total,1924873.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-06-30,clientes_dep_total,1884041.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-07-31,clientes_dep_total,2207739.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-08-31,clientes_dep_total,2507950.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-09-30,clientes_dep_total,2759795.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-10-31,clientes_dep_total,2978352.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-11-30,clientes_dep_total,3161285.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2024-12-31,clientes_dep_total,3324917.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-01-31,clientes_dep_total,3516841.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-02-28,clientes_dep_total,3731915.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-03-31,clientes_dep_total,4034268.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-04-30,clientes_dep_total,4205524.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-05-31,clientes_dep_total,4407577.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-06-30,clientes_dep_total,4547475.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-07-31,clientes_dep_total,4729256.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-08-31,clientes_dep_total,4926666.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-09-30,clientes_dep_total,5108558.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-10-31,clientes_dep_total,5277761.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-11-30,clientes_dep_total,5431625.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2025-12-31,clientes_dep_total,5587605.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2026-01-31,clientes_dep_total,5812031.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2026-02-28,clientes_dep_total,6050667.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2026-03-31,clientes_dep_total,6308512.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2026-04-30,clientes_dep_total,6551305.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2026-05-31,clientes_dep_total,6817060.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2026-06-30,clientes_dep_total,7091413.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2026-07-31,clientes_dep_total,7414553.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2026-08-31,clientes_dep_total,7717917.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_cf,2026-09-30,clientes_dep_total,8155447.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
+grupo_sedpe,2018-07-31,clientes_dep_total,3051.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2018-08-31,clientes_dep_total,3403.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2018-09-30,clientes_dep_total,4592.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2018-10-31,clientes_dep_total,12549.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2018-11-30,clientes_dep_total,18097.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2018-12-31,clientes_dep_total,20458.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-01-31,clientes_dep_total,22855.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-02-28,clientes_dep_total,29745.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-03-31,clientes_dep_total,40099.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-04-30,clientes_dep_total,90406.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-05-31,clientes_dep_total,93211.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-06-30,clientes_dep_total,107051.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-07-31,clientes_dep_total,146878.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-08-31,clientes_dep_total,206839.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-09-30,clientes_dep_total,236896.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-10-31,clientes_dep_total,290891.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-11-30,clientes_dep_total,323066.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2019-12-31,clientes_dep_total,379346.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-01-31,clientes_dep_total,399417.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-02-29,clientes_dep_total,434510.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-03-31,clientes_dep_total,463931.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-04-30,clientes_dep_total,572387.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-05-31,clientes_dep_total,768993.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-06-30,clientes_dep_total,926059.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-07-31,clientes_dep_total,1010319.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-08-31,clientes_dep_total,1083031.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-09-30,clientes_dep_total,1086189.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-10-31,clientes_dep_total,1162251.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-11-30,clientes_dep_total,1225706.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2020-12-31,clientes_dep_total,1307291.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-01-31,clientes_dep_total,1400999.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-02-28,clientes_dep_total,1452781.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-03-31,clientes_dep_total,1550103.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-04-30,clientes_dep_total,1614507.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-05-31,clientes_dep_total,1695783.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-06-30,clientes_dep_total,1773932.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-07-31,clientes_dep_total,1843896.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-08-31,clientes_dep_total,1913446.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-09-30,clientes_dep_total,1989252.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-10-31,clientes_dep_total,2078448.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-11-30,clientes_dep_total,2178499.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2021-12-31,clientes_dep_total,2305795.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-01-31,clientes_dep_total,2392235.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-02-28,clientes_dep_total,2464783.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-03-31,clientes_dep_total,3497913.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-04-30,clientes_dep_total,3639097.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-05-31,clientes_dep_total,3768028.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-06-30,clientes_dep_total,3907637.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-07-31,clientes_dep_total,4075137.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-08-31,clientes_dep_total,4178003.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-09-30,clientes_dep_total,4366557.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-10-31,clientes_dep_total,4505873.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-11-30,clientes_dep_total,4631063.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2022-12-31,clientes_dep_total,4782953.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-01-31,clientes_dep_total,4923213.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-02-28,clientes_dep_total,5068742.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-03-31,clientes_dep_total,5231683.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-04-30,clientes_dep_total,5382645.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-05-31,clientes_dep_total,5591727.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-06-30,clientes_dep_total,5746105.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-07-31,clientes_dep_total,5898188.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-08-31,clientes_dep_total,6055134.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-09-30,clientes_dep_total,6227317.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-10-31,clientes_dep_total,6370504.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-11-30,clientes_dep_total,6513919.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2023-12-31,clientes_dep_total,6624534.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-01-31,clientes_dep_total,6753028.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-02-29,clientes_dep_total,6895968.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-03-31,clientes_dep_total,7034310.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-04-30,clientes_dep_total,7215965.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-05-31,clientes_dep_total,7396979.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-06-30,clientes_dep_total,7540256.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-07-31,clientes_dep_total,7715650.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-08-31,clientes_dep_total,7883123.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-09-30,clientes_dep_total,8041380.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-10-31,clientes_dep_total,8234531.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-11-30,clientes_dep_total,8396895.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2024-12-31,clientes_dep_total,8584664.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-01-31,clientes_dep_total,8675790.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-02-28,clientes_dep_total,8779902.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-03-31,clientes_dep_total,8867417.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-04-30,clientes_dep_total,8942315.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-05-31,clientes_dep_total,9058793.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-06-30,clientes_dep_total,9132932.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-07-31,clientes_dep_total,9219992.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-08-31,clientes_dep_total,9282027.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-09-30,clientes_dep_total,9367858.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-10-31,clientes_dep_total,9508043.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-11-30,clientes_dep_total,9667660.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2025-12-31,clientes_dep_total,9800330.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2026-01-31,clientes_dep_total,9901130.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2026-02-28,clientes_dep_total,9989201.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2026-03-31,clientes_dep_total,10106263.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2026-04-30,clientes_dep_total,10207436.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2026-05-31,clientes_dep_total,10323490.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2026-06-30,clientes_dep_total,10435701.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2026-07-31,clientes_dep_total,10529743.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2026-08-31,clientes_dep_total,10618791.0,"SFC, captaciones por rangos",SEDPE
+grupo_sedpe,2026-09-30,clientes_dep_total,10701943.0,"SFC, captaciones por rangos",SEDPE
+sis_bancos,2022-01-31,clientes_dep_total,100653863.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-02-28,clientes_dep_total,101562299.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-03-31,clientes_dep_total,101497788.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-04-30,clientes_dep_total,102650124.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-05-31,clientes_dep_total,103789835.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-06-30,clientes_dep_total,104847755.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-07-31,clientes_dep_total,106587906.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-08-31,clientes_dep_total,107828502.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-09-30,clientes_dep_total,108552292.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-10-31,clientes_dep_total,109644346.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-11-30,clientes_dep_total,110342632.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2022-12-31,clientes_dep_total,110731276.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-01-31,clientes_dep_total,111874011.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-02-28,clientes_dep_total,112753862.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-03-31,clientes_dep_total,113412507.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-04-30,clientes_dep_total,114354619.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-05-31,clientes_dep_total,115298270.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-06-30,clientes_dep_total,115896090.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-07-31,clientes_dep_total,117002424.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-08-31,clientes_dep_total,117899170.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-09-30,clientes_dep_total,119156080.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-10-31,clientes_dep_total,119949875.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-11-30,clientes_dep_total,121068360.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2023-12-31,clientes_dep_total,121574975.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-01-31,clientes_dep_total,122579576.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-02-29,clientes_dep_total,123205305.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-03-31,clientes_dep_total,123581805.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-04-30,clientes_dep_total,124322570.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-05-31,clientes_dep_total,124999582.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-06-30,clientes_dep_total,125539097.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-07-31,clientes_dep_total,126056423.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-08-31,clientes_dep_total,126573444.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-09-30,clientes_dep_total,127043740.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-10-31,clientes_dep_total,127862469.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-11-30,clientes_dep_total,128735581.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2024-12-31,clientes_dep_total,129014967.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-01-31,clientes_dep_total,130153445.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-02-28,clientes_dep_total,129723855.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-03-31,clientes_dep_total,130114654.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-04-30,clientes_dep_total,130583237.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-05-31,clientes_dep_total,131375847.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-06-30,clientes_dep_total,131889457.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-07-31,clientes_dep_total,132735318.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-08-31,clientes_dep_total,133590261.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-09-30,clientes_dep_total,133821775.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-10-31,clientes_dep_total,134406067.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-11-30,clientes_dep_total,134951216.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2025-12-31,clientes_dep_total,135459808.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2026-01-31,clientes_dep_total,136102642.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2026-02-28,clientes_dep_total,136757021.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2026-03-31,clientes_dep_total,137370644.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2026-04-30,clientes_dep_total,137973036.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2026-05-31,clientes_dep_total,138520103.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2026-06-30,clientes_dep_total,138992853.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2026-07-31,clientes_dep_total,139532860.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2026-08-31,clientes_dep_total,139844743.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_bancos,2026-09-30,clientes_dep_total,118862123.0,"SFC, captaciones por rangos",Bancos (sistema)
+sis_cf,2022-01-31,clientes_dep_total,753895.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-02-28,clientes_dep_total,790201.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-03-31,clientes_dep_total,822037.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-04-30,clientes_dep_total,846281.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-05-31,clientes_dep_total,866797.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-06-30,clientes_dep_total,884848.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-07-31,clientes_dep_total,438493.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-08-31,clientes_dep_total,435656.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-09-30,clientes_dep_total,488943.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-10-31,clientes_dep_total,518804.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-11-30,clientes_dep_total,538639.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2022-12-31,clientes_dep_total,561448.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-01-31,clientes_dep_total,576781.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-02-28,clientes_dep_total,598975.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-03-31,clientes_dep_total,675835.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-04-30,clientes_dep_total,694172.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-05-31,clientes_dep_total,783128.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-06-30,clientes_dep_total,1860482.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-07-31,clientes_dep_total,1897974.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-08-31,clientes_dep_total,2010658.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-09-30,clientes_dep_total,2073847.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-10-31,clientes_dep_total,2139167.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-11-30,clientes_dep_total,2188749.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2023-12-31,clientes_dep_total,2217434.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-01-31,clientes_dep_total,2252975.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-02-29,clientes_dep_total,2283392.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-03-31,clientes_dep_total,2354174.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-04-30,clientes_dep_total,2377176.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-05-31,clientes_dep_total,2568074.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-06-30,clientes_dep_total,2539756.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-07-31,clientes_dep_total,2874288.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-08-31,clientes_dep_total,3182140.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-09-30,clientes_dep_total,3441426.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-10-31,clientes_dep_total,3666537.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-11-30,clientes_dep_total,3856574.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2024-12-31,clientes_dep_total,4029708.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-01-31,clientes_dep_total,4219317.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-02-28,clientes_dep_total,4448460.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-03-31,clientes_dep_total,4769458.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-04-30,clientes_dep_total,4954728.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-05-31,clientes_dep_total,5166730.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-06-30,clientes_dep_total,5315365.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-07-31,clientes_dep_total,5507707.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-08-31,clientes_dep_total,5712123.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-09-30,clientes_dep_total,5899003.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-10-31,clientes_dep_total,6071306.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-11-30,clientes_dep_total,6227619.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2025-12-31,clientes_dep_total,6381925.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2026-01-31,clientes_dep_total,6609026.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2026-02-28,clientes_dep_total,6857401.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2026-03-31,clientes_dep_total,7112101.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2026-04-30,clientes_dep_total,7353197.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2026-05-31,clientes_dep_total,7621545.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2026-06-30,clientes_dep_total,7898146.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2026-07-31,clientes_dep_total,8223653.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2026-08-31,clientes_dep_total,8529201.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_cf,2026-09-30,clientes_dep_total,38250868.0,"SFC, captaciones por rangos",Compañías de financiamiento (sistema)
+sis_ec,2022-01-31,clientes_dep_total,102424700.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-02-28,clientes_dep_total,103377135.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-03-31,clientes_dep_total,103352972.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-04-30,clientes_dep_total,104535837.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-05-31,clientes_dep_total,105703173.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-06-30,clientes_dep_total,106784268.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-07-31,clientes_dep_total,108084672.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-08-31,clientes_dep_total,109330062.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-09-30,clientes_dep_total,110102844.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-10-31,clientes_dep_total,111231154.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-11-30,clientes_dep_total,111955924.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2022-12-31,clientes_dep_total,112372122.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-01-31,clientes_dep_total,113536438.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-02-28,clientes_dep_total,114444557.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-03-31,clientes_dep_total,115186706.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-04-30,clientes_dep_total,116152608.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-05-31,clientes_dep_total,117190805.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-06-30,clientes_dep_total,118870156.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-07-31,clientes_dep_total,120013920.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-08-31,clientes_dep_total,121028779.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-09-30,clientes_dep_total,122349146.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-10-31,clientes_dep_total,123213988.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-11-30,clientes_dep_total,124384893.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2023-12-31,clientes_dep_total,124921737.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-01-31,clientes_dep_total,125965996.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-02-29,clientes_dep_total,126627063.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-03-31,clientes_dep_total,127028600.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-04-30,clientes_dep_total,127797750.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-05-31,clientes_dep_total,128670561.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-06-30,clientes_dep_total,129185100.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-07-31,clientes_dep_total,130041865.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-08-31,clientes_dep_total,130872148.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-09-30,clientes_dep_total,131600040.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-10-31,clientes_dep_total,132648562.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-11-30,clientes_dep_total,133716108.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2024-12-31,clientes_dep_total,134170453.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-01-31,clientes_dep_total,135503130.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-02-28,clientes_dep_total,135313528.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-03-31,clientes_dep_total,136030081.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-04-30,clientes_dep_total,136688642.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-05-31,clientes_dep_total,137698331.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-06-30,clientes_dep_total,138363184.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-07-31,clientes_dep_total,139384547.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-08-31,clientes_dep_total,140435919.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-09-30,clientes_dep_total,140859061.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-10-31,clientes_dep_total,141621007.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-11-30,clientes_dep_total,142326464.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2025-12-31,clientes_dep_total,142991919.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2026-01-31,clientes_dep_total,143866368.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2026-02-28,clientes_dep_total,144775029.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2026-03-31,clientes_dep_total,145647322.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2026-04-30,clientes_dep_total,146495180.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2026-05-31,clientes_dep_total,147315760.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2026-06-30,clientes_dep_total,148068905.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2026-07-31,clientes_dep_total,148940644.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2026-08-31,clientes_dep_total,149563466.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_ec,2026-09-30,clientes_dep_total,158296915.0,"SFC, captaciones por rangos",Establecimientos de crédito
+sis_sedpe,2022-01-31,clientes_dep_total,2392235.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-02-28,clientes_dep_total,2464783.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-03-31,clientes_dep_total,3497913.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-04-30,clientes_dep_total,3639097.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-05-31,clientes_dep_total,3768028.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-06-30,clientes_dep_total,3907637.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-07-31,clientes_dep_total,4075137.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-08-31,clientes_dep_total,4178003.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-09-30,clientes_dep_total,4366557.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-10-31,clientes_dep_total,4505873.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-11-30,clientes_dep_total,4631063.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2022-12-31,clientes_dep_total,4782953.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-01-31,clientes_dep_total,4923213.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-02-28,clientes_dep_total,5068742.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-03-31,clientes_dep_total,5231683.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-04-30,clientes_dep_total,5382645.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-05-31,clientes_dep_total,5591727.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-06-30,clientes_dep_total,5746105.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-07-31,clientes_dep_total,5898188.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-08-31,clientes_dep_total,6055134.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-09-30,clientes_dep_total,6227317.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-10-31,clientes_dep_total,6370504.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-11-30,clientes_dep_total,6513919.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2023-12-31,clientes_dep_total,6624534.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-01-31,clientes_dep_total,6753028.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-02-29,clientes_dep_total,6895968.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-03-31,clientes_dep_total,7034310.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-04-30,clientes_dep_total,7215965.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-05-31,clientes_dep_total,7396979.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-06-30,clientes_dep_total,7540256.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-07-31,clientes_dep_total,7715650.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-08-31,clientes_dep_total,7883123.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-09-30,clientes_dep_total,8041380.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-10-31,clientes_dep_total,8234531.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-11-30,clientes_dep_total,8396895.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2024-12-31,clientes_dep_total,8584664.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-01-31,clientes_dep_total,8675790.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-02-28,clientes_dep_total,8779902.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-03-31,clientes_dep_total,8867417.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-04-30,clientes_dep_total,8942315.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-05-31,clientes_dep_total,9058793.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-06-30,clientes_dep_total,9132932.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-07-31,clientes_dep_total,9219992.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-08-31,clientes_dep_total,9282027.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-09-30,clientes_dep_total,9367858.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-10-31,clientes_dep_total,9508043.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-11-30,clientes_dep_total,9667660.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2025-12-31,clientes_dep_total,9800530.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2026-01-31,clientes_dep_total,9901364.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2026-02-28,clientes_dep_total,9989468.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2026-03-31,clientes_dep_total,10106569.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2026-04-30,clientes_dep_total,10207862.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2026-05-31,clientes_dep_total,10324187.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2026-06-30,clientes_dep_total,10437138.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2026-07-31,clientes_dep_total,10535495.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2026-08-31,clientes_dep_total,10627764.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_sedpe,2026-09-30,clientes_dep_total,10713509.0,"SFC, captaciones por rangos",SEDPE (sistema)
+sis_total,2022-01-31,clientes_dep_total,104816935.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-02-28,clientes_dep_total,105841918.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-03-31,clientes_dep_total,106850885.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-04-30,clientes_dep_total,108174934.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-05-31,clientes_dep_total,109471201.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-06-30,clientes_dep_total,110691905.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-07-31,clientes_dep_total,112159809.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-08-31,clientes_dep_total,113508065.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-09-30,clientes_dep_total,114469401.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-10-31,clientes_dep_total,115737027.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-11-30,clientes_dep_total,116586987.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2022-12-31,clientes_dep_total,117155075.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-01-31,clientes_dep_total,118459651.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-02-28,clientes_dep_total,119513299.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-03-31,clientes_dep_total,120418389.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-04-30,clientes_dep_total,121535253.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-05-31,clientes_dep_total,122782532.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-06-30,clientes_dep_total,124616261.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-07-31,clientes_dep_total,125912108.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-08-31,clientes_dep_total,127083913.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-09-30,clientes_dep_total,128576463.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-10-31,clientes_dep_total,129584492.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-11-30,clientes_dep_total,130898812.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2023-12-31,clientes_dep_total,131546271.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-01-31,clientes_dep_total,132719024.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-02-29,clientes_dep_total,133523031.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-03-31,clientes_dep_total,134062910.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-04-30,clientes_dep_total,135013715.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-05-31,clientes_dep_total,136067540.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-06-30,clientes_dep_total,136725356.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-07-31,clientes_dep_total,137757515.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-08-31,clientes_dep_total,138755271.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-09-30,clientes_dep_total,139641420.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-10-31,clientes_dep_total,140883093.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-11-30,clientes_dep_total,142113003.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2024-12-31,clientes_dep_total,142755117.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-01-31,clientes_dep_total,144178920.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-02-28,clientes_dep_total,144093430.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-03-31,clientes_dep_total,144897498.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-04-30,clientes_dep_total,145630957.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-05-31,clientes_dep_total,146757124.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-06-30,clientes_dep_total,147496116.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-07-31,clientes_dep_total,148604539.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-08-31,clientes_dep_total,149717946.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-09-30,clientes_dep_total,150226919.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-10-31,clientes_dep_total,151129050.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-11-30,clientes_dep_total,151994124.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2025-12-31,clientes_dep_total,152792449.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2026-01-31,clientes_dep_total,153767732.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2026-02-28,clientes_dep_total,154764497.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2026-03-31,clientes_dep_total,155753891.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2026-04-30,clientes_dep_total,156703042.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2026-05-31,clientes_dep_total,157639947.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2026-06-30,clientes_dep_total,158506043.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2026-07-31,clientes_dep_total,159476139.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2026-08-31,clientes_dep_total,160191230.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+sis_total,2026-09-30,clientes_dep_total,169010424.0,"SFC, captaciones por rangos",Sistema (establecimientos de crédito y SEDPE)
+universo,2015-01-31,clientes_dep_total,29534.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-02-28,clientes_dep_total,30251.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-03-31,clientes_dep_total,31177.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-04-30,clientes_dep_total,31886.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-05-31,clientes_dep_total,32795.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-06-30,clientes_dep_total,33525.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-07-31,clientes_dep_total,34344.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-08-31,clientes_dep_total,35084.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-09-30,clientes_dep_total,36232.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-10-31,clientes_dep_total,29571.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-11-30,clientes_dep_total,30634.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2015-12-31,clientes_dep_total,39316.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-01-31,clientes_dep_total,39993.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-02-29,clientes_dep_total,40810.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-03-31,clientes_dep_total,41362.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-04-30,clientes_dep_total,42438.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-05-31,clientes_dep_total,43334.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-06-30,clientes_dep_total,44016.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-07-31,clientes_dep_total,44608.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-08-31,clientes_dep_total,45453.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-09-30,clientes_dep_total,46152.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-10-31,clientes_dep_total,47137.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-11-30,clientes_dep_total,48173.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2016-12-31,clientes_dep_total,49047.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-01-31,clientes_dep_total,49612.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-02-28,clientes_dep_total,49982.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-03-31,clientes_dep_total,50301.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-04-30,clientes_dep_total,50122.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-05-31,clientes_dep_total,50326.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-06-30,clientes_dep_total,50486.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-07-31,clientes_dep_total,50675.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-08-31,clientes_dep_total,50803.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-09-30,clientes_dep_total,50914.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-10-31,clientes_dep_total,51157.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-11-30,clientes_dep_total,51347.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2017-12-31,clientes_dep_total,51513.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-01-31,clientes_dep_total,51795.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-02-28,clientes_dep_total,52049.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-03-31,clientes_dep_total,52431.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-04-30,clientes_dep_total,52698.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-05-31,clientes_dep_total,52901.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-06-30,clientes_dep_total,53202.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-07-31,clientes_dep_total,56486.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-08-31,clientes_dep_total,57090.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-09-30,clientes_dep_total,58468.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-10-31,clientes_dep_total,66702.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-11-30,clientes_dep_total,72507.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2018-12-31,clientes_dep_total,75009.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-01-31,clientes_dep_total,77697.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-02-28,clientes_dep_total,84887.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-03-31,clientes_dep_total,95542.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-04-30,clientes_dep_total,146046.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-05-31,clientes_dep_total,149204.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-06-30,clientes_dep_total,163223.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-07-31,clientes_dep_total,203210.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-08-31,clientes_dep_total,263462.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-09-30,clientes_dep_total,293814.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-10-31,clientes_dep_total,348095.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-11-30,clientes_dep_total,380932.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2019-12-31,clientes_dep_total,437012.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-01-31,clientes_dep_total,457275.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-02-29,clientes_dep_total,492447.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-03-31,clientes_dep_total,522125.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-04-30,clientes_dep_total,630788.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-05-31,clientes_dep_total,811131.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-06-30,clientes_dep_total,971041.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-07-31,clientes_dep_total,1062648.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-08-31,clientes_dep_total,1139885.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-09-30,clientes_dep_total,1154407.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-10-31,clientes_dep_total,1251851.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-11-30,clientes_dep_total,1318778.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2020-12-31,clientes_dep_total,1410538.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-01-31,clientes_dep_total,1506849.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-02-28,clientes_dep_total,1559496.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-03-31,clientes_dep_total,1661829.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-04-30,clientes_dep_total,1739910.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-05-31,clientes_dep_total,1825416.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-06-30,clientes_dep_total,1909885.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-07-31,clientes_dep_total,1995133.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-08-31,clientes_dep_total,2076773.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-09-30,clientes_dep_total,2159904.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-10-31,clientes_dep_total,2257845.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-11-30,clientes_dep_total,2365772.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2021-12-31,clientes_dep_total,2504935.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-01-31,clientes_dep_total,2602023.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-02-28,clientes_dep_total,2699244.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-03-31,clientes_dep_total,3742034.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-04-30,clientes_dep_total,3892049.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-05-31,clientes_dep_total,4030808.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-06-30,clientes_dep_total,4181586.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-07-31,clientes_dep_total,4359523.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-08-31,clientes_dep_total,4488283.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-09-30,clientes_dep_total,4696204.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-10-31,clientes_dep_total,4852348.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-11-30,clientes_dep_total,4992347.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2022-12-31,clientes_dep_total,5152274.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-01-31,clientes_dep_total,5308072.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-02-28,clientes_dep_total,5479176.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-03-31,clientes_dep_total,5733399.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-04-30,clientes_dep_total,5944396.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-05-31,clientes_dep_total,6205790.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-06-30,clientes_dep_total,7421275.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-07-31,clientes_dep_total,7691203.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-08-31,clientes_dep_total,7914615.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-09-30,clientes_dep_total,8143625.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-10-31,clientes_dep_total,8334955.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-11-30,clientes_dep_total,8518323.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2023-12-31,clientes_dep_total,8662885.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-01-31,clientes_dep_total,8814953.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-02-29,clientes_dep_total,8982505.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-03-31,clientes_dep_total,9145169.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-04-30,clientes_dep_total,9344051.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-05-31,clientes_dep_total,9704755.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-06-30,clientes_dep_total,9817006.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-07-31,clientes_dep_total,10329437.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-08-31,clientes_dep_total,10816010.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-09-30,clientes_dep_total,11246092.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-10-31,clientes_dep_total,11681651.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-11-30,clientes_dep_total,12046579.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2024-12-31,clientes_dep_total,12387812.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-01-31,clientes_dep_total,12624446.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-02-28,clientes_dep_total,13039531.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-03-31,clientes_dep_total,13262240.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-04-30,clientes_dep_total,13506760.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-05-31,clientes_dep_total,13823434.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-06-30,clientes_dep_total,14043397.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-07-31,clientes_dep_total,14308955.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-08-31,clientes_dep_total,14902877.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-09-30,clientes_dep_total,14833884.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-10-31,clientes_dep_total,15132210.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-11-30,clientes_dep_total,15440273.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2025-12-31,clientes_dep_total,15723874.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2026-01-31,clientes_dep_total,16055633.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2026-02-28,clientes_dep_total,16388442.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2026-03-31,clientes_dep_total,16760110.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2026-04-30,clientes_dep_total,17103504.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2026-05-31,clientes_dep_total,17492118.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2026-06-30,clientes_dep_total,17893205.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2026-07-31,clientes_dep_total,18319496.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2026-08-31,clientes_dep_total,18719263.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
+universo,2026-09-30,clientes_dep_total,19245780.0,"SFC, captaciones por rangos",Neobancos y billeteras digitales (total)
 grupo_cf,2020-02-29,clientes_depelec,10.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
 grupo_cf,2020-03-31,clientes_depelec,19.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
 grupo_cf,2020-04-30,clientes_depelec,41.0,"SFC, captaciones por rangos",Compañías de financiamiento digitales
