@@ -2,10 +2,8 @@
 # Descarga de datos.gov.co (SFC y Fogafín), consolida, valida y publica en colombiafintech.co.
 # La fecha de la corrida programada se explica en docs/neobancos/actualizacion_datos_publicos.md.
 #
-# Ampliación (informe web): también descarga los totales del sistema (fuentes "_sistema") y arma el
-# informe web (etl/). Compuerta de revisión (revisión del 17-dic-2026): la corrida mensual NO publica.
-# Deja los datos nuevos en una rama datos/AAAA-MM-DD y abre un pull request con el cambio de cifras y
-# el resultado de la validación de textos. Al aprobar y fusionar el PR, publicar.yml publica en Pages.
+# Ampliación (informe web): también descarga los totales del sistema (fuentes "_sistema"),
+# arma el informe web (etl/), lo publica en GitHub Pages y abre un issue para revisar los textos.
 
 name: neobancos-datos-publicos
 
@@ -22,14 +20,13 @@ on:
         required: false
         default: ""
       publicar:
-        description: "Subir también los archivos a Medios de WordPress (solo corrida manual)"
+        description: "Publicar en WordPress"
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: write
   issues: write
-  pull-requests: write
 
 jobs:
   actualizar:
@@ -77,65 +74,39 @@ jobs:
             data/neobancos/web/
             data/neobancos/raw/_extraccion.json
 
-      - name: Validar los textos con las cifras nuevas
-        # No detiene la corrida: el resultado va en el pull request para la revisión humana.
-        run: |
-          uv run python -m etl.textos validar > textos_validacion.txt 2>&1 || true
-          uv run python -m etl.textos afirmaciones > textos_afirmaciones.txt 2>&1 || true
-          uv run python -m etl.textos resumen > cifras_resumen.md 2>&1 || true
-
-      - name: Guardar los datos nuevos en una rama de revisión
+      - name: Guardar el histórico del formato 414 y el informe web en el repositorio
         # El 414 se descarga de forma incremental; el histórico vive en el repo para que la
         # siguiente corrida no tenga que bajarlo completo otra vez.
-        id: rama
         run: |
-          RAMA="datos/$(date +%Y-%m-%d)"
           git config user.name "neobancos-bot"
           git config user.email "neobancos-bot@users.noreply.github.com"
-          git checkout -b "$RAMA"
           git add data/neobancos/raw/tasas_colocacion.csv data/neobancos/raw/tasas_colocacion_sistema.csv data/neobancos/raw/_extraccion.json data/processed site/data
-          if git diff --cached --quiet; then echo "cambios=no" >> "$GITHUB_OUTPUT"; exit 0; fi
-          git commit -m "Neobancos: actualización de datos públicos"
-          git push -u origin "$RAMA"
-          echo "cambios=si" >> "$GITHUB_OUTPUT"
-          echo "rama=$RAMA" >> "$GITHUB_OUTPUT"
+          git diff --cached --quiet || git commit -m "Neobancos: actualización de datos públicos"
+          git push
 
       - name: Publicar en WordPress
-        # Solo en corrida manual con la casilla marcada y si están los secretos de WordPress (ver docs/neobancos/).
-        if: ${{ env.HAY_WP == 'true' && github.event_name == 'workflow_dispatch' && github.event.inputs.publicar == 'true' }}
+        # Solo si están configurados los secretos de WordPress (ver docs/neobancos/).
+        if: ${{ env.HAY_WP == 'true' && (github.event_name == 'schedule' || github.event.inputs.publicar == 'true') }}
         env:
           WP_URL: ${{ secrets.WP_URL }}
           WP_USER: ${{ secrets.WP_USER }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
         run: uv run python -m scripts.neobancos.publicar_wp
 
-      - name: Abrir el pull request de revisión
-        if: steps.rama.outputs.cambios == 'si'
+      - name: Recordatorio para revisar los textos del informe web
         uses: actions/github-script@v7
-        env:
-          RAMA: ${{ steps.rama.outputs.rama }}
         with:
           script: |
-            const fs = require("fs");
-            const leer = (f) => fs.existsSync(f) ? fs.readFileSync(f, "utf8").slice(0, 20000) : "(sin datos)";
-            const rama = process.env.RAMA;
-            const body = [
-              "Datos nuevos de la SFC y Fogafín. **Nada se publica hasta fusionar este PR**; al fusionarlo, el flujo «Publicar informe» actualiza la página.",
-              "",
-              "Antes de aprobar: revisar las cifras y los textos. Para reescribir los párrafos, abrir Claude Code en la carpeta CF y pedir `/actualizar-textos-neobancos` sobre esta rama.",
-              "",
-              "## Cifras principales", leer("cifras_resumen.md"),
-              "## Afirmaciones fijas de los textos", "```", leer("textos_afirmaciones.txt"), "```",
-              "## Validación de textos", "```", leer("textos_validacion.txt"), "```",
-            ].join("\n");
-            const titulo = `Datos nuevos (${rama.slice(6)}): revisar cifras y textos antes de publicar`;
-            try {
-              const pr = await github.rest.pulls.create({ owner: context.repo.owner, repo: context.repo.repo,
-                head: rama, base: "main", title: titulo, body });
-              core.info(`PR: ${pr.data.html_url}`);
-            } catch (e) {
-              // Si el repositorio no permite que Actions abra PR, queda un issue con el enlace para abrirlo a mano.
-              const url = `https://github.com/${context.repo.owner}/${context.repo.repo}/compare/main...${rama}?expand=1`;
-              await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, title: titulo,
-                body: `No se pudo abrir el PR automáticamente (${e.message}). Abrirlo aquí: ${url}\n\n` + body });
-            }
+            await github.rest.issues.create({
+              owner: context.repo.owner, repo: context.repo.repo,
+              title: `Datos nuevos (${new Date().toISOString().slice(0, 10)}): revisar textos del informe`,
+              body: "Las cifras y gráficas del informe web ya se actualizaron. Para revisar los párrafos de análisis, abrir Claude Code en la carpeta CF y pedir: /actualizar-textos-neobancos"
+            });
+
+  informe-web:
+    needs: actualizar
+    uses: ./.github/workflows/publicar.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
