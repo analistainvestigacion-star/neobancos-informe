@@ -41,7 +41,7 @@ Para prestar a personas sin historial crediticio, la información alternativa es
 <!-- analisis:calidad -->
 La cartera de consumo vencida fue {{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}} de la cartera de consumo de la vertical a {{mes:informe}}. En los establecimientos de crédito fue {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:informe}} y en las compañías de financiamiento, {{ratio:cartera_vencida:cartera_consumo_dist:sis_cf:informe}}. En {{mes:cartera_vencida}}: {{ratio:cartera_vencida:cartera_consumo_dist:universo:ultimo}} en la vertical, {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:ultimo}} en los establecimientos de crédito y {{ratio:cartera_vencida:cartera_consumo_dist:sis_cf:ultimo}} en las compañías de financiamiento.
 
-El resultado es valioso porque la vertical atiende a muchas personas con poco historial crediticio. Los modelos de riesgo que usan datos transaccionales y de comportamiento digital permiten prestar a ese público sin deteriorar la calidad de la cartera. Como toda cartera joven, su mora se seguirá de cerca a medida que madure.
+El resultado es valioso porque la vertical atiende a muchas personas con poco historial crediticio. Los modelos de riesgo que usan datos transaccionales y de comportamiento digital permiten prestar a ese público sin deteriorar la calidad de la cartera.
 <!-- /analisis -->
 
 ```grafico
@@ -68,9 +68,9 @@ La comparación debe leerse con el perfil de cada cartera. Una parte importante 
 ```
 
 <!-- contexto:tasas-contexto -->
-Las tasas del crédito en Colombia tienen un techo legal. La SFC certifica cada mes el interés bancario corriente por modalidad, y la tasa de usura equivale a 1,5 veces ese valor (Decreto 455 de 2023). Para consumo y ordinario, la usura fue 25,02 % efectivo anual en diciembre de 2025 y 28,34 % en noviembre de 2026 (SFC, resoluciones 2134 de 2025 y 1707 de 2026).
+Las tasas del crédito en Colombia tienen un techo legal. La SFC certifica cada mes el interés bancario corriente por modalidad, y la tasa de usura equivale a 1,5 veces ese valor (Código Penal, artículo 305; Código de Comercio, artículo 884). Para consumo y ordinario, la usura fue 25,02 % efectivo anual en diciembre de 2025 y 29,27 % en diciembre de 2026 (SFC, resoluciones 2134 de 2025 y 1908 de 2026).
 
-El crédito de consumo de bajo monto, de hasta 106 UVT y apertura simplificada, tiene una certificación propia, porque su costo de originación y cobranza por peso prestado es mayor: su tasa de usura fue 71,82 % en noviembre de 2026 (SFC, 2026). Es la herramienta que la regulación creó para ofrecer una alternativa formal al crédito informal (Decreto 1459 de 2022).
+El crédito de consumo de bajo monto, de hasta 106 UVT y apertura simplificada, tiene una certificación propia, porque su costo de originación y cobranza por peso prestado es mayor: su tasa de usura fue 73,19 % en diciembre de 2026 (SFC, Resolución 1908 de 2026). Es la herramienta que la regulación creó para ofrecer una alternativa formal al crédito informal (Decreto 1459 de 2022).
 <!-- /contexto -->
 
 ### Tarjetas de crédito y débito
@@ -79,7 +79,7 @@ La tarjeta de crédito es la puerta de entrada al crédito en la vertical. A {{m
 
 En {{mes:tarjetas_credito}} eran {{v:tarjetas_credito:universo:ultimo:millones}}, {{crec12:tarjetas_credito:universo}} más que un año antes, y {{part:tarjetas_credito:universo:sis_total:ultimo}} de las del país.
 
-A eso se suman {{v:tarjetas_debito:universo:informe:millones}} de tarjetas débito. El valor promedio de una compra con tarjeta de crédito de la vertical fue de {{ratio:tc_compras_monto:tc_compras_n:universo:informe:entero}} pesos, frente a {{ratio:tc_compras_monto:tc_compras_n:sis_ec:informe:entero}} pesos en el sistema: compras más pequeñas y frecuentes.
+A eso se suman {{v:tarjetas_debito:universo:informe:millones}} de tarjetas débito. El valor promedio de una compra con tarjeta de crédito de la vertical fue de {{ratio:tc_compras_monto:tc_compras_n:universo:informe:entero}} pesos, frente a {{ratio:tc_compras_monto:tc_compras_n:sis_ec:informe:entero}} pesos en el sistema: compras más pequeñas.
 
 En {{mes:tarjetas_debito}} había {{v:tarjetas_debito:universo:ultimo:millones}} de tarjetas débito y la compra promedio con tarjeta de crédito fue de {{ratio:tc_compras_monto:tc_compras_n:universo:ultimo:entero}} pesos, frente a {{ratio:tc_compras_monto:tc_compras_n:sis_ec:ultimo:entero}} pesos en el sistema.
 <!-- /analisis -->

@@ -6,6 +6,9 @@ Este módulo le da las cifras actuales y valida que los textos cumplan las regla
 Uso:
   python -m etl.textos cifras    -> data/processed/cifras_textos.csv y lista de bloques
   python -m etl.textos validar   -> revisa todos los bloques; sale con código 1 si hay errores
+  python -m etl.textos afirmaciones -> revisa que las frases fijas de content/afirmaciones.yaml sigan siendo
+                                     ciertas con las cifras nuevas; sale con código 1 si alguna dejó de serlo
+  python -m etl.textos resumen   -> tabla Markdown con las cifras principales (para el PR mensual)
 
 Marcadores disponibles en los textos (ent = id de entidad, grupo_banco, grupo_cf, grupo_sedpe,
 universo o comparador sis_ec/sis_bancos/sis_cf/sis_sedpe; corte = informe | base | ultimo):
@@ -26,6 +29,11 @@ universo o comparador sis_ec/sis_bancos/sis_cf/sis_sedpe; corte = informe | base
   {{crec12:indicador:ent}}               último dato frente al mismo mes del año anterior
   {{mes:informe|base|indicador}}         mes en letras ("diciembre de 2025")
   {{nombre:ent}} {{corte}} {{base}} {{anio}} {{fecha:indicador}} {{csv}}
+  {{n_ent:ind:corte}}                    corte admite además ultimo12 (un año antes del último dato)
+  {{resultado:ind:ent:corte:fmt}}        "una utilidad de X" o "una pérdida de X"
+  {{cmp:ind:ent:comp:corte}}             "mayor" o "menor" (valor de ent frente al comparador)
+  {{cmp_ratio:num:den:ent:comp:corte}}   "mayor" o "menor" (cociente de ent frente al del comparador)
+  {{verbo:ind:ent:ultimo}}               "creció" o "se redujo" en los doce meses al último dato
 
 Regla del gremio: el informe presenta la vertical en agregado. Los marcadores y las gráficas solo
 pueden usar universo, grupo_cf, grupo_sedpe y los comparadores del sistema (sis_*); nunca una entidad.
@@ -48,14 +56,15 @@ SECCIONES = RAIZ / "content" / "secciones"
 BLOQUE = re.compile(r"(<!-- (?P<tipo>analisis|contexto):(?P<id>[\w-]+) -->\n)(?P<texto>.*?)(\n<!-- /(?P=tipo) -->)", re.S)
 MARCADOR = re.compile(r"\{\{([^}]+)\}\}")
 OPS = {"v", "crec", "crec_anual", "anual", "part", "ratio", "verbo", "fecha", "nombre", "corte", "base", "anio",
-       "n_ent", "csv", "crec_rel", "veces", "crec12", "mes", "ratio_anual", "ytd", "crec_ytd", "ratio_ytd", "veces_txt", "mes_en"}
+       "n_ent", "csv", "crec_rel", "veces", "crec12", "mes", "ratio_anual", "ytd", "crec_ytd", "ratio_ytd", "veces_txt", "mes_en",
+       "resultado", "cmp", "cmp_ratio"}
 AGREGADOS = re.compile(r"^(universo|grupo_cf|grupo_sedpe|sis_\w+)$")
 CITA = re.compile(r"\([^()]*\b(19|20)\d{2}\b[^()]*\)")
 # Bloques de contexto con cifras del gremio que no llevan cita entre paréntesis (decisión del usuario):
 # datos de Bre-B de la hoja interna de Colombia Fintech.
 SIN_CITA = {"por-que", "breb-contexto"}
 PALABRAS_OK = {"informe", "base", "ultimo", "anual", "billones", "milm", "millones", "miles", "pct", "tasa",
-               "entero", "pp", "dec"}
+               "entero", "pp", "dec", "ultimo12"}
 
 
 def leer_bloques() -> dict[str, dict]:
@@ -126,7 +135,7 @@ MAX_PALABRAS_PARRAFO = 120     # objetivo 40-90
 MAX_CIFRAS_PARRAFO = 6     # cada dato va al corte del informe y con el último dato (14-dic-2026)
 MAX_PALABRAS_ORACION = 40      # objetivo <= 35
 OPS_CIFRA = {"v", "crec", "crec_anual", "anual", "part", "ratio", "crec_rel", "veces", "crec12", "ratio_anual",
-             "ytd", "crec_ytd", "ratio_ytd"}
+             "ytd", "crec_ytd", "ratio_ytd", "resultado"}
 GENERICAS = ("evidencia la diversidad", "consolidándose como", "consolidandose como", "juega un papel",
              "cabe resaltar", "es importante destacar")
 
@@ -146,7 +155,7 @@ def reglas_de_estilo(texto: str) -> list[str]:
             errores.append(f"párrafo de {palabras} palabras (máx. {MAX_PALABRAS_PARRAFO}): «{inicio}…»")
         if cifras > MAX_CIFRAS_PARRAFO:
             errores.append(f"párrafo con {cifras} cifras (máx. {MAX_CIFRAS_PARRAFO}): «{inicio}…»")
-        for oracion in re.split(r"(?<=[.;:])\s+", plano):
+        for oracion in re.split(r"(?<=[.;:])\s+|(?<=[.;:]\*\*)\s+", plano):  # el título en negrilla cuenta aparte
             if len(oracion.split()) > MAX_PALABRAS_ORACION:
                 errores.append(f"oración de {len(oracion.split())} palabras: «{' '.join(oracion.split()[:6])}…»")
     for g in GENERICAS:
@@ -218,6 +227,94 @@ def validar_landing(indicadores: set[str], entidades: set[str]) -> list[str]:
     return errores
 
 
+# ---------------------------------------------------------------------------
+# Afirmaciones fijas: frases de los textos que dependen del signo o del orden de una comparación.
+# ---------------------------------------------------------------------------
+
+class Cifras:
+    """Evalúa marcadores numéricos con los datos procesados (solo agregados)."""
+
+    def __init__(self, u: Universo):
+        df = pd.read_parquet(PROC / "indicadores.parquet")
+        df = df[df["entidad"].map(lambda x: bool(AGREGADOS.match(x)))]
+        self.s = {k: g.set_index("fecha")["valor"].sort_index() for k, g in df.groupby(["indicador", "entidad"])}
+        self.ult = df.groupby("indicador")["fecha"].max().to_dict()
+        self.inf, self.base = u.inf["corte_informe"], u.inf["corte_base"]
+
+    def fecha(self, ind, corte):
+        if corte in ("informe", "", None):
+            return self.inf
+        if corte == "base":
+            return self.base
+        if corte == "ultimo":
+            return self.ult.get(ind)
+        if corte == "ultimo12":
+            u = pd.Timestamp(self.ult.get(ind)) - pd.DateOffset(years=1)
+            return (u + pd.offsets.MonthEnd(0)).strftime("%Y-%m-%d")
+        return corte
+
+    def v(self, ind, ent, corte="informe"):
+        s, f = self.s.get((ind, ent)), self.fecha(ind, corte)
+        if s is None or f is None:
+            return None
+        if f in s.index:
+            return float(s[f])
+        prev = s[s.index < f]
+        if len(prev) and (pd.Timestamp(f) - pd.Timestamp(prev.index[-1])).days <= 95:
+            return float(prev.iloc[-1])
+        return None
+
+    def ratio(self, num, den, ent, corte="informe"):
+        a, b = self.v(num, ent, corte), self.v(den, ent, corte)
+        return a / b if a is not None and b else None
+
+    def crec(self, ind, ent):
+        a, b = self.v(ind, ent, "informe"), self.v(ind, ent, "base")
+        return a / b - 1 if a is not None and b else None
+
+    def crec12(self, ind, ent):
+        a, b = self.v(ind, ent, "ultimo"), self.v(ind, ent, "ultimo12")
+        return a / b - 1 if a is not None and b else None
+
+    def evaluar(self, expr: str):
+        p = expr.strip().split(":")
+        f = getattr(self, p[0], None)
+        if f is None:
+            raise ValueError(f"operación no soportada en afirmaciones: {p[0]}")
+        return f(*p[1:])
+
+
+def revisar_afirmaciones(u: Universo) -> list[tuple[bool, str]]:
+    import yaml
+    ruta = RAIZ / "content" / "afirmaciones.yaml"
+    if not ruta.exists():
+        return []
+    c = Cifras(u)
+    out = []
+    for a in yaml.safe_load(ruta.read_text(encoding="utf-8")) or []:
+        izq, op, der = a["condicion"].split()
+        x = c.evaluar(izq)
+        y = float(der) if re.fullmatch(r"-?[\d.]+", der) else c.evaluar(der)
+        ok = x is not None and y is not None and {"<": x < y, ">": x > y, "<=": x <= y, ">=": x >= y}[op]
+        out.append((ok, f"{'OK ' if ok else 'FALLA'} [{a['bloque']}] «{a['frase']}»: {a['condicion']} "
+                        f"({'n.d.' if x is None else round(x, 4)} {op} {'n.d.' if y is None else round(y, 4)})"))
+    return out
+
+
+def resumen(u: Universo) -> str:
+    c = Cifras(u)
+    filas = [("Depósitos totales (billones)", "depositos_total", 1e12), ("Activos (billones)", "activo", 1e12),
+             ("Cartera bruta (billones)", "cartera_bruta", 1e12), ("Clientes de ahorro (millones)", "clientes_ahorro", 1e6),
+             ("Depósitos de bajo monto (millones)", "bm_cuentas", 1e6), ("Resultado del año (miles de millones)", "utilidad", 1e9),
+             ("Solvencia (%)", "solvencia", 1)]
+    out = ["| Cifra | Corte del informe | Último dato | Fecha del último dato | Variación 12 meses |", "|---|---|---|---|---|"]
+    for nombre, ind, esc in filas:
+        a, b, cr = c.v(ind, "universo", "informe"), c.v(ind, "universo", "ultimo"), c.crec12(ind, "universo")
+        fmt = lambda x: "n.d." if x is None else f"{x / esc:,.1f}"
+        out.append(f"| {nombre} | {fmt(a)} | {fmt(b)} | {c.ult.get(ind)} | {'n.d.' if cr is None else f'{cr:.1%}'} |")
+    return "\n".join(out)
+
+
 def main(argv: list[str]) -> int:
     cmd = argv[0] if argv else ""
     u = Universo()
@@ -230,6 +327,16 @@ def main(argv: list[str]) -> int:
         print(f"Cifras: {ruta} ({len(t)} filas). Corte del informe {u.inf['corte_informe']}, base {u.inf['corte_base']}.")
         for k, v in leer_bloques().items():
             print(f"- {k} ({v['archivo']})")
+        return 0
+    if cmd == "afirmaciones":
+        r = revisar_afirmaciones(u)
+        for _, linea in r:
+            print(linea)
+        fallas = sum(1 for ok, _ in r if not ok)
+        print("Afirmaciones OK" if not fallas else f"{fallas} afirmación(es) dejaron de cumplirse: revisar el texto")
+        return 1 if fallas else 0
+    if cmd == "resumen":
+        print(resumen(u))
         return 0
     if cmd == "validar":
         malos = 0

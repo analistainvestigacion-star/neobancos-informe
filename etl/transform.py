@@ -483,7 +483,9 @@ def agregar_grupos(df: pd.DataFrame, u: Universo) -> pd.DataFrame:
     """Suma por grupo (banco/cf/sedpe) y universo (los numeradores de tasas también se suman)."""
     ent_ids = {e["id"] for e in u.ent["entidades"]}
     base = df[df["entidad"].isin(ent_ids)].copy()
-    base["grupo"] = base["entidad"].map(u.grupo)
+    # Los bancos digitales van con las compañías de financiamiento: solos serían una o dos entidades y,
+    # restando los grupos del total, se despejaría su cifra (regla del gremio: nada por entidad).
+    base["grupo"] = base["entidad"].map(u.grupo).replace({"banco": "cf"})
     g = base.groupby(["grupo", "fecha", "indicador", "fuente"], as_index=False)["valor"].sum(min_count=1)
     g["entidad"] = "grupo_" + g["grupo"]
     t = base.groupby(["fecha", "indicador", "fuente"], as_index=False)["valor"].sum(min_count=1).assign(entidad="universo")

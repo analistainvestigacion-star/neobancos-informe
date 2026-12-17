@@ -1,0 +1,47 @@
+# Frases fijas de los textos que dependen del signo o del orden de una comparación.
+# Cada mes, `python -m etl.textos afirmaciones` revisa que sigan siendo ciertas con las cifras nuevas;
+# el resultado va en el pull request de datos. Si una falla, hay que reescribir la frase antes de publicar.
+# Condición: <expresión> <operador> <expresión o número>. Expresiones: v:ind:ent:corte, ratio:num:den:ent:corte,
+# crec:ind:ent (corte del informe frente al base) y crec12:ind:ent (último dato frente a un año antes).
+- bloque: entidades-sintesis
+  frase: "redujo su pérdida agregada"
+  condicion: "v:utilidad:universo:informe > v:utilidad:universo:base"
+- bloque: solvencia
+  frase: "Ambas cifras están muy por encima del mínimo regulatorio"
+  condicion: "v:solvencia:universo:ultimo > 9"
+- bloque: solvencia
+  frase: "La solvencia de la vertical bajó desde ..."
+  condicion: "v:solvencia:universo:base > v:solvencia:universo:informe"
+- bloque: activas
+  frase: "la vertical muestra mejores resultados que el sistema"
+  condicion: "ratio:ctas_ahorro_activas:ctas_ahorro_total:universo:informe > ratio:ctas_ahorro_activas:ctas_ahorro_total:sis_ec:informe"
+- bloque: credito-sintesis
+  frase: "Su cartera crece más rápido que la del sistema"
+  condicion: "crec12:cartera_bruta:universo > crec12:cartera_bruta:sis_ec"
+- bloque: credito-sintesis
+  frase: "con una mora de consumo por debajo del promedio"
+  condicion: "ratio:cartera_vencida:cartera_consumo_dist:universo:ultimo < ratio:cartera_vencida:cartera_consumo_dist:sis_ec:ultimo"
+- bloque: credito-sintesis
+  frase: "la proporción de los depósitos que se convierte en préstamos va en aumento"
+  condicion: "ratio:cartera_bruta:depositos_total:universo:ultimo > ratio:cartera_bruta:depositos_total:universo:informe"
+- bloque: credito-sintesis
+  frase: "hoy la vertical presta menos de lo que capta"
+  condicion: "ratio:cartera_bruta:depositos_total:universo:ultimo < 1"
+- bloque: inclusion-sintesis
+  frase: "Más de la mitad de sus titulares son mujeres"
+  condicion: "ratio:bm_mujeres:bm_titulares_sexo:universo:ultimo > 0.5"
+- bloque: inclusion-sintesis
+  frase: "la mayoría están activos"
+  condicion: "ratio:bm_activos:bm_cuentas:universo:ultimo > 0.5"
+- bloque: conclusion
+  frase: "Crecen más rápido que el promedio"
+  condicion: "crec12:depositos_total:universo > crec12:depositos_total:sis_total"
+- bloque: conclusion
+  frase: "mantienen una mora de consumo menor"
+  condicion: "ratio:cartera_vencida:cartera_consumo_dist:universo:ultimo < ratio:cartera_vencida:cartera_consumo_dist:sis_ec:ultimo"
+- bloque: conclusion
+  frase: "administran cuentas con tasas de uso superiores a las del sistema"
+  condicion: "ratio:bm_activos:bm_cuentas:universo:ultimo > ratio:bm_activos:bm_cuentas:sis_ec:ultimo"
+- bloque: hallazgos
+  frase: "Crédito en expansión"
+  condicion: "crec12:cartera_bruta:universo > 0"

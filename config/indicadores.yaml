@@ -1,0 +1,124 @@
+# Diccionario de indicadores del CSV público (nombre legible y unidad).
+# Unidades: pesos (pesos corrientes), numero (cantidad), porcentaje (tasa o relación en %).
+activo: {nombre: Activos totales, unidad: pesos}
+pasivo: {nombre: Pasivos totales, unidad: pesos}
+patrimonio: {nombre: Patrimonio, unidad: pesos}
+utilidad: {nombre: Resultado neto acumulado del año, unidad: pesos}
+patrimonio_tecnico: {nombre: Patrimonio técnico, unidad: pesos}
+solvencia: {nombre: Relación de solvencia total, unidad: porcentaje}
+depositos_total: {nombre: Depósitos totales, unidad: pesos}
+dep_ahorro_total: {nombre: Depósitos de ahorro, unidad: pesos}
+dep_cdt: {nombre: CDT, unidad: pesos}
+dep_electronicos: {nombre: Depósitos electrónicos, unidad: pesos}
+dep_cuenta_corriente: {nombre: Cuenta corriente, unidad: pesos}
+cartera_bruta: {nombre: Cartera bruta, unidad: pesos}
+cartera_consumo: {nombre: Cartera de consumo, unidad: pesos}
+cartera_comercial: {nombre: Cartera comercial, unidad: pesos}
+cartera_vivienda: {nombre: Cartera de vivienda, unidad: pesos}
+cartera_microcredito: {nombre: Microcrédito, unidad: pesos}
+cartera_consumo_dist: {nombre: Cartera de consumo (distribución de cartera), unidad: pesos}
+cartera_vencida: {nombre: Cartera de consumo vencida, unidad: pesos}
+cartera_dist_total: {nombre: Cartera total (distribución de cartera), unidad: pesos}
+cartera_vencida_total: {nombre: Cartera vencida total, unidad: pesos}
+cartera_calif_a: {nombre: Cartera en calificación A, unidad: pesos}
+cartera_calif_b: {nombre: Cartera en calificación B, unidad: pesos}
+cartera_calif_c: {nombre: Cartera en calificación C, unidad: pesos}
+cartera_calif_d: {nombre: Cartera en calificación D, unidad: pesos}
+cartera_calif_e: {nombre: Cartera en calificación E, unidad: pesos}
+cartera_calif_be: {nombre: Cartera en calificaciones B a E, unidad: pesos}
+cartera_calif_total: {nombre: Cartera con calificación reportada, unidad: pesos}
+clientes_mora: {nombre: Clientes de consumo en mora, unidad: numero}
+clientes_ahorro: {nombre: Clientes de cuentas de ahorro, unidad: numero}
+clientes_cdt: {nombre: Clientes de CDT, unidad: numero}
+clientes_depelec: {nombre: Clientes de depósitos electrónicos, unidad: numero}
+clientes_ctacte: {nombre: Clientes de cuenta corriente, unidad: numero}
+clientes_dep_total: {nombre: Clientes de depósitos (suma por producto), unidad: numero}
+clientes_pn: {nombre: Clientes personas naturales, unidad: numero}
+clientes_pj: {nombre: Clientes personas jurídicas, unidad: numero}
+cuentas_ahorro: {nombre: Cuentas de ahorro, unidad: numero}
+cuentas_cdt: {nombre: CDT vigentes (número), unidad: numero}
+cuentas_depelec: {nombre: Cuentas de depósitos electrónicos, unidad: numero}
+cuentas_ctacte: {nombre: Cuentas corrientes, unidad: numero}
+saldo_capt_ahorro: {nombre: Saldo en cuentas de ahorro (captaciones por rangos), unidad: pesos}
+saldo_capt_cdt: {nombre: Saldo en CDT (captaciones por rangos), unidad: pesos}
+saldo_capt_depelec: {nombre: Saldo en depósitos electrónicos (captaciones por rangos), unidad: pesos}
+saldo_capt_ctacte: {nombre: Saldo en cuenta corriente (captaciones por rangos), unidad: pesos}
+ctas_ahorro_total: {nombre: Cuentas de ahorro (inclusión financiera), unidad: numero}
+ctas_ahorro_activas: {nombre: Cuentas de ahorro activas, unidad: numero}
+ctas_ahorro_mujeres: {nombre: Cuentas de ahorro de mujeres, unidad: numero}
+ctas_ahorro_hombres: {nombre: Cuentas de ahorro de hombres, unidad: numero}
+depositantes: {nombre: Depositantes (Fogafín), unidad: numero}
+depositantes_pn: {nombre: Depositantes personas naturales (Fogafín), unidad: numero}
+depositantes_pj: {nombre: Depositantes personas jurídicas (Fogafín), unidad: numero}
+productos_total: {nombre: Productos de depósito (Fogafín), unidad: numero}
+productos_activos: {nombre: Productos de depósito activos (Fogafín), unidad: numero}
+productos_inactivos: {nombre: Productos de depósito inactivos (Fogafín), unidad: numero}
+productos_abandonados: {nombre: Productos de depósito abandonados (Fogafín), unidad: numero}
+dbm_productos: {nombre: Depósitos de bajo monto (Fogafín), unidad: numero}
+dbm_activos: {nombre: Depósitos de bajo monto activos (Fogafín), unidad: numero}
+bm_cuentas: {nombre: Depósitos de bajo monto, unidad: numero}
+bm_cuentas_monto: {nombre: Saldo de los depósitos de bajo monto, unidad: pesos}
+bm_activos: {nombre: Depósitos de bajo monto activos, unidad: numero}
+bm_activos_monto: {nombre: Saldo de los depósitos de bajo monto activos, unidad: pesos}
+bm_mujeres: {nombre: Depósitos de bajo monto de mujeres, unidad: numero}
+bm_hombres: {nombre: Depósitos de bajo monto de hombres, unidad: numero}
+bm_titulares_sexo: {nombre: Depósitos de bajo monto con sexo reportado, unidad: numero}
+bm_trx_total: {nombre: Transacciones de los depósitos de bajo monto (trimestre), unidad: numero}
+bm_trx_total_monto: {nombre: Monto de las transacciones de bajo monto (trimestre), unidad: pesos}
+bm_trx_recibo: {nombre: Transferencias recibidas en bajo monto (trimestre), unidad: numero}
+bm_trx_recibo_monto: {nombre: Monto de las transferencias recibidas en bajo monto, unidad: pesos}
+bm_trx_envio: {nombre: Transferencias enviadas desde bajo monto (trimestre), unidad: numero}
+bm_trx_envio_monto: {nombre: Monto de las transferencias enviadas desde bajo monto, unidad: pesos}
+bm_trx_pago: {nombre: Pagos con depósitos de bajo monto (trimestre), unidad: numero}
+bm_trx_pago_monto: {nombre: Monto de los pagos con bajo monto, unidad: pesos}
+bm_trx_deposito: {nombre: Depósitos en cuentas de bajo monto (trimestre), unidad: numero}
+bm_trx_deposito_monto: {nombre: Monto de los depósitos en cuentas de bajo monto, unidad: pesos}
+bm_trx_retiro: {nombre: Retiros de depósitos de bajo monto (trimestre), unidad: numero}
+bm_trx_retiro_monto: {nombre: Monto de los retiros de bajo monto, unidad: pesos}
+ord_cuentas: {nombre: Cuentas de ahorro ordinarias, unidad: numero}
+ord_cuentas_monto: {nombre: Saldo de las cuentas de ahorro ordinarias, unidad: pesos}
+ord_activos: {nombre: Cuentas de ahorro ordinarias activas, unidad: numero}
+ord_activos_monto: {nombre: Saldo de las cuentas ordinarias activas, unidad: pesos}
+ord_mujeres: {nombre: Cuentas ordinarias de mujeres, unidad: numero}
+ord_hombres: {nombre: Cuentas ordinarias de hombres, unidad: numero}
+ord_trx_total: {nombre: Transacciones de cuentas ordinarias (trimestre), unidad: numero}
+ord_trx_total_monto: {nombre: Monto de las transacciones de cuentas ordinarias, unidad: pesos}
+ord_trx_recibo: {nombre: Transferencias recibidas en cuentas ordinarias, unidad: numero}
+ord_trx_recibo_monto: {nombre: Monto de las transferencias recibidas en cuentas ordinarias, unidad: pesos}
+ord_trx_envio: {nombre: Transferencias enviadas desde cuentas ordinarias, unidad: numero}
+ord_trx_envio_monto: {nombre: Monto de las transferencias enviadas desde cuentas ordinarias, unidad: pesos}
+ord_trx_pago: {nombre: Pagos con cuentas ordinarias, unidad: numero}
+ord_trx_pago_monto: {nombre: Monto de los pagos con cuentas ordinarias, unidad: pesos}
+ord_trx_deposito: {nombre: Depósitos en cuentas ordinarias, unidad: numero}
+ord_trx_deposito_monto: {nombre: Monto de los depósitos en cuentas ordinarias, unidad: pesos}
+ord_trx_retiro: {nombre: Retiros de cuentas ordinarias, unidad: numero}
+ord_trx_retiro_monto: {nombre: Monto de los retiros de cuentas ordinarias, unidad: pesos}
+desembolsos: {nombre: Desembolsos de crédito sin tarjetas (mes), unidad: pesos}
+desembolsos_consumo: {nombre: Desembolsos de consumo (mes), unidad: pesos}
+desembolsos_comercial: {nombre: Desembolsos comerciales (mes), unidad: pesos}
+desembolsos_vivienda: {nombre: Desembolsos de vivienda (mes), unidad: pesos}
+desembolsos_productivo: {nombre: Desembolsos de crédito productivo (mes), unidad: pesos}
+desembolsos_tc: {nombre: Utilizaciones de tarjetas de crédito (mes), unidad: pesos}
+desembolsos_mujer: {nombre: Desembolsos a mujeres (mes), unidad: pesos}
+desembolsos_hombre: {nombre: Desembolsos a hombres (mes), unidad: pesos}
+creditos: {nombre: Créditos desembolsados sin tarjetas (mes), unidad: numero}
+creditos_tc: {nombre: Utilizaciones de tarjeta de crédito (número, mes), unidad: numero}
+creditos_mujer: {nombre: Créditos desembolsados a mujeres (mes), unidad: numero}
+creditos_hombre: {nombre: Créditos desembolsados a hombres (mes), unidad: numero}
+tasa_consumo: {nombre: Tasa promedio ponderada de los desembolsos de consumo, unidad: porcentaje}
+tasa_comercial: {nombre: Tasa promedio ponderada de los desembolsos comerciales, unidad: porcentaje}
+tasa_tc: {nombre: Tasa promedio ponderada de las tarjetas de crédito, unidad: porcentaje}
+tasa_desembolsos: {nombre: Tasa promedio ponderada de los desembolsos, unidad: porcentaje}
+tasa_ahorro: {nombre: Tasa promedio ponderada del ahorro, unidad: porcentaje}
+tasa_cdt: {nombre: Tasa promedio ponderada de los CDT emitidos, unidad: porcentaje}
+cdt_emitido: {nombre: CDT emitidos (mes), unidad: pesos}
+tarjetas_credito: {nombre: Tarjetas de crédito vigentes, unidad: numero}
+tarjetas_debito: {nombre: Tarjetas débito vigentes, unidad: numero}
+tc_compras_n: {nombre: Compras con tarjeta de crédito (número, mes), unidad: numero}
+tc_compras_monto: {nombre: Compras con tarjeta de crédito (monto, mes), unidad: pesos}
+tc_saldo: {nombre: Saldo de las tarjetas de crédito, unidad: pesos}
+tc_cupo_libre: {nombre: Cupo disponible de las tarjetas de crédito, unidad: pesos}
+td_compras_n: {nombre: Compras con tarjeta débito (número, mes), unidad: numero}
+td_compras_monto: {nombre: Compras con tarjeta débito (monto, mes), unidad: pesos}
+operaciones: {nombre: Operaciones en los canales (mes), unidad: numero}
+monto_operaciones: {nombre: Monto de las operaciones en los canales (mes), unidad: pesos}

@@ -1,7 +1,7 @@
 ## IV. Depósitos
 
 <!-- analisis:depositos-sintesis -->
-Los depósitos muestran la confianza de las personas en las entidades digitales. En {{anio}}, los de la vertical crecieron {{crec:depositos_total:universo}}, impulsados por cuentas de ahorro remuneradas que se abren y se usan desde el celular y por un salto en los CDT digitales. En los doce meses a {{mes:depositos_total}} crecieron {{crec12:depositos_total:universo}}.
+Los depósitos muestran la confianza de las personas en las entidades digitales. En {{anio}}, los de la vertical crecieron {{crec:depositos_total:universo}}, impulsados por cuentas de ahorro remuneradas que se abren y se usan desde el celular y por un salto en los CDT digitales. Más entidades de la vertical empezaron a ofrecerlos. En los doce meses a {{mes:depositos_total}} crecieron {{crec12:depositos_total:universo}}.
 <!-- /analisis -->
 
 ### Saldo y composición
@@ -22,7 +22,7 @@ La composición es distinta a la del sistema. El ahorro pesa {{ratio:dep_ahorro_
 <!-- analisis:dep-crecimiento -->
 El saldo pasó de {{v:depositos_total:universo:base:billones}} a {{v:depositos_total:universo:informe:billones}} en un año: {{crec:depositos_total:universo}}, frente a {{crec:depositos_total:sis_total}} del sistema. En los doce meses a {{mes:depositos_total}} crecieron {{crec12:depositos_total:universo}}, frente a {{crec12:depositos_total:sis_total}} del sistema.
 
-Los CDT fueron el motor del año: su saldo creció {{crec:dep_cdt:universo}} y las emisiones sumaron {{anual:cdt_emitido:universo:informe:billones}} en {{anio}}, {{crec_anual:cdt_emitido:universo}} más que el año anterior. Que el ahorro a plazo llegue a canales digitales indica que la confianza en estas entidades ya no se limita a la cuenta transaccional.
+Los CDT fueron el motor del año. Más entidades de la vertical entraron a ese mercado (de {{n_ent:dep_cdt:base}} a {{n_ent:dep_cdt:informe}}) y los ahorradores llevaron allí su ahorro a plazo: el saldo creció {{crec:dep_cdt:universo}} y las emisiones sumaron {{anual:cdt_emitido:universo:informe:billones}} en {{anio}}, {{crec_anual:cdt_emitido:universo}} más que el año anterior. Que el ahorro a plazo llegue a canales digitales muestra que la confianza en estas entidades ya no se limita a la cuenta transaccional.
 
 Entre enero y {{mes:cdt_emitido}}, las emisiones de CDT sumaron {{ytd:cdt_emitido:universo:billones}}, {{crec_ytd:cdt_emitido:universo}} más que en el mismo periodo de {{anio}}, y el saldo de CDT llegó a {{v:dep_cdt:universo:ultimo:billones}} en {{mes:dep_cdt}}.
 <!-- /analisis -->
@@ -45,7 +45,7 @@ Esa competencia se sostiene en estructuras de costos distintas: sin red de ofici
 <!-- analisis:saldo-promedio -->
 Una cuenta de ahorro de la vertical tenía en promedio {{ratio:saldo_capt_ahorro:cuentas_ahorro:universo:informe:millones}} de pesos a {{mes:informe}}, frente a {{ratio:saldo_capt_ahorro:cuentas_ahorro:sis_ec:informe:millones}} de pesos en los establecimientos de crédito. En {{mes:cuentas_ahorro}}, el promedio de la vertical era {{ratio:saldo_capt_ahorro:cuentas_ahorro:universo:ultimo:millones}} de pesos, porque entraron muchos clientes nuevos con saldos bajos; en el sistema era {{ratio:saldo_capt_ahorro:cuentas_ahorro:sis_ec:ultimo:millones}} de pesos. La mayoría de las cuentas tiene saldos por debajo de tres salarios mínimos.
 
-Son saldos de personas que empiezan a construir un ahorro, no de grandes ahorradores. Ahí está buena parte del aporte de la vertical: lleva el ahorro formal y remunerado a segmentos que antes lo tenían en efectivo o no lo tenían.
+Son, en su mayoría, saldos de personas que empiezan a construir un ahorro. Ahí está buena parte del aporte de la vertical: lleva el ahorro formal y remunerado a segmentos que antes lo tenían en efectivo o no lo tenían.
 <!-- /analisis -->
 
 ```grafico

@@ -7,7 +7,8 @@
  *
  * Diseño: el mismo sistema visual de los landings de informes de Colombia Fintech (Cripto 2026):
  * hero navy, cifras en tarjetas sobre crema, cita destacada, índice numerado y cierre con cita sugerida.
- * Tipografías: "CF Wasa" y "CF Supply Mono" si la página las define; si no, las alternativas del sistema.
+ * Tipografías: Wasa y PP Supply Mono, servidas desde fonts/ (recortadas a latín).
+ * Librerías: ECharts y marked, copiadas en vendor/ (sin depender de un CDN externo).
  *
  * Regla del gremio: el informe presenta la vertical en agregado (universo, grupos de licencia y
  * sistema). No hay gráficas, fichas ni cifras por entidad.
@@ -17,8 +18,8 @@
   var script = document.currentScript;
   var BASE = script ? script.src.replace(/[^/]*$/, "").replace(/\?.*$/, "") : "./";
   var CDN = {
-    echarts: "https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js",
-    marked: "https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js",
+    echarts: BASE + "vendor/echarts.min.js",
+    marked: BASE + "vendor/marked.min.js",
   };
   var C = {
     navy: "#2b3241", navy2: "#353d4f", mint: "#add5c2", lime: "#d2d691", cream: "#f9fae1",
@@ -27,7 +28,7 @@
   };
   // Color fijo por serie: la vertical siempre en navy; el sistema en oliva; los grupos en menta y lima.
   var COLOR_SERIE = { universo: C.navy, sis_ec: C.olive, sis_total: C.olive, sis_bancos: C.gris, sis_cf: C.sage,
-    sis_sedpe: C.lime, grupo_cf: C.mint, grupo_sedpe: C.lime };
+    sis_sedpe: C.oliveInk, grupo_cf: C.mint, grupo_sedpe: C.lime };
   var PALETA = [C.navy, C.mint, C.olive, C.lime, C.sage, C.gris, C.oliveInk];
   var MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
   var MESES_L = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
@@ -54,6 +55,11 @@
     if (!corte || corte === "informe") return D.meta.corte_informe;
     if (corte === "base") return D.meta.corte_base;
     if (corte === "ultimo") return D.ultimo[ind];
+    if (corte === "ultimo12") {
+      var u = D.ultimo[ind]; if (!u) return null;
+      var d12 = new Date(Date.UTC(+u.slice(0, 4) - 1, +u.slice(5, 7), 0));
+      return d12.toISOString().slice(0, 10);
+    }
     if (/^\d{4}-\d{2}$/.test(corte)) {
       var d = new Date(Date.UTC(+corte.slice(0, 4), +corte.slice(5, 7), 0));
       return d.toISOString().slice(0, 10);
@@ -130,13 +136,16 @@
     if (!f) return "n.d.";
     return MESES_L[+f.slice(5, 7) - 1] + " de " + f.slice(0, 4);
   }
-  function eje(f) {
+  // Formato de los ejes. "max" es el mayor valor de la gráfica: define cuántos decimales hacen falta para
+  // que las marcas no se repitan (p. ej. 0,3 % 0,6 % 0,9 % en lugar de 0% 1% 1%).
+  function eje(f, max) {
+    var dp = max === undefined ? 0 : Math.abs(max) < 0.02 ? 2 : Math.abs(max) < 0.1 ? 1 : 0;
     return {
       billones: function (v) { return nf(1).format(v / 1e12); },
       milm: function (v) { return nf(0).format(v / 1e9); },
       millones: function (v) { return nf(1).format(v / 1e6); },
       miles: function (v) { return nf(0).format(v / 1e3); },
-      pct: function (v) { return nf(0).format(v * 100) + "%"; },
+      pct: function (v) { return nf(dp).format(v * 100) + " %"; },
       tasa: function (v) { return nf(1).format(v) + "%"; },
       indice: function (v) { return nf(0).format(v); },
     }[f] || function (v) { return nf(0).format(v); };
@@ -152,6 +161,14 @@
   function crec(ind, ent) {
     var a = valor(ind, ent, "informe"), b = valor(ind, ent, "base");
     return a !== null && b ? a / b - 1 : null;
+  }
+  // Número de entidades del universo con dato en una fecha (o la más cercana anterior, hasta 3 meses).
+  function nEnt(ind, fecha) {
+    var t = (D.n_entidades || {})[ind]; if (!t || !fecha) return null;
+    if (t[fecha] !== undefined) return t[fecha];
+    var mejor = null;
+    Object.keys(t).sort().forEach(function (f) { if (f < fecha && mesesEntre(f, fecha) <= 3) mejor = t[f]; });
+    return mejor;
   }
   function crecAnual(ind, ent) {
     var y = anioInforme(), a = anual(ind, ent, y), b = anual(ind, ent, y - 1);
@@ -205,9 +222,25 @@
           return fmt(na !== null && da ? na / da : null, p[5] || "pct");
         }
         case "verbo": {
-          var c = p[3] === "anual" ? crecAnual(p[1], p[2]) : crec(p[1], p[2]);
+          var c = p[3] === "anual" ? crecAnual(p[1], p[2]) : p[3] === "ultimo" ? crec12(p[1], p[2]) : crec(p[1], p[2]);
           return c === null ? "varió" : c >= 0 ? "creció" : "se redujo";
         }
+        // Panel constante: solo entidades con dato en las dos fechas (o periodos) comparadas.
+        // Concentración: peso de la entidad más grande (sin identificarla).
+        case "resultado": {
+          var rv = valor(p[1], p[2], p[3]);
+          if (rv === null) return "n.d.";
+          return (rv >= 0 ? "una utilidad de " : "una pérdida de ") + fmt(Math.abs(rv), p[4] || "milm");
+        }
+        case "cmp": {
+          var ca = valor(p[1], p[2], p[4]), cb = valor(p[1], p[3], p[4]);
+          return ca === null || cb === null ? "n.d." : ca >= cb ? "mayor" : "menor";
+        }
+        case "cmp_ratio": {
+          var ra = valor(p[1], p[3], p[5]), rb = valor(p[2], p[3], p[5]), sa = valor(p[1], p[4], p[5]), sb = valor(p[2], p[4], p[5]);
+          return ra === null || !rb || sa === null || !sb ? "n.d." : ra / rb >= sa / sb ? "mayor" : "menor";
+        }
+        case "version": return fmtMes((D.meta.version || D.meta.generado.slice(0, 7)) + "-01");
         case "crec_rel": {
           var c1 = crec(p[1], p[2]), c2 = crec(p[1], p[3]);
           return fmt(c1 !== null && c2 !== null ? c1 - c2 : null, "pp");
@@ -217,9 +250,9 @@
           return x1 !== null && x2 ? nf(1).format(x1 / x2) : "n.d.";
         }
         case "n_ent": {
-          // Entidades del universo con dato, contado con la serie total (sin exponer cifras por entidad).
-          var f = resolverFecha(p[1], p[2]);
-          return String(D.n_entidades && D.n_entidades[p[1]] && D.n_entidades[p[1]][f] || D.entidades.length);
+          // Entidades del universo con dato en esa fecha.
+          var ne = nEnt(p[1], resolverFecha(p[1], p[2]));
+          return ne === null ? "n.d." : String(ne);
         }
         case "fecha": return fmtFecha(D.ultimo[p[1]]);
         case "mes": return fmtMes(p[1] === "informe" || !p[1] ? D.meta.corte_informe : p[1] === "base" ? D.meta.corte_base : D.ultimo[p[1]]);
@@ -254,9 +287,9 @@
     return {
       color: PALETA,
       textStyle: { fontFamily: "inherit", color: C.body },
-      grid: { left: 8, right: 20, top: 40, bottom: 8, containLabel: true },
+      grid: { left: 8, right: 20, top: 16, bottom: 8, containLabel: true },
       tooltip: { trigger: "axis", valueFormatter: function (v) { return fmt(v, spec.formato); } },
-      legend: { top: 0, left: 0, type: "scroll", icon: "roundRect", itemWidth: 14, itemHeight: 8, textStyle: { color: C.body } },
+      legend: { show: false },  // la leyenda va en HTML, debajo del título (no se pagina en celular)
     };
   }
 
@@ -266,16 +299,17 @@
     var datos = entidadesDe(spec).map(function (e, i) { return { e: e, v: valorSpec(spec, e, f), c: colorDe(e, i) }; })
       .filter(function (x) { return x.v !== null; });
     var o = opcionesBase(spec);
-    o.legend.show = false;
     o.tooltip.trigger = "item";
+    var maxB = Math.max.apply(null, datos.map(function (x) { return Math.abs(x.v); }).concat([0]));
     o.yAxis = { type: "category", inverse: true, data: datos.map(function (x) { return NOMBRES[x.e] || x.e; }),
       axisTick: { show: false }, axisLine: { lineStyle: { color: C.line } }, axisLabel: { color: C.body, fontSize: 12 } };
-    o.xAxis = { type: "value", axisLabel: { formatter: eje(spec.formato), color: C.muted }, splitLine: { lineStyle: { color: C.grid } } };
+    o.xAxis = { type: "value", axisLabel: { formatter: eje(spec.formato, maxB), color: C.muted, hideOverlap: true }, splitLine: { lineStyle: { color: C.grid } } };
     o.series = [{ type: "bar", barMaxWidth: 34, data: datos.map(function (x) { return { value: x.v, itemStyle: { color: x.c } }; }),
       itemStyle: { borderRadius: [0, 4, 4, 0] },
       label: { show: true, position: "right", formatter: function (p) { return fmt(p.value, spec.formato).replace(" E.A.", ""); }, color: C.navy, fontSize: 12, fontWeight: 500 } }];
     o.grid.right = 70;
-    return { o: o, alto: Math.max(170, 52 * datos.length + 50), fecha: resolverFecha(ind, f) };
+    return { o: o, alto: Math.max(170, 52 * datos.length + 50), fecha: resolverFecha(ind, f), ind: ind,
+      n: spec.crec ? [resolverFecha(ind, "base"), resolverFecha(ind, "informe")] : [resolverFecha(ind, f)] };
   }
 
   function lineas(spec) {
@@ -298,14 +332,22 @@
         emphasis: { focus: "series" } };
     }).filter(function (s) { return s.data.length; });
     var o = opcionesBase(spec);
-    o.xAxis = { type: "time", axisLabel: { color: C.muted, formatter: function (v) { var d = new Date(v); return MESES[d.getUTCMonth()] + "\n" + d.getUTCFullYear(); } },
+    var maxL = 0;
+    series.forEach(function (s) { s.data.forEach(function (p) { if (p[1] !== null && Math.abs(p[1]) > maxL) maxL = Math.abs(p[1]); }); });
+    var angosto = window.innerWidth < 600;
+    o.xAxis = { type: "time", splitNumber: angosto ? 3 : 6,
+      axisLabel: { color: C.muted, fontSize: 11, hideOverlap: true,
+        formatter: function (v) { var d = new Date(v); return MESES[d.getUTCMonth()] + " " + String(d.getUTCFullYear()).slice(2); } },
       axisLine: { lineStyle: { color: C.line } }, splitLine: { show: false } };
-    o.yAxis = { type: "value", axisLabel: { formatter: eje(spec.indice ? "indice" : spec.formato), color: C.muted },
+    o.yAxis = { type: "value", axisLabel: { formatter: eje(spec.indice ? "indice" : spec.formato, spec.indice ? undefined : maxL), color: C.muted, hideOverlap: true },
       splitLine: { lineStyle: { color: C.grid } }, scale: !!spec.escala_libre || !!spec.indice };
+    if (spec.formato === "pct" && !spec.indice && spec.escala_libre) { o.yAxis.scale = false; o.yAxis.min = 0; }
     if (spec.indice) o.tooltip.valueFormatter = function (v) { return nf(1).format(v); };
     o.series = series;
-    var ult = Object.keys(fechas).sort().pop();
-    return { o: o, alto: 340, fecha: ult };
+    var fs = Object.keys(fechas).sort(), ult = fs[fs.length - 1];
+    var indL = spec.indicador || (spec.ratio && spec.ratio[0]);
+    var pri = (series[0] && series[0].data[0] && series[0].data[0][0]) || fs[0];
+    return { o: o, alto: angosto ? 300 : 340, fecha: ult, ind: indL, n: [pri, ult] };
   }
 
   // Composición: una barra por serie agregada, apilando varios indicadores (p. ej. depósitos por producto).
@@ -321,25 +363,38 @@
       axisLabel: { color: C.body, fontSize: 12 }, axisLine: { lineStyle: { color: C.line } } };
     o.xAxis = { type: "value", axisLabel: { formatter: eje(spec.proporcion ? "pct" : spec.formato), color: C.muted },
       splitLine: { lineStyle: { color: C.grid } }, max: spec.proporcion ? 1 : null };
-    o.series = spec.indicadores.map(function (i) {
+    o.series = spec.indicadores.map(function (i, k) {
       return { name: i.nombre, type: "bar", stack: "t", barMaxWidth: 34, data: orden.map(function (x) {
-        var v = valor(i.id, x.e, f) || 0; return spec.proporcion ? v / x.t : v; }) };
+        var v = valor(i.id, x.e, f) || 0; return spec.proporcion ? v / x.t : v; }),
+        label: { show: !!spec.proporcion, position: "inside", fontSize: 11, color: k === 0 ? "#fff" : C.navy,
+          formatter: function (q) { return q.value >= 0.05 ? nf(0).format(q.value * 100) + " %" : ""; } } };
     });
     if (spec.proporcion) o.tooltip.valueFormatter = function (v) { return fmt(v, "pct"); };
-    return { o: o, alto: Math.max(190, 56 * orden.length + 80), fecha: resolverFecha(spec.indicadores[0].id, f) };
+    return { o: o, alto: Math.max(150, 56 * orden.length + 50), fecha: resolverFecha(spec.indicadores[0].id, f),
+      ind: spec.indicadores[0].id, n: [resolverFecha(spec.indicadores[0].id, f)] };
   }
 
   function rangos(spec) {
     var t = D.tablas.rangos_saldo || {}, fechas = Object.keys(t).sort();
     var f = spec.fecha === "ultimo" ? fechas[fechas.length - 1] : (fechas.indexOf(D.meta.corte_informe) >= 0 ? D.meta.corte_informe : fechas[fechas.length - 1]);
     var filas = t[f] || [], total = filas.reduce(function (a, r) { return a + r.cuentas; }, 0);
+    // Tres grupos: hasta 3 SMMLV, más de 3 y hasta 11, más de 11 (el detalle por tramo no se ve en una gráfica).
+    var grupos = [["Hasta 3 SMMLV", 0], ["Más de 3 y hasta 11 SMMLV", 0], ["Más de 11 SMMLV", 0]];
+    filas.forEach(function (r) {
+      var m = /Mas de (\d+)/.exec(r.rango), desde = m ? +m[1] : 0;
+      grupos[desde === 0 ? 0 : desde < 11 ? 1 : 2][1] += r.cuentas;
+    });
     var o = opcionesBase({ formato: "pct" });
-    o.legend.show = false; o.tooltip.trigger = "item";
-    o.xAxis = { type: "category", data: filas.map(function (r) { return r.rango.replace(" SMMLV", "").replace("Mas", "Más"); }), axisLabel: { rotate: 30, fontSize: 10, color: C.muted } };
-    o.yAxis = { type: "value", axisLabel: { formatter: eje("pct"), color: C.muted }, splitLine: { lineStyle: { color: C.grid } } };
-    o.series = [{ type: "bar", data: filas.map(function (r) { return total ? r.cuentas / total : 0; }), itemStyle: { color: C.navy, borderRadius: [4, 4, 0, 0] } }];
+    o.tooltip.trigger = "item";
+    o.yAxis = { type: "category", inverse: true, data: grupos.map(function (g) { return g[0]; }), axisTick: { show: false },
+      axisLabel: { color: C.body, fontSize: 12 }, axisLine: { lineStyle: { color: C.line } } };
+    o.xAxis = { type: "value", max: 1, axisLabel: { formatter: eje("pct"), color: C.muted }, splitLine: { lineStyle: { color: C.grid } } };
+    o.series = [{ type: "bar", barMaxWidth: 34, data: grupos.map(function (g) { return total ? g[1] / total : 0; }),
+      itemStyle: { color: C.navy, borderRadius: [0, 4, 4, 0] },
+      label: { show: true, position: "right", color: C.navy, fontSize: 12, fontWeight: 500, formatter: function (q) { return fmt(q.value, "pct"); } } }];
+    o.grid.right = 70;
     o.tooltip.valueFormatter = function (v) { return fmt(v, "pct"); };
-    return { o: o, alto: 320, fecha: f };
+    return { o: o, alto: 200, fecha: f, ind: "clientes_dep_total", n: [f] };
   }
 
   function cdtPlazos(spec) {
@@ -349,12 +404,12 @@
     var filas = (t[f] || []).filter(function (r) { return r.tasa_s !== null && r.tasa_u !== null; });
     var o = opcionesBase({ formato: "tasa" });
     o.xAxis = { type: "category", data: filas.map(function (r) { return r.plazo.replace("Entre ", "").replace(" Dias", " d").replace("A ", "").replace(" Y ", "-"); }), axisLabel: { rotate: 35, fontSize: 10, color: C.muted } };
-    o.yAxis = { type: "value", axisLabel: { formatter: eje("tasa"), color: C.muted }, splitLine: { lineStyle: { color: C.grid } }, scale: true };
+    o.yAxis = { type: "value", min: 0, axisLabel: { formatter: eje("tasa"), color: C.muted }, splitLine: { lineStyle: { color: C.grid } } };
     o.series = [
       { name: NOMBRES.universo, type: "bar", data: filas.map(function (r) { return r.tasa_u; }), itemStyle: { color: C.navy } },
       { name: NOMBRES.sis_ec, type: "bar", data: filas.map(function (r) { return r.tasa_s; }), itemStyle: { color: C.olive } },
     ];
-    return { o: o, alto: 340, fecha: f };
+    return { o: o, alto: 340, fecha: f, ind: "cdt_emitido", n: [f] };
   }
 
   var TIPOS = { barras: barras, lineas: lineas, apiladas: apiladas, rangos: rangos, cdt_plazos: cdtPlazos };
@@ -399,9 +454,10 @@
     var unidad = spec.indice ? "Índice " + fmtFecha(spec.indice) + " = 100" : spec.proporcion ? "Participación (%)" : (spec.unidad || UNIDAD[spec.formato] || "");
     fig.innerHTML = (spec.rotulo ? '<p class="nb-mono nb-rotulo">' + rellenar(spec.rotulo) + "</p>" : "") +
       '<figcaption class="nb-tit">' + rellenar(spec.titulo || "") + "</figcaption>" +
-      (unidad ? '<p class="nb-unidad">' + unidad + "</p>" : "") +
+      (unidad ? '<p class="nb-unidad">' + unidad + "</p>" : "") + leyenda(r.o) +
       '<div class="nb-canvas" style="height:' + r.alto + 'px"></div>' +
-      '<div class="nb-pie"><p>Fuente: ' + fuente + "; cálculos de Colombia Fintech. Corte: " + fmtFecha(r.fecha) + "." + (spec.nota ? " " + rellenar(spec.nota) : "") +
+      '<div class="nb-pie"><p>Fuente: ' + fuente + "; cálculos de Colombia Fintech. Corte: " + fmtFecha(r.fecha) + "." +
+      (spec.nota ? " " + rellenar(spec.nota) : "") +
       '</p><button type="button" class="nb-csv">Descargar datos</button></div>';
     nodo.replaceWith(fig);
     var ch = window.echarts.init(fig.querySelector(".nb-canvas"), null, { renderer: "svg" });
@@ -414,6 +470,15 @@
     });
   }
 
+  // Leyenda en HTML: se acomoda en varias filas y nunca esconde la serie del sistema.
+  function leyenda(o) {
+    var ss = (o.series || []).filter(function (s) { return s.name; });
+    if (ss.length < 2) return "";
+    return '<ul class="nb-leg">' + ss.map(function (s, i) {
+      var col = s.color || (s.itemStyle && s.itemStyle.color) || (o.color || PALETA)[i % (o.color || PALETA).length];
+      return '<li><span style="background:' + col + '"></span>' + esc(s.name) + "</li>";
+    }).join("") + "</ul>";
+  }
   // Cifras destacadas dentro de un capítulo: ```cifras [{"valor":"{{...}}","texto":"...","fuente":"..."}]```
   function cifras(lista) {
     return '<div class="nb-stats nb-stats-in">' + lista.map(tarjeta).join("") + "</div>";
@@ -428,7 +493,12 @@
   }
 
   // --------------------------------------------------------------- estilos
+  var FUENTES = [["CF Wasa", "Wasa-Light", 300], ["CF Wasa", "Wasa-Regular", 400], ["CF Wasa", "Wasa-Medium", 500],
+    ["CF Supply Mono", "PPSupplyMono-Medium", 500]].map(function (f) {
+    return "@font-face{font-family:'" + f[0] + "';src:url(" + BASE + "fonts/" + f[1] + ".woff2) format('woff2');font-weight:" + f[2] + ";font-style:normal;font-display:swap}";
+  }).join("");
   var CSS = [
+    FUENTES,
     "#cf-neobancos{--navy:#2b3241;--navy2:#353d4f;--mint:#add5c2;--lime:#d2d691;--cream:#f9fae1;--olive:#888d71;--olive-ink:#5d6148;",
     "--body:#3b4152;--muted:#5a6070;--line:#e3e4cf;--sans:'CF Wasa','Helvetica Neue',Arial,sans-serif;",
     "--mono:'CF Supply Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;",
@@ -480,7 +550,8 @@
     "#cf-neobancos .nb-stat-u{font-size:.5em;font-weight:400;letter-spacing:0}",
     "#cf-neobancos .nb-stat-vs{font-size:.42em;font-weight:400;color:var(--muted);letter-spacing:0}",
     "#cf-neobancos .nb-stat-l{font-size:1rem;line-height:1.55;margin-bottom:16px}",
-    "#cf-neobancos .nb-stat-l2{font-size:.9rem;line-height:1.5;color:var(--muted);margin:-6px 0 16px;padding-top:10px;border-top:1px solid var(--line)}",
+    "#cf-neobancos .nb-stat-l2{font-size:.84rem;line-height:1.5;color:var(--muted);margin:-6px 0 14px;padding-top:10px;border-top:1px solid var(--line)}",
+    "#cf-neobancos .nb-stat-l2 b{color:var(--navy);font-weight:500}",
     "#cf-neobancos .nb-stats-src{margin-top:22px;line-height:1.6}",
     "#cf-neobancos .nb-stat-src{margin-top:auto;font-family:var(--mono);font-weight:500;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-ink)}",
     // cita
@@ -526,6 +597,14 @@
     "#cf-neobancos .nb-unidad{font-size:.82rem;color:var(--muted);margin:4px 0 6px}",
     "#cf-neobancos .nb-pie{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;margin-top:10px}",
     "#cf-neobancos .nb-pie p{font-size:.8rem;line-height:1.5;color:var(--muted);margin:0}",
+    "#cf-neobancos .nb-leg{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0 4px!important;padding:0}",
+    "#cf-neobancos .nb-leg li{display:flex;align-items:center;gap:7px;font-size:.82rem;color:var(--body);margin:0}",
+    "#cf-neobancos .nb-leg span{width:14px;height:8px;border-radius:2px;display:inline-block}",
+    "#cf-neobancos .nb-tabla{margin:12px 0 24px}#cf-neobancos .nb-tabla-in{overflow-x:auto;-webkit-overflow-scrolling:touch}",
+    "#cf-neobancos .nb-tabla table{margin:0;min-width:560px}#cf-neobancos .nb-desliza{display:none;font-size:.8rem;color:var(--olive-ink);margin:0 0 6px}",
+    "#cf-neobancos .nb-end-dic{margin-top:16px}#cf-neobancos .nb-end-dic a{color:var(--mint);font-size:.92rem}",
+    "#cf-neobancos .nb-arriba{position:fixed;right:18px;bottom:18px;z-index:50;background:var(--navy);color:#fff;text-decoration:none;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:10px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s}",
+    "#cf-neobancos .nb-arriba.nb-visible{opacity:1;pointer-events:auto}",
     "#cf-neobancos .nb-csv{border:1px solid var(--line);background:var(--cream);color:var(--navy);border-radius:999px;padding:6px 14px;cursor:pointer;font:inherit;font-size:.78rem;white-space:nowrap}",
     "#cf-neobancos .nb-csv:hover{background:var(--lime)}",
     // universo
@@ -545,13 +624,14 @@
     "#cf-neobancos .nb-error{padding:16px;border-radius:6px;background:#fdf1ec;margin:20px}",
     "@media (max-width:1199px){#cf-neobancos .nb-hero-in{gap:44px}#cf-neobancos .nb-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}",
     "@media (max-width:991px){#cf-neobancos .nb-hero{padding:72px 28px 64px}#cf-neobancos .nb-hero-in{grid-template-columns:1fr;gap:40px}",
-    "#cf-neobancos .nb-cover{order:-1;justify-self:center;max-width:260px}#cf-neobancos .nb-cover-t{font-size:1.25rem}#cf-neobancos .nb-cover-n b{font-size:1.6rem}",
+    "#cf-neobancos .nb-cover{order:1;justify-self:center;max-width:260px}#cf-neobancos .nb-cover-t{font-size:1.25rem}#cf-neobancos .nb-cover-n b{font-size:1.6rem}",
     "#cf-neobancos .nb-sec-stats,#cf-neobancos .nb-toc,#cf-neobancos .nb-cap{padding:60px 28px}#cf-neobancos .nb-quote{padding:68px 28px}",
     "#cf-neobancos .nb-end{padding:60px 28px 64px}#cf-neobancos .nb-chapters{grid-template-columns:1fr;gap:22px}#cf-neobancos .nb-universo{grid-template-columns:1fr}}",
     "@media (max-width:575px){#cf-neobancos .nb-hero{padding:56px 16px 52px}#cf-neobancos .nb-sec-stats,#cf-neobancos .nb-toc,#cf-neobancos .nb-cap{padding:48px 16px}",
     "#cf-neobancos .nb-quote{padding:54px 16px}#cf-neobancos .nb-end{padding:50px 16px 54px}#cf-neobancos .nb-stats{grid-template-columns:1fr}",
     "#cf-neobancos .nb-btn{width:100%}#cf-neobancos .nb-lede{font-size:1rem}#cf-neobancos .nb-chapters li{grid-template-columns:44px 1fr;gap:4px 14px}",
-    "#cf-neobancos .nb-ch-num{font-size:1.5rem}#cf-neobancos .nb-fig{padding:16px 12px 14px}#cf-neobancos .nb-pie{flex-direction:column}}",
+    "#cf-neobancos .nb-ch-num{font-size:1.5rem}#cf-neobancos .nb-fig{padding:16px 12px 14px}#cf-neobancos .nb-pie{flex-direction:column}",
+    "#cf-neobancos .nb-desliza{display:block}}",
   ].join("");
 
   // Ondas decorativas del hero (mismo recurso gráfico de los landings del gremio).
@@ -622,7 +702,8 @@
     return '<section class="nb-end"><div class="nb-end-in"><h2>' + rellenar(c.titulo || "Descargue los datos del informe") + "</h2>" +
       '<p class="nb-mono nb-end-specs">' + rellenar(c.specs || "") + "</p>" +
       (c.texto ? '<p class="nb-end-txt">' + rellenar(c.texto) + "</p>" : "") +
-      '<a class="nb-btn nb-btn-p nb-btn-lg" href="' + BASE + 'data/indicadores.csv" download>' + rellenar(c.boton || "Descargar los datos (CSV)") + "</a>" +
+      '<a class="nb-btn nb-btn-p nb-btn-lg nb-bajar" href="' + BASE + 'data/indicadores.csv" data-nombre="neobancos-indicadores.csv" download>' + rellenar(c.boton || "Descargar los datos (CSV)") + "</a>" +
+      '<p class="nb-end-dic"><a class="nb-bajar" href="' + BASE + 'data/diccionario.csv" data-nombre="neobancos-diccionario.csv" download>Diccionario de indicadores (CSV)</a></p>' +
       '<p class="nb-cite">' + rellenar(c.cita || "") + "</p></div></section>";
   }
 
@@ -637,7 +718,9 @@
     // El título del capítulo ("## I. Título") se dibuja aparte, con su número.
     md = md.replace(/^##\s+[^\n]*\n/, "");
     // Primer párrafo del capítulo como entradilla.
-    var html = window.marked.parse(rellenar(md)).replace(/^\s*<p>/, '<p class="nb-lead">');
+    var html = window.marked.parse(rellenar(md)).replace(/^\s*<p>/, '<p class="nb-lead">')
+      .replace(/<table>/g, '<div class="nb-tabla"><p class="nb-desliza">Desliza la tabla para ver todas las columnas →</p><div class="nb-tabla-in"><table>')
+      .replace(/<\/table>/g, "</table></div></div>");
     return '<section class="nb-cap" id="nb-' + s.id + '"><div class="nb-cap-in"><p class="nb-mono nb-cap-k">Capítulo ' +
       (i < 9 ? "0" : "") + (i + 1) + "</p><h2>" + esc(s.titulo) + "</h2>" + html + "</div></section>";
   }
@@ -652,6 +735,26 @@
     var specs = [];
     var cuerpo = caps.map(function (s, i) { return capitulo(s, i, specs); }).join("");
     raiz.innerHTML = landing(D.landing || {}, caps) + '<div id="nb-capitulos">' + cuerpo + "</div>" + cierre(D.landing || {});
+    // El atributo download no funciona entre dominios: se baja el archivo y se entrega como Blob.
+    raiz.querySelectorAll(".nb-bajar").forEach(function (a) {
+      a.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        fetch(a.href).then(function (r) { return r.blob(); }).then(function (b) {
+          var x = document.createElement("a");
+          x.href = URL.createObjectURL(new Blob([b], { type: "text/csv;charset=utf-8" }));
+          x.download = a.getAttribute("data-nombre"); document.body.appendChild(x); x.click(); x.remove();
+        }).catch(function () { window.open(a.href, "_blank"); });
+      });
+    });
+    // Enlace fijo para volver al contenido (la página es larga en celular).
+    var arriba = document.createElement("a");
+    arriba.className = "nb-arriba"; arriba.href = "#nb-contenido"; arriba.textContent = "↑ Contenido";
+    raiz.appendChild(arriba);
+    var toc = raiz.querySelector("#nb-contenido");
+    window.addEventListener("scroll", function () {
+      var b = toc ? toc.getBoundingClientRect().bottom : 0;
+      arriba.classList.toggle("nb-visible", b < 0);
+    }, { passive: true });
     raiz.querySelectorAll(".nb-graf").forEach(function (n) {
       try { montarGrafica(n, specs[+n.getAttribute("data-i")]); }
       catch (e) { n.outerHTML = '<div class="nb-error">No se pudo dibujar esta gráfica.</div>'; console.error(e); }

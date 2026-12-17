@@ -15,7 +15,7 @@ Los neobancos y las billeteras digitales se han convertido en una de las vertica
 <!-- contexto:por-que -->
 Colombia vive un momento de cambio en la forma en que las personas guardan, mueven y piden dinero. El 6 de octubre de 2025 entró en operación plena Bre-B, el sistema de pagos inmediatos interoperado del Banco de la República. En sus primeros doce meses, de octubre de 2025 a septiembre de 2026, se hicieron 1.751 millones de transferencias por $257,6 billones.
 
-En abril de 2026 entró en vigor el régimen obligatorio de finanzas abiertas (Decreto 368 de 2026), y entre 2025 y 2026 la Superintendencia Financiera autorizó nuevas licencias para entidades digitales. Los neobancos y las billeteras están en el centro de esos cambios.
+En abril de 2026 entró en vigor el régimen obligatorio de finanzas abiertas, con obligaciones escalonadas (Decreto 368 de 2026), y entre 2025 y 2026 la Superintendencia Financiera autorizó nuevas licencias para entidades digitales. Los neobancos y las billeteras están en el centro de esos cambios.
 
 En ese contexto, Colombia Fintech publica este informe como un bien público: una medición periódica, con datos oficiales y abiertos, del tamaño y la evolución de la vertical. Su propósito es ofrecer a reguladores, entidades, academia y medios una base común de cifras para conversar sobre su futuro.
 <!-- /contexto -->
@@ -33,11 +33,11 @@ Ese modelo suele avanzar por etapas. Muchas entidades empiezan con una cuenta tr
 
 ### Licencias de la vertical
 <!-- contexto:licencias -->
-Las entidades del informe operan con tres licencias que otorga la SFC. La autorización tiene dos etapas: primero la de constitución y después la de funcionamiento, con el certificado de autorización (Estatuto Orgánico del Sistema Financiero, Decreto 663 de 1993, artículo 53). Cada licencia habilita operaciones distintas y exige un capital mínimo diferente, que la SFC actualiza cada año con la inflación (Decreto 663 de 1993, artículo 80; SFC, capitales mínimos, 2026).
+Las entidades del informe operan con tres licencias que otorga la SFC. La autorización tiene dos etapas: primero la de constitución y después la de funcionamiento, con el certificado de autorización (Estatuto Orgánico del Sistema Financiero, Decreto 663 de 1993, artículo 53). Cada licencia habilita operaciones distintas y exige un capital mínimo de constitución diferente, que la SFC actualiza cada año con la inflación (Decreto 663 de 1993, artículo 80; SFC, capitales mínimos, 2026).
 
 #### Establecimiento bancario
 
-Es la licencia más amplia. El Estatuto Orgánico del Sistema Financiero define a los bancos (Decreto 663 de 1993, artículo 2, numeral 2). Son las instituciones que captan recursos en cuenta corriente y en otros depósitos a la vista o a término para hacer operaciones activas de crédito. Entre sus operaciones autorizadas están recibir depósitos en cuenta corriente, de ahorro y a término, otorgar crédito y hacer pagos y traspasos (artículo 7, modificado por la Ley 1328 de 2009, artículo 26). Capital mínimo en 2026: $147.407 millones (SFC, 2026).
+Es la licencia más amplia. El Estatuto Orgánico del Sistema Financiero define a los bancos (Decreto 663 de 1993, artículo 2, numeral 2). Son las instituciones que captan recursos en cuenta corriente y en otros depósitos a la vista o a término para hacer operaciones activas de crédito. Entre sus operaciones autorizadas están recibir depósitos en cuenta corriente, de ahorro y a término, otorgar crédito y hacer pagos y traspasos (artículo 7, literal e, modificado por la Ley 1328 de 2009, artículo 26). Capital mínimo en 2026: $147.407 millones (SFC, 2026).
 
 #### Compañía de financiamiento
 
@@ -47,7 +47,7 @@ Capta recursos a término para hacer operaciones activas de crédito y de leasin
 
 La creó la Ley 1735 de 2014. Su objeto exclusivo es captar recursos mediante depósitos electrónicos, hacer pagos y traspasos, tomar préstamos para financiar su operación y enviar y recibir giros financieros (Ley 1735 de 2014, artículo 1). La misma ley le prohíbe otorgar crédito (artículo 1, parágrafo 1) y la obliga a inscribirse en el seguro de depósitos de Fogafín (artículo 1, parágrafo 2).
 
-El Decreto 1491 de 2015 la reglamentó en el Libro 38 de la Parte 2 del Decreto 2555 de 2010. Los recursos que capta deben mantenerse en el Banco de la República o en depósitos a la vista en establecimientos de crédito. Desde el Decreto 1069 de 2025 también puede ser adquirente de pagos con tarjeta (Decreto 2555 de 2010, artículo 2.17.3.1.1). Capital mínimo en 2026: $11.196 millones (SFC, 2026).
+El Decreto 1491 de 2015 la reglamentó en el Libro 38 de la Parte 2 del Decreto 2555 de 2010. Los recursos que capta deben mantenerse en el Banco de la República o en depósitos a la vista en establecimientos de crédito. Desde el Decreto 1692 de 2020 también puede ser adquirente de pagos con tarjeta (Decreto 2555 de 2010, artículo 2.17.3.1.1). Capital mínimo en 2026: $11.196 millones (SFC, 2026).
 
 #### Licenciamiento temporal: Espacio Controlado de Prueba
 
@@ -77,7 +77,7 @@ Todas las cifras provienen de datos abiertos de la Superintendencia Financiera d
 
 El informe presenta la vertical en agregado y la compara con el sistema. El sistema de referencia son los establecimientos de crédito: bancos, corporaciones financieras, compañías de financiamiento y cooperativas financieras. Las participaciones se calculan sobre el sistema con las SEDPE incluidas.
 
-Fogafín publica cortes trimestrales sin diciembre, por lo que se usa el más cercano disponible. Los datos de inclusión financiera son trimestrales. La calificación de la cartera por categorías de riesgo no se analiza, porque solo una parte de la cartera de la vertical la reporta.
+Fogafín publica cortes trimestrales sin diciembre, por lo que para el corte del informe se usa el de {{mes_en:depositantes:universo:informe}}. Los datos de inclusión financiera son trimestrales. La calificación de la cartera por categorías de riesgo no se analiza, porque solo una parte de la cartera de la vertical la reporta.
 <!-- /analisis -->
 
 ### Definiciones

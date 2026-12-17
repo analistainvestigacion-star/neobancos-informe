@@ -1,11 +1,11 @@
 name: Publicar informe
 
-# Publica site/ en GitHub Pages. Corre cuando cambian los textos (al aprobar un PR),
-# la configuración o el front, y después de cada actualización de datos.
+# Publica site/ en GitHub Pages. Corre cuando llega a main un cambio de textos, configuración, front o
+# datos (al fusionar el PR mensual de datos). La corrida mensual de datos ya no publica directo.
 on:
   push:
     branches: [main]
-    paths: ["content/**", "config/**", "site/embed.js", "site/index.html", "pyproject.toml", ".github/workflows/publicar.yml"]
+    paths: ["content/**", "config/**", "data/processed/**", "site/embed.js", "site/index.html", "site/vendor/**", "site/fonts/**", "pyproject.toml", ".github/workflows/publicar.yml"]
   workflow_call:
   workflow_dispatch:
 

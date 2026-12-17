@@ -1,15 +1,15 @@
 ## VI. Inclusión y uso
 
 <!-- analisis:inclusion-sintesis -->
-La inclusión financiera es donde la vertical deja su huella más visible. Administra una parte importante de los depósitos de bajo monto del país y la mayoría están activos. Más de la mitad de sus titulares son mujeres, y el dinero que circula por ellos se queda en el sistema digital en lugar de volver al efectivo.
+La inclusión financiera es donde la vertical deja su huella más visible. Administra una parte importante de los depósitos de bajo monto del país y la mayoría están activos. Más de la mitad de sus titulares son mujeres, y la mayor parte del dinero que circula por ellos se mueve entre cuentas, sin salir a efectivo.
 <!-- /analisis -->
 
 <!-- contexto:inclusion-contexto -->
 Colombia ha avanzado mucho en acceso. En 2025, 96,5 % de los adultos tenía al menos un depósito, y 76,9 % tenía un depósito de bajo monto, frente a 45,7 % en 2020 (Reporte de Inclusión Financiera 2025, SFC y Banca de las Oportunidades). El salto se apoyó en productos de apertura simplificada que se abren desde el celular.
 
-Las transferencias de subsidios también abrieron camino: Ingreso Solidario llegó a más de tres millones de hogares y aumentó en 14 puntos porcentuales la probabilidad de que un hogar beneficiario abriera una cuenta (IPA, 2022).
+Las transferencias de subsidios también abrieron camino: Ingreso Solidario, diseñado para llegar a más de tres millones de hogares, aumentó en 14 puntos porcentuales la apertura de cuentas bancarias de los hogares beneficiarios (IPA, 2022).
 
-Las brechas que quedan son territoriales y de crédito. En las zonas rurales dispersas, 12 % de los adultos tiene un crédito, frente a 45,7 % en las ciudades (Reporte de Inclusión Financiera 2025). Los canales digitales, que no dependen de oficinas, son la vía más directa para cerrarlas.
+Las brechas que quedan son territoriales y de crédito. En las zonas rurales dispersas, 12 % de los adultos tiene un crédito, frente a 45,7 % en las ciudades (Reporte de Inclusión Financiera 2025). Los canales digitales, que no dependen de oficinas, son una vía directa para cerrarlas.
 <!-- /contexto -->
 
 ### Depósitos de bajo monto
@@ -20,7 +20,7 @@ Los depósitos de bajo monto son productos de apertura simplificada y sin presen
 <!-- analisis:bajo-monto -->
 A {{mes:informe}}, la vertical administraba {{v:bm_cuentas:universo:informe:millones}} de estos depósitos, {{part:bm_cuentas:universo:sis_total:informe}} de los del país, con un crecimiento de {{crec:bm_cuentas:universo}} en el año. En {{mes:bm_cuentas}} eran {{v:bm_cuentas:universo:ultimo:millones}}, {{part:bm_cuentas:universo:sis_total:ultimo}} de los del país.
 
-Lo que más distingue a la vertical es el uso: {{ratio:bm_activos:bm_cuentas:universo:informe}} de sus depósitos de bajo monto estaban activos, frente a {{ratio:bm_activos:bm_cuentas:sis_ec:informe}} en los establecimientos de crédito. En {{mes:bm_activos}}: {{ratio:bm_activos:bm_cuentas:universo:ultimo}} frente a {{ratio:bm_activos:bm_cuentas:sis_ec:ultimo}}. Son cuentas que las personas usan, no cuentas abiertas y olvidadas.
+Lo que más distingue a la vertical es el uso: {{ratio:bm_activos:bm_cuentas:universo:informe}} de sus depósitos de bajo monto estaban activos, frente a {{ratio:bm_activos:bm_cuentas:sis_ec:informe}} en los establecimientos de crédito. En {{mes:bm_activos}}: {{ratio:bm_activos:bm_cuentas:universo:ultimo}} frente a {{ratio:bm_activos:bm_cuentas:sis_ec:ultimo}}. Son cuentas que las personas usan.
 <!-- /analisis -->
 
 ```grafico
@@ -35,7 +35,7 @@ Lo que más distingue a la vertical es el uso: {{ratio:bm_activos:bm_cuentas:uni
 <!-- analisis:sexo -->
 Las mujeres son titulares de {{ratio:bm_mujeres:bm_titulares_sexo:universo:informe}} de los depósitos de bajo monto de la vertical, calculado sobre los titulares con sexo reportado. En las cuentas de ahorro de la vertical, la participación femenina es {{ratio:ctas_ahorro_mujeres:ctas_ahorro_total:universo:informe}} del total de cuentas. En {{mes:bm_mujeres}}: {{ratio:bm_mujeres:bm_titulares_sexo:universo:ultimo}} en bajo monto y {{ratio:ctas_ahorro_mujeres:ctas_ahorro_total:universo:ultimo}} en ahorro.
 
-En un país donde la brecha de género en el acceso a productos financieros persiste, los canales digitales ayudan a reducirla: quitan barreras de desplazamiento, de horario y de trámite que pesan más sobre las mujeres.
+En un país donde la brecha de género en el acceso a productos financieros persiste, los canales digitales pueden ayudar a reducirla: quitan barreras de desplazamiento, de horario y de trámite que pesan más sobre las mujeres.
 <!-- /analisis -->
 
 ```grafico
@@ -78,13 +78,13 @@ Entre enero y {{mes:operaciones}} fueron {{ytd:operaciones:universo:millones}} d
 <!-- /analisis -->
 
 ```grafico
-{"id": "operaciones", "tipo": "lineas", "indicador": "operaciones", "entidades": ["universo"], "formato": "millones", "rotulo": "Operaciones mensuales en los canales de la vertical", "titulo": "La vertical registró {{v:operaciones:universo:ultimo:millones}} de operaciones en {{fecha:operaciones}}", "fuente": "SFC, operaciones por canal (formato 444)", "nota": "Operaciones monetarias y no monetarias en todos los canales."}
+{"id": "operaciones", "tipo": "lineas", "indicador": "operaciones", "entidades": ["universo"], "formato": "millones", "rotulo": "Operaciones mensuales en los canales de la vertical", "titulo": "La vertical registró {{v:operaciones:universo:ultimo:millones}} de operaciones en {{fecha:operaciones}}", "fuente": "SFC, operaciones por canal y servicio transaccional (datos abiertos bzdm-fkaz)", "nota": "Operaciones monetarias y no monetarias en todos los canales."}
 ```
 
 <!-- contexto:breb-contexto -->
 Las operaciones digitales ya dominan el sistema financiero colombiano: en 2025, 82,8 % de las operaciones se hizo por canales no presenciales, y las aplicaciones móviles concentraron 70 % del total (SFC, informe de operaciones, 2026).
 
-Bre-B aceleró esa tendencia. Entre el 6 de octubre de 2025 y enero de 2026, la mitad de sus operaciones se originó en depósitos de bajo monto (Banco de la República, 2026). Es el producto en el que la vertical tiene su mayor presencia. A septiembre de 2026 tenía 115,9 millones de llaves registradas de 36,1 millones de clientes, y en sus primeros doce meses movió $257,6 billones.
+Bre-B aceleró esa tendencia. Entre el 6 de octubre de 2025 y enero de 2026, la mitad de sus operaciones se originó en depósitos de bajo monto, el producto en el que la vertical tiene su mayor presencia (Banco de la República, 2026). A septiembre de 2026, Bre-B tenía 115,9 millones de llaves registradas de 36,1 millones de clientes, y en sus primeros doce meses movió $257,6 billones.
 
 Para los neobancos y las billeteras, la interoperabilidad es una oportunidad: el dinero de sus clientes puede llegar a cualquier entidad del país en segundos, y los pagos entre personas y comercios dejan de depender del efectivo.
 <!-- /contexto -->
