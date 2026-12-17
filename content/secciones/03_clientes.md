@@ -1,7 +1,7 @@
 ## III. Clientes y cuentas
 
 <!-- analisis:clientes-sintesis -->
-La vertical atiende a dos públicos que se complementan: personas que buscan una cuenta de ahorro remunerada y personas que usan depósitos electrónicos para pagar y transferir. Ambos crecen, y lo que más distingue a la vertical no es cuántas cuentas abre, sino cuántas se usan.
+La vertical atiende a dos públicos que se complementan: personas que buscan una cuenta de ahorro remunerada y personas que usan depósitos electrónicos para pagar y transferir. Ambos crecen, y una proporción alta de sus cuentas está activa.
 <!-- /analisis -->
 
 ### Clientes por producto
@@ -21,12 +21,12 @@ El CDT fue el producto que más creció en número de clientes. La vertical pas�
 {"id": "clientes_depelec", "tipo": "lineas", "indicador": "clientes_depelec", "entidades": ["universo", "grupo_sedpe"], "formato": "millones", "desde": "2023-01-31", "rotulo": "Clientes de depósitos electrónicos", "titulo": "Los depósitos electrónicos de la vertical suman {{v:clientes_depelec:universo:ultimo:millones}} de clientes", "nota": "Un cliente con productos en varias entidades se cuenta en cada una."}
 ```
 
-### Los neobancos y las billeteras digitales ya tienen {{part:depositos_total:universo:sis_total:ultimo}} de los depósitos del sistema y {{part:dep_electronicos:universo:sis_total:ultimo}} de los depósitos electrónicos
+### Participación por tipo de depósito
 <!-- analisis:participacion-tipo -->
 La vertical reunió {{part:depositos_total:universo:sis_total:informe}} de los depósitos del sistema a {{mes:informe}}, frente a {{part:depositos_total:universo:sis_total:base}} un año antes. Su peso es mayor en clientes que en saldos: atiende a {{part:clientes_depelec:universo:sis_total:informe}} de los clientes de depósitos electrónicos del país, {{part:clientes_cdt:universo:sis_total:informe}} de los de CDT y {{part:clientes_ahorro:universo:sis_total:informe}} de los de cuentas de ahorro.
 <!-- /analisis -->
 
-**Corte del informe: {{mes:informe}}**
+**Participación de la vertical por tipo de depósito, corte del informe ({{mes:informe}})**
 
 | Tipo de depósito | Participación en los clientes del sistema, {{corte}} | Participación en el saldo del sistema, {{base}} | Participación en el saldo del sistema, {{corte}} | Crecimiento del saldo en {{anio}}: vertical | Crecimiento del saldo en {{anio}}: sistema |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ La vertical reunió {{part:depositos_total:universo:sis_total:informe}} de los d
 | CDT | {{part:clientes_cdt:universo:sis_total:informe}} | {{part:dep_cdt:universo:sis_total:base}} | {{part:dep_cdt:universo:sis_total:informe}} | {{crec:dep_cdt:universo}} | {{crec:dep_cdt:sis_total}} |
 | Depósitos electrónicos | {{part:clientes_depelec:universo:sis_total:informe}} | {{part:dep_electronicos:universo:sis_total:base}} | {{part:dep_electronicos:universo:sis_total:informe}} | {{crec:dep_electronicos:universo}} | {{crec:dep_electronicos:sis_total}} |
 
-**Último dato disponible: {{mes:depositos_total}}**
+**Participación de la vertical por tipo de depósito, último dato disponible ({{mes:depositos_total}})**
 
 | Tipo de depósito | Participación en los clientes del sistema | Participación en el saldo del sistema | Crecimiento anual del saldo: vertical | Crecimiento anual del saldo: sistema |
 |---|---|---|---|---|
@@ -47,7 +47,9 @@ La vertical reunió {{part:depositos_total:universo:sis_total:informe}} de los d
 *Fuente: SFC, CUIF (saldos) y captaciones por rangos (clientes); cálculos de Colombia Fintech. Sistema: establecimientos de crédito y SEDPE. Los clientes de depósitos totales suman los clientes de ahorro, CDT, depósitos electrónicos y cuenta corriente, con el mismo método para la vertical y para el sistema; una persona con dos productos en la misma entidad cuenta dos veces en ambos lados. Los depósitos electrónicos son la cuenta contable de los productos tipo billetera (la que usan las SEDPE y también algunos bancos y compañías de financiamiento); desde el Decreto 222 de 2020 casi todos funcionan bajo el régimen de depósitos de bajo monto, aunque no son exactamente lo mismo: un depósito de bajo monto también puede registrarse como cuenta de ahorro.*
 
 <!-- analisis:participacion-lectura -->
-El crecimiento de los depósitos de la vertical en {{anio}} vino sobre todo de los CDT, cuyo saldo creció {{crec:dep_cdt:universo}}, y de los depósitos electrónicos, que crecieron {{crec:dep_electronicos:universo}}. En CDT, la vertical pasó de {{part:dep_cdt:universo:sis_total:base}} a {{part:dep_cdt:universo:sis_total:informe}} del saldo del sistema; en depósitos electrónicos, de {{part:dep_electronicos:universo:sis_total:base}} a {{part:dep_electronicos:universo:sis_total:informe}}.
+El saldo en CDT de la vertical se duplicó en {{anio}} ({{crec:dep_cdt:universo}}). Varias entidades empezaron a ofrecer CDT (n = {{n_ent:dep_cdt:base}} en {{base}} y {{n_ent:dep_cdt:informe}} en {{corte}}) y, en la más grande, parte del ahorro migró hacia ese producto. A panel constante, la variación del saldo en CDT fue {{crec_pc:dep_cdt}}.
+
+En CDT, la vertical pasó de {{part:dep_cdt:universo:sis_total:base}} a {{part:dep_cdt:universo:sis_total:informe}} del saldo del sistema. Los depósitos electrónicos crecieron {{crec:dep_electronicos:universo}}, y su participación pasó de {{part:dep_electronicos:universo:sis_total:base}} a {{part:dep_electronicos:universo:sis_total:informe}}.
 
 El saldo en cuentas de ahorro creció {{crec:dep_ahorro_total:universo}}, frente a {{crec:dep_ahorro_total:sis_total}} del sistema, mientras el número de clientes de ahorro aumentó {{crec:clientes_ahorro:universo}}. En los doce meses a {{mes:dep_ahorro_total}}, el saldo de ahorro creció {{crec12:dep_ahorro_total:universo}}, frente a {{crec12:dep_ahorro_total:sis_total}} del sistema.
 
@@ -63,28 +65,28 @@ Casi todos son personas naturales: las personas jurídicas eran {{ratio:deposita
 
 ### Cuentas que se usan
 <!-- analisis:activas -->
-Tener una cuenta no es lo mismo que usarla, y en este punto la vertical marca la diferencia. A {{mes:informe}}, {{ratio:ctas_ahorro_activas:ctas_ahorro_total:universo:informe}} de sus cuentas de ahorro estaban activas, frente a {{ratio:ctas_ahorro_activas:ctas_ahorro_total:sis_ec:informe}} en los establecimientos de crédito. En {{mes:ctas_ahorro_activas}}: {{ratio:ctas_ahorro_activas:ctas_ahorro_total:universo:ultimo}} frente a {{ratio:ctas_ahorro_activas:ctas_ahorro_total:sis_ec:ultimo}}.
+Tener una cuenta no es lo mismo que usarla. A {{mes:informe}}, {{ratio:ctas_ahorro_activas:ctas_ahorro_total:universo:informe}} de sus cuentas de ahorro estaban activas, frente a {{ratio:ctas_ahorro_activas:ctas_ahorro_total:sis_ec:informe}} en los establecimientos de crédito. En {{mes:ctas_ahorro_activas}}: {{ratio:ctas_ahorro_activas:ctas_ahorro_total:universo:ultimo}} frente a {{ratio:ctas_ahorro_activas:ctas_ahorro_total:sis_ec:ultimo}}.
 
-Con la medida de Fogafín, que incluye los depósitos electrónicos y de bajo monto, {{ratio:productos_activos:productos_total:universo:informe}} de los productos de depósito de la vertical estaban activos en {{mes_en:productos_activos:universo:informe}}, frente a {{ratio:productos_activos:productos_total:sis_ec:informe}} en el sistema. En {{mes:productos_activos}}: {{ratio:productos_activos:productos_total:universo:ultimo}} frente a {{ratio:productos_activos:productos_total:sis_ec:ultimo}}.
+Con la medida de Fogafín, que incluye los depósitos electrónicos y de bajo monto, {{ratio:productos_activos:productos_total:universo:informe}} de los productos de depósito de la vertical estaban activos en {{mes_en:productos_activos:universo:informe}}, frente a {{ratio:productos_activos:productos_total:sis_ec:informe}} en los establecimientos de crédito. En {{mes:productos_activos}}: {{ratio:productos_activos:productos_total:universo:ultimo}} frente a {{ratio:productos_activos:productos_total:sis_ec:ultimo}}.
 
-La lectura es directa: para buena parte de sus clientes, la cuenta digital es la cuenta del día a día, la que recibe el ingreso y desde la que se paga.
+Una explicación posible es que, para buena parte de sus clientes, la cuenta digital es la que recibe el ingreso y desde la que se paga. Las definiciones de cuenta activa difieren entre fuentes y tipos de entidad, así que la comparación es indicativa.
 <!-- /analisis -->
 
 ```grafico
-{"id": "ahorro_activas", "tipo": "barras", "ratio": ["ctas_ahorro_activas", "ctas_ahorro_total"], "fecha": "informe", "formato": "pct", "entidades": ["universo", "sis_ec"], "rotulo": "Cuentas de ahorro activas", "titulo": "{{ratio:ctas_ahorro_activas:ctas_ahorro_total:universo:informe}} de las cuentas de ahorro de la vertical están activas; en el sistema, {{ratio:ctas_ahorro_activas:ctas_ahorro_total:sis_ec:informe}}"}
+{"id": "ahorro_activas", "tipo": "barras", "ratio": ["ctas_ahorro_activas", "ctas_ahorro_total"], "fecha": "informe", "formato": "pct", "entidades": ["universo", "sis_ec"], "rotulo": "Cuentas de ahorro activas", "titulo": "{{ratio:ctas_ahorro_activas:ctas_ahorro_total:universo:informe}} de las cuentas de ahorro de la vertical están activas; en los establecimientos de crédito, {{ratio:ctas_ahorro_activas:ctas_ahorro_total:sis_ec:informe}}", "nota": "Cuenta activa según el reporte de inclusión financiera de la SFC; las definiciones pueden diferir entre tipos de entidad."}
 ```
 
 ```grafico
-{"id": "productos_activos", "tipo": "barras", "ratio": ["productos_activos", "productos_total"], "fecha": "ultimo", "formato": "pct", "entidades": ["universo", "grupo_cf", "grupo_sedpe", "sis_ec"], "rotulo": "Productos de depósito activos (Fogafín)", "titulo": "{{ratio:productos_activos:productos_total:universo:ultimo}} de los productos de depósito de la vertical están activos", "nota": "Incluye cuentas de ahorro, depósitos electrónicos y de bajo monto."}
+{"id": "productos_activos", "tipo": "barras", "ratio": ["productos_activos", "productos_total"], "fecha": "ultimo", "formato": "pct", "entidades": ["universo", "grupo_cf", "grupo_sedpe", "sis_ec"], "rotulo": "Productos de depósito activos (Fogafín)", "titulo": "{{ratio:productos_activos:productos_total:universo:ultimo}} de los productos de depósito de la vertical están activos", "nota": "Incluye cuentas de ahorro, depósitos electrónicos y de bajo monto. Estado del producto según el reporte de cada entidad a Fogafín."}
 ```
 
 <!-- contexto:actividad-contexto -->
-El uso de las cuentas es hoy el gran reto de la inclusión financiera en Colombia. En 2025, 96,5 % de los adultos tenía al menos un producto de depósito, pero solo 85,5 % tenía uno activo (Reporte de Inclusión Financiera 2025, SFC y Banca de las Oportunidades). Cerrar la distancia entre tener una cuenta y usarla es justo donde las cuentas digitales muestran sus mejores resultados.
+El uso de las cuentas es hoy el gran reto de la inclusión financiera en Colombia. En 2025, 96,5 % de los adultos tenía al menos un producto de depósito, pero solo 85,5 % tenía uno activo (Reporte de Inclusión Financiera 2025, SFC y Banca de las Oportunidades). Las tasas de actividad de la vertical, más altas que las del sistema, son relevantes para ese reto.
 
 Como referencia internacional, en el dinero móvil de América Latina la tasa de actividad a 90 días fue de 56,6 % en 2025 (GSMA, 2026).
 <!-- /contexto -->
 
 ### Una cuenta por producto
 <!-- analisis:cuentas -->
-La vertical administraba {{v:cuentas_ahorro:universo:informe:millones}} de cuentas de ahorro y {{v:cuentas_depelec:universo:informe:millones}} de depósitos electrónicos a {{mes:informe}}. Con el último dato disponible, de {{mes:cuentas_ahorro}}, eran {{v:cuentas_ahorro:universo:ultimo:millones}} de cuentas de ahorro y {{v:cuentas_depelec:universo:ultimo:millones}} de depósitos electrónicos. La relación entre cuentas y clientes es casi uno a uno: cada persona tiene una sola cuenta por producto en cada entidad, un rasgo de diseño de los productos digitales.
+La vertical administraba {{v:cuentas_ahorro:universo:informe:millones}} de cuentas de ahorro y {{v:cuentas_depelec:universo:informe:millones}} de depósitos electrónicos a {{mes:informe}}. Con el último dato disponible, de {{mes:cuentas_ahorro}}, eran {{v:cuentas_ahorro:universo:ultimo:millones}} de cuentas de ahorro y {{v:cuentas_depelec:universo:ultimo:millones}} de depósitos electrónicos. La relación entre cuentas y clientes es cercana a uno: en promedio, cada cliente tiene una cuenta por producto en cada entidad.
 <!-- /analisis -->

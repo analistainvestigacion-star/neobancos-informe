@@ -14,7 +14,7 @@ datos.gov.co ──► scripts/neobancos/extraer.py ──► data/neobancos/raw
                  etl/ (transformar, validar, publicar) ► site/data/informe.json ──► GitHub Pages ──► página de WordPress
 ```
 
-Todo corre en un solo flujo de GitHub Actions, `.github/workflows/neobancos.yml`, el día 20 de cada mes (22 en febrero). Al final abre un issue para revisar los textos. `.github/workflows/publicar.yml` vuelve a publicar la página cuando cambian los textos.
+Todo corre en un solo flujo de GitHub Actions, `.github/workflows/neobancos.yml`, el día 20 de cada mes (22 en febrero). **No publica:** guarda los datos nuevos en una rama `datos/AAAA-MM-DD` y abre un pull request con el resumen de cifras, el resultado de `etl.textos validar` y la revisión de las afirmaciones (`content/afirmaciones.yaml`). La página cambia solo cuando alguien revisa y aprueba ese pull request; entonces `.github/workflows/publicar.yml` la vuelve a publicar. La publicación en Medios de WordPress queda para la corrida manual con `publicar = true`.
 
 ## Ampliación de la automatización para el informe web
 
@@ -30,8 +30,11 @@ El paquete original descarga solo las 19 asociadas. El informe web compara al gr
 
 - **Universo:** `scripts/neobancos/entidades.csv` (el mismo de la automatización). Grupos y comparadores del sistema: `config/entidades.yaml`.
 - **Textos y gráficas:** `content/secciones/*.md`. Las cifras van como marcadores, por ejemplo `{{v:depositos_total:universo:informe:billones}}`; la lista completa está al inicio de `etl/textos.py`. Las gráficas son bloques ` ```grafico ` con un JSON. Los bloques `<!-- contexto:id -->` llevan hechos externos con su fuente citada (normas, Banco de la República, Reporte de Inclusión Financiera); las fuentes de cada uno están en `CF/insumos-neobancos/investigacion-*.md` (fuera del repo).
-- **Landing:** `content/landing.yaml` (hero, seis cifras, cita, contenido y cierre con cita sugerida), con el diseño de los landings de informes del gremio (modelo Cripto 2026). Las tipografías "CF Wasa" y "CF Supply Mono" se usan si la página de WordPress las define (como la de Cripto); el repo no las incluye.
-- **Solo agregados:** el informe presenta la vertical en conjunto y la compara con el sistema. `etl/publish.py` publica solo el total del universo, los grupos de licencia con al menos tres entidades y los totales del sistema; `etl/textos.py validar` rechaza marcadores o gráficas con una entidad.
+- **Landing:** `content/landing.yaml` (hero, seis cifras, cita, contenido y cierre con cita sugerida), con el diseño de los landings de informes del gremio (modelo Cripto 2026). Las tipografías "CF Wasa" y "CF Supply Mono" van en `site/fonts/` (recortadas a caracteres latinos; en Wasa se reconstruyó la "Í", que en el archivo original no trae la letra base). ECharts y marked van en `site/vendor/`, sin CDN.
+- **Agregados, con su número de entidades:** el informe presenta la vertical en conjunto y la compara con el sistema, sin comparar entidades. `etl/publish.py` publica el total del universo, los grupos de licencia con al menos tres entidades y los totales del sistema; `etl/textos.py validar` rechaza marcadores o gráficas con una entidad. Cada gráfica y cada tarjeta muestran cuántas entidades (n) hay detrás de la cifra, con un aviso cuando son tres o menos.
+- **Panel constante y concentración:** `publish.py` calcula también las variaciones solo con las entidades que reportan en ambas fechas (marcadores `crec_pc`, `crec12_pc`, `crec_anual_pc`, `crec_ytd_pc`) y la participación de la entidad más grande en el total y en el aumento (`conc`, `conc_aumento`), sin nombrarla.
+- **Afirmaciones:** `content/afirmaciones.yaml` lista las frases fijas que dependen del signo de una comparación ("presta menos de lo que capta"). `python -m etl.textos afirmaciones` revisa cada mes que sigan siendo ciertas.
+- **Descargas:** `site/data/indicadores.csv` (desde 2022, con nombre, unidad y número de entidades) y `site/data/diccionario.csv`. Cada publicación guarda una copia en `site/data/versiones/<AAAA-MM>/`.
 - **Revisión mensual de los textos:** en Claude Code, desde la carpeta CF, `/actualizar-textos-neobancos`. `python -m etl.textos validar` verifica las reglas de la guía de estilo.
 - **Nombres de canales del formato 444:** `config/canales_444.yaml` (pendiente).
 

@@ -2,9 +2,9 @@
 # El universo (las entidades) NO va aquí: es el de la automatización oficial,
 # scripts/neobancos/entidades.csv (asociadas de Colombia Fintech vigiladas por la SFC).
 grupos:
-  banco: Bancos digitales
-  cf: Compañías de financiamiento digitales
-  sedpe: SEDPE
+  banco: Bancos digitales de la vertical
+  cf: Compañías de financiamiento de la vertical
+  sedpe: SEDPE de la vertical
 # Comparadores: totales del sistema por tipo de entidad SFC (fuentes "_sistema").
 comparadores:
   - {id: sis_bancos, nombre: Bancos (sistema),                 tipos: [1]}

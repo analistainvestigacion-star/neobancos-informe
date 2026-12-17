@@ -1,16 +1,17 @@
 # Landing del informe (estructura de los landings de informes de Colombia Fintech, modelo Cripto 2026).
 # Los textos admiten marcadores {{...}} (ver etl/textos.py); se resuelven con los datos de cada mes.
-# Regla del gremio: solo cifras de la vertical en agregado y del sistema; nunca por entidad.
+# Regla del gremio: cifras de la vertical en agregado y del sistema, sin comparar entidades. Cada tarjeta
+# muestra el número de entidades (n) del indicador de su valor (lo calcula embed.js).
 # Cada cifra va al corte del informe y, después, con el dato más reciente disponible.
 
 kicker: "Informe vivo · Actualización mensual"
 titulo: "Fintech Snapshot: Neobancos y Billeteras Digitales"
 subtitulo: >-
   Tamaño, clientes, depósitos, crédito e inclusión financiera de los neobancos y las billeteras digitales
-  vigilados por la Superintendencia Financiera de Colombia
+  asociados a Colombia Fintech y vigilados por la Superintendencia Financiera de Colombia
 lede: >-
-  A {{mes:informe}}, los neobancos y las billeteras digitales vigilados por la Superintendencia Financiera de
-  Colombia (SFC) sumaban {{v:activo:universo:informe:billones}} en activos y
+  A {{mes:informe}}, los neobancos y las billeteras digitales asociados a Colombia Fintech y vigilados por la
+  Superintendencia Financiera de Colombia (SFC) sumaban {{v:activo:universo:informe:billones}} en activos y
   {{v:bm_cuentas:universo:informe:millones}} de depósitos de bajo monto. Este informe analiza su crecimiento,
   sus clientes, depósitos, crédito y su aporte a la inclusión financiera, con datos oficiales de la SFC y de
   Fogafín que se actualizan cada mes.
@@ -18,7 +19,7 @@ specs:
   - "7 capítulos"
   - "Datos SFC y Fogafín"
   - "Actualización mensual"
-  - "Descarga libre"
+  - "Datos abiertos (CSV)"
 botones:
   principal: "Leer el informe"
   secundario: "Ver el contenido"
@@ -34,41 +35,42 @@ cifras:
   titulo: "La banca digital crece más rápido que el sistema"
   subtitulo: >-
     Cifras a {{mes:informe}}; las variaciones respecto a {{mes:base}}. Cada cifra incluye después el dato más
-    reciente disponible.
+    reciente disponible y el número de entidades de la vertical (n) con que se calcula.
   fuente: >-
     Fuente: Superintendencia Financiera de Colombia (CUIF, inclusión financiera, captaciones por rangos,
     operaciones por canal y distribución de cartera); cálculos de Colombia Fintech.
   items:
     - valor: "{{crec:depositos_total:universo}}"
       texto: >-
-        crecieron los depósitos totales de los neobancos y billeteras digitales,
-        {{veces_txt:depositos_total:universo:sis_total}} veces el ritmo del sistema ({{crec:depositos_total:sis_total}}).
-        Pasaron de {{v:depositos_total:universo:base:billones}} a {{v:depositos_total:universo:informe:billones}}.
+        crecieron los depósitos totales de los neobancos y billeteras digitales, frente a
+        {{crec:depositos_total:sis_total}} del sistema. Pasaron de {{v:depositos_total:universo:base:billones}} a
+        {{v:depositos_total:universo:informe:billones}}. La entidad más grande reúne {{conc:depositos_total:informe}}
+        de los depósitos de la vertical.
       reciente: >-
-        A {{mes:depositos_total}} sumaban {{v:depositos_total:universo:ultimo:billones}},
+        <b>A {{mes:depositos_total}}</b> sumaban {{v:depositos_total:universo:ultimo:billones}},
         {{crec12:depositos_total:universo}} más que un año antes (sistema: {{crec12:depositos_total:sis_total}}).
     - valor: "{{crec:activo:universo}}"
       texto: "crecieron los activos totales de los neobancos y billeteras digitales. Los de los establecimientos de crédito crecieron {{crec:activo:sis_ec}}."
-      reciente: "A {{mes:activo}}, el crecimiento anual era {{crec12:activo:universo}}, frente a {{crec12:activo:sis_total}} del sistema."
+      reciente: "<b>A {{mes:activo}}</b>, el crecimiento anual era {{crec12:activo:universo}}, frente a {{crec12:activo:sis_ec}} de los establecimientos de crédito."
     - valor: "{{v:bm_cuentas:universo:informe:millones}}"
       texto: "de depósitos de bajo monto tenían los neobancos y billeteras digitales, el {{part:bm_cuentas:universo:sis_total:informe}} del total del país."
-      reciente: "En {{mes:bm_cuentas}} eran {{v:bm_cuentas:universo:ultimo:millones}}, el {{part:bm_cuentas:universo:sis_total:ultimo}}."
+      reciente: "<b>En {{mes:bm_cuentas}}</b> eran {{v:bm_cuentas:universo:ultimo:millones}}, el {{part:bm_cuentas:universo:sis_total:ultimo}}."
     - valor: "{{ratio:bm_activos:bm_cuentas:universo:informe}}"
       texto: "de esos depósitos de bajo monto estaban activos. En los establecimientos de crédito, el {{ratio:bm_activos:bm_cuentas:sis_ec:informe}}."
-      reciente: "En {{mes:bm_activos}}: {{ratio:bm_activos:bm_cuentas:universo:ultimo}} frente a {{ratio:bm_activos:bm_cuentas:sis_ec:ultimo}}."
+      reciente: "<b>En {{mes:bm_activos}}</b>: {{ratio:bm_activos:bm_cuentas:universo:ultimo}} frente a {{ratio:bm_activos:bm_cuentas:sis_ec:ultimo}}."
     - valor: "{{v:clientes_ahorro:universo:informe:millones}}"
       texto: "de clientes tenían cuentas de ahorro en los neobancos y billeteras digitales, {{crec:clientes_ahorro:universo}} más que un año antes."
-      reciente: "En {{mes:clientes_ahorro}} eran {{v:clientes_ahorro:universo:ultimo:millones}}, {{crec12:clientes_ahorro:universo}} más que un año antes."
+      reciente: "<b>En {{mes:clientes_ahorro}}</b> eran {{v:clientes_ahorro:universo:ultimo:millones}}, {{crec12:clientes_ahorro:universo}} más que un año antes."
     - valor: "{{anual:operaciones:universo:informe:millones}}"
-      texto: "de operaciones se hicieron en los canales de los neobancos y billeteras digitales en el año, {{crec_anual:operaciones:universo}} más que el año anterior."
-      reciente: "Entre enero y {{mes:operaciones}} fueron {{ytd:operaciones:universo:millones}}, {{crec_ytd:operaciones:universo}} más que en el mismo periodo de {{anio}}."
+      texto: "de operaciones se hicieron en los canales de los neobancos y billeteras digitales en el año, {{crec_anual:operaciones:universo}} más que el año anterior ({{crec_anual_pc:operaciones}} con las entidades que reportaron todo el año en ambos periodos)."
+      reciente: "<b>Entre enero y {{mes:operaciones}}</b> fueron {{ytd:operaciones:universo:millones}}, {{crec_ytd:operaciones:universo}} más que en el mismo periodo de {{anio}}."
     - valor: "{{ratio:cartera_vencida:cartera_consumo_dist:universo:informe}}"
       texto: "fue el indicador de cartera de consumo vencida de los neobancos y billeteras digitales. En los establecimientos de crédito fue {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:informe}}."
-      reciente: "En {{mes:cartera_vencida}}: {{ratio:cartera_vencida:cartera_consumo_dist:universo:ultimo}} frente a {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:ultimo}}."
+      reciente: "<b>En {{mes:cartera_vencida}}</b>: {{ratio:cartera_vencida:cartera_consumo_dist:universo:ultimo}} frente a {{ratio:cartera_vencida:cartera_consumo_dist:sis_ec:ultimo}}."
 
 cita:
-  texto: "En {{anio}}, los depósitos de los neobancos y las billeteras digitales crecieron {{veces_txt:depositos_total:universo:sis_total}} veces más rápido que los del sistema financiero"
-  pie: "El dato central del informe"
+  texto: "En {{anio}}, los depósitos de los neobancos y las billeteras digitales asociados a Colombia Fintech crecieron {{crec:depositos_total:universo}}, frente a {{crec:depositos_total:sis_total}} del sistema financiero"
+  pie: "El dato central del informe. El crecimiento está concentrado: la entidad más grande reúne {{conc:depositos_total:informe}} de los depósitos de la vertical."
 
 contenido:
   kicker: "Contenido"
@@ -90,15 +92,16 @@ contenido:
     - titulo: "Inclusión y uso"
       texto: "Depósitos de bajo monto, titulares por sexo, transacciones, crédito a mujeres y operaciones por canal."
     - titulo: "Conclusiones y recomendaciones"
-      texto: "Hallazgos principales y propuestas regulatorias del gremio, con el instrumento y la autoridad competente."
+      texto: "Hallazgos principales, riesgos y retos, casos de otros países y propuestas de la Hoja de Ruta del gremio, con el instrumento y la autoridad competente."
 
 cierre:
   titulo: "Descargue los datos del informe"
   specs: "CSV · Actualización mensual · Sin registro"
   texto: >-
-    Las cifras agregadas del informe, con su fuente, están disponibles para descarga. Se recalculan cada mes con
-    los datos abiertos de la Superintendencia Financiera de Colombia y de Fogafín.
+    Las cifras agregadas del informe, con su fuente, su unidad y el número de entidades, están disponibles para
+    descarga desde 2022, junto con el diccionario de indicadores. Se recalculan cada mes con los datos abiertos
+    de la Superintendencia Financiera de Colombia y de Fogafín.
   boton: "Descargar los datos (CSV)"
   cita: >-
-    Cita sugerida: Colombia Fintech. <em>Fintech Snapshot: Neobancos y Billeteras Digitales</em>. Informe en
-    línea con datos de la SFC y Fogafín que se actualizan cada mes.
+    Cita sugerida: Colombia Fintech. <em>Fintech Snapshot: Neobancos y Billeteras Digitales</em>. Versión de
+    {{version}}. Informe en línea con datos de la SFC y Fogafín que se actualizan cada mes.

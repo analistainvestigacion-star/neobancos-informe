@@ -1,7 +1,7 @@
 ## I. Introducción y metodología
 
 <!-- analisis:sintesis -->
-Los neobancos y las billeteras digitales se han convertido en una de las verticales más dinámicas del sistema financiero colombiano. Crecen varias veces más rápido que el sistema, atienden a millones de personas con cuentas que se usan todos los días y llevan el ahorro, los pagos y el crédito formal a quienes antes estaban por fuera.
+Los neobancos y las billeteras digitales asociados a Colombia Fintech y vigilados por la SFC son una de las verticales que más crecen en el sistema financiero colombiano. Sus depósitos crecen más rápido que los del sistema, atienden a millones de personas con cuentas de uso frecuente y ofrecen ahorro, pagos y crédito formal a personas que antes no tenían esos productos. Es, a la vez, una vertical joven y concentrada en pocas entidades.
 <!-- /analisis -->
 
 ```cifras
@@ -13,9 +13,9 @@ Los neobancos y las billeteras digitales se han convertido en una de las vertica
 
 ### Por qué este informe
 <!-- contexto:por-que -->
-Colombia vive un momento de cambio en la forma en que las personas guardan, mueven y piden dinero. El 6 de octubre de 2025 entró en operación plena Bre-B, el sistema de pagos inmediatos interoperado del Banco de la República. En sus primeros doce meses, de octubre de 2025 a septiembre de 2026, se hicieron 1.751 millones de transferencias por $257,6 billones.
+Colombia vive un momento de cambio en la forma en que las personas guardan, mueven y piden dinero. El 6 de octubre de 2025 entró en operación plena Bre-B, el sistema de pagos inmediatos interoperado del Banco de la República. En su primer año procesó más de 1.700 millones de transacciones por cerca de $262 billones y llegó a más de 36 millones de usuarios (Banco de la República, 2026).
 
-En abril de 2026 entró en vigor el régimen obligatorio de finanzas abiertas (Decreto 368 de 2026), y entre 2025 y 2026 la Superintendencia Financiera autorizó nuevas licencias para entidades digitales. Los neobancos y las billeteras están en el centro de esos cambios.
+En abril de 2026 entró en vigor el régimen obligatorio de finanzas abiertas, con obligaciones escalonadas (Decreto 368 de 2026), y entre 2025 y 2026 la Superintendencia Financiera autorizó nuevas licencias para entidades digitales. Los neobancos y las billeteras están en el centro de esos cambios.
 
 En ese contexto, Colombia Fintech publica este informe como un bien público: una medición periódica, con datos oficiales y abiertos, del tamaño y la evolución de la vertical. Su propósito es ofrecer a reguladores, entidades, academia y medios una base común de cifras para conversar sobre su futuro.
 <!-- /contexto -->
@@ -33,21 +33,21 @@ Ese modelo suele avanzar por etapas. Muchas entidades empiezan con una cuenta tr
 
 ### Licencias de la vertical
 <!-- contexto:licencias -->
-Las entidades del informe operan con tres licencias que otorga la SFC. La autorización tiene dos etapas: primero la de constitución y después la de funcionamiento, con el certificado de autorización (Estatuto Orgánico del Sistema Financiero, Decreto 663 de 1993, artículo 53). Cada licencia habilita operaciones distintas y exige un capital mínimo diferente, que la SFC actualiza cada año con la inflación (Decreto 663 de 1993, artículo 80; SFC, capitales mínimos, 2026).
+Las entidades del informe operan con tres licencias que otorga la SFC. La autorización tiene dos etapas: primero la de constitución y después la de funcionamiento, con el certificado de autorización (Estatuto Orgánico del Sistema Financiero, Decreto 663 de 1993, artículo 53). Cada licencia habilita operaciones distintas y exige un capital mínimo de constitución diferente, que la SFC actualiza cada año con la inflación (Decreto 663 de 1993, artículo 80; SFC, capitales mínimos, 2026).
 
 #### Establecimiento bancario
 
-Es la licencia más amplia. El Estatuto Orgánico del Sistema Financiero define a los bancos (Decreto 663 de 1993, artículo 2, numeral 2). Son las instituciones que captan recursos en cuenta corriente y en otros depósitos a la vista o a término para hacer operaciones activas de crédito. Entre sus operaciones autorizadas están recibir depósitos en cuenta corriente, de ahorro y a término, otorgar crédito y hacer pagos y traspasos (artículo 7, modificado por la Ley 1328 de 2009, artículo 26). Capital mínimo en 2026: $147.407 millones (SFC, 2026).
+Es la licencia más amplia. El Estatuto Orgánico del Sistema Financiero define a los bancos (Decreto 663 de 1993, artículo 2, numeral 2). Son las instituciones que captan recursos en cuenta corriente y en otros depósitos a la vista o a término para hacer operaciones activas de crédito. Entre sus operaciones autorizadas están recibir depósitos en cuenta corriente, de ahorro y a término, otorgar crédito y hacer pagos y traspasos (artículo 7, literal e, modificado por la Ley 1328 de 2009, artículo 26). Capital mínimo de constitución en 2026: $147.407 millones (SFC, 2026).
 
 #### Compañía de financiamiento
 
-Capta recursos a término para hacer operaciones activas de crédito y de leasing (Decreto 663 de 1993, artículo 2, numeral 5, modificado por la Ley 510 de 1999, artículo 16). Sus operaciones autorizadas incluyen captar ahorro mediante depósitos a término y otorgar préstamos (artículo 24). No puede ofrecer cuentas corrientes. Capital mínimo en 2026: $37.984 millones (SFC, 2026).
+Capta recursos a término para hacer operaciones activas de crédito y de leasing (Decreto 663 de 1993, artículo 2, numeral 5, modificado por la Ley 510 de 1999, artículo 16). Sus operaciones autorizadas incluyen captar ahorro mediante depósitos a término y otorgar préstamos (artículo 24). No puede ofrecer cuentas corrientes. Capital mínimo de constitución en 2026: $37.984 millones (SFC, 2026).
 
 #### Sociedad especializada en depósitos y pagos electrónicos (SEDPE)
 
 La creó la Ley 1735 de 2014. Su objeto exclusivo es captar recursos mediante depósitos electrónicos, hacer pagos y traspasos, tomar préstamos para financiar su operación y enviar y recibir giros financieros (Ley 1735 de 2014, artículo 1). La misma ley le prohíbe otorgar crédito (artículo 1, parágrafo 1) y la obliga a inscribirse en el seguro de depósitos de Fogafín (artículo 1, parágrafo 2).
 
-El Decreto 1491 de 2015 la reglamentó en el Libro 38 de la Parte 2 del Decreto 2555 de 2010. Los recursos que capta deben mantenerse en el Banco de la República o en depósitos a la vista en establecimientos de crédito. Desde el Decreto 1069 de 2025 también puede ser adquirente de pagos con tarjeta (Decreto 2555 de 2010, artículo 2.17.3.1.1). Capital mínimo en 2026: $11.196 millones (SFC, 2026).
+El Decreto 1491 de 2015 la reglamentó en el Libro 38 de la Parte 2 del Decreto 2555 de 2010. Los recursos que capta deben mantenerse en el Banco de la República o en depósitos a la vista en establecimientos de crédito. Desde el Decreto 1692 de 2020 también puede ser adquirente en los sistemas de pago de bajo valor. Capital mínimo de constitución en 2026: $11.196 millones (SFC, 2026).
 
 #### Licenciamiento temporal: Espacio Controlado de Prueba
 
@@ -55,7 +55,7 @@ El Decreto 1234 de 2020 permite a una empresa probar, con supervisión de la SFC
 
 #### Billeteras dentro de entidades existentes
 
-Algunos bancos ofrecen billeteras digitales como un producto propio, con depósitos de bajo monto. Esas billeteras no tienen una licencia separada y la SFC no publica sus cifras por aparte, por lo que no hacen parte del universo de este informe.
+Algunos bancos ofrecen billeteras digitales como un producto propio, con depósitos de bajo monto. Esas billeteras no tienen una licencia separada y la SFC no publica sus cifras por aparte.
 
 Los depósitos de la vertical están amparados por el seguro de depósitos de Fogafín, con una cobertura de hasta $50 millones por persona en cada entidad, también en las SEDPE (Fogafín, resoluciones JD 001 y 002 de 2026).
 
@@ -64,7 +64,9 @@ La historia de la vertical es reciente. Las primeras SEDPE recibieron su autoriz
 
 ### Universo
 <!-- analisis:universo -->
-El universo son las asociadas de Colombia Fintech vigiladas por la SFC que operan como banco digital, compañía de financiamiento digital o sociedad especializada en depósitos y pagos electrónicos (SEDPE). A {{mes:informe}}, {{n_ent:activo:informe}} de ellas reportaban información, y en {{mes:activo}}, {{n_ent:activo:ultimo}}; las que recibieron su licencia en 2026 aparecen en las series recientes.
+El universo son los neobancos y las billeteras digitales asociados a Colombia Fintech y vigilados por la SFC, que operan como banco digital, compañía de financiamiento digital o sociedad especializada en depósitos y pagos electrónicos (SEDPE). No incluye entidades que no son asociadas ni las que quedaron fuera por decisión de alcance, como Nequi y Daviplata.
+
+A {{mes:base}}, {{n_ent:activo:base}} de ellas reportaban información; a {{mes:informe}}, {{n_ent:activo:informe}}, y en {{mes:activo}}, {{n_ent:activo:ultimo}}. Las variaciones del informe incluyen a las entidades que empezaron a reportar en cada periodo; cuando ese efecto es grande, el texto da también la variación a panel constante.
 <!-- /analisis -->
 
 ```grafico
@@ -75,15 +77,26 @@ El universo son las asociadas de Colombia Fintech vigiladas por la SFC que opera
 <!-- analisis:metodologia -->
 Todas las cifras provienen de datos abiertos de la Superintendencia Financiera de Colombia (SFC) y de Fogafín, publicados en datos.gov.co, con cálculos de Colombia Fintech. Las comparaciones anuales usan el corte de {{mes:informe}} frente a {{mes:base}}; cada cifra se acompaña del dato más reciente disponible, y las series se actualizan cada mes.
 
-El informe presenta la vertical en agregado y la compara con el sistema. El sistema de referencia son los establecimientos de crédito: bancos, corporaciones financieras, compañías de financiamiento y cooperativas financieras. Las participaciones se calculan sobre el sistema con las SEDPE incluidas.
+El informe presenta la vertical en agregado y la compara con el sistema. En todo el informe, «sistema» significa establecimientos de crédito y SEDPE. Cuando la comparación es solo con los establecimientos de crédito (bancos, corporaciones financieras, compañías de financiamiento y cooperativas financieras), el texto y la gráfica lo dicen.
 
-Fogafín publica cortes trimestrales sin diciembre, por lo que se usa el más cercano disponible. Los datos de inclusión financiera son trimestrales. La calificación de la cartera por categorías de riesgo no se analiza, porque solo una parte de la cartera de la vertical la reporta.
+Cada gráfica y cada cifra destacada indica cuántas entidades de la vertical hay detrás del dato (n). En algunos indicadores n es pequeño, como en las tarjetas de crédito o la cartera de vivienda; ahí la cifra refleja sobre todo a cada una de esas entidades. Los datos de cada entidad son públicos en datos.gov.co.
+
+La vertical está concentrada: la entidad más grande reúne {{conc:depositos_total:informe}} de los depósitos y {{conc:activo:informe}} de los activos a {{mes:informe}}. Por eso el agregado refleja en buena medida su evolución.
+
+Una variación a panel constante solo compara las entidades que tienen el dato en las dos fechas, o en todos los meses de los dos periodos cuando se trata de flujos. Sirve para separar el crecimiento de las entidades existentes de la entrada de entidades nuevas.
+
+Fogafín publica cortes trimestrales sin diciembre: para el corte del informe se usa el de {{mes_en:depositantes:universo:informe}}. Los datos de inclusión financiera son trimestrales. La calificación de la cartera por categorías de riesgo no se analiza, porque solo una parte de la cartera de la vertical la reporta.
+
+Desde 2026, las compañías de financiamiento del sistema incluyen a Nequi, escindida de Bancolombia, así que las series de las compañías de financiamiento y de los bancos del sistema no son comparables antes y después de ese cambio.
 <!-- /analisis -->
 
 ### Definiciones
 - **Cliente:** titular de al menos un producto de depósito en la entidad, según los reportes de captaciones de la SFC. La suma entre entidades cuenta más de una vez a quien tenga productos en varias.
 - **Depositante:** persona con al menos un depósito en la entidad, según Fogafín; no se repite entre productos de la misma entidad.
-- **Cuenta activa:** producto con movimientos en el periodo definido por cada fuente.
+- **Cuenta activa:** producto con movimientos en el periodo definido por cada fuente. En el reporte de inclusión financiera de la SFC, lo que cuenta como activa lo define cada entidad y producto, así que las definiciones pueden diferir entre tipos de entidad.
 - **Depósito de bajo monto:** producto de apertura simplificada, con límites de saldo y de transacciones mensuales.
 - **Cartera de consumo vencida:** cartera de consumo en mora sobre la cartera de consumo total.
 - **Vertical:** conjunto de neobancos y billeteras digitales del universo, sumados.
+- **Sistema:** establecimientos de crédito y SEDPE.
+- **n:** número de entidades de la vertical con dato en la fecha de la cifra.
+- **Panel constante:** variación calculada solo con las entidades que tienen dato en las dos fechas o periodos comparados.
