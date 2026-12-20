@@ -8803,3 +8803,421 @@ tipo_entidad,fecha_corte,tipo_de_cr_dito,producto_de_cr_dito,monto_desembolsado,
 32,2026-08-28T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),912000000,3,14578320000.00
 32,2026-08-28T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),1749606890,20,25720096881.67
 32,2026-08-28T00:00:00.000,Vivienda,Vivienda empleados,228300000,2,1967800000.0
+1,2026-09-04T00:00:00.000,Comercial especial,Comerciales especiales establecidos mediante leyes,5197759672,291,78714400876.31
+1,2026-09-04T00:00:00.000,Comercial ordinario,Comerciales con recursos provenientes de redescuento,88908704717,317,1365407876704.95
+1,2026-09-04T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en pesos),35996823743,16,495324329190.69
+1,2026-09-04T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en uvr),25985700895.62,13,194520082417.256
+1,2026-09-04T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),31549332544,28,438735008841.54
+1,2026-09-04T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en uvr),45410234943.1,18,373427949279.14
+1,2026-09-04T00:00:00.000,Comercial ordinario,Construcción - financiación de proyectos viales en pesos,1034847000,9,20304506670.00
+1,2026-09-04T00:00:00.000,Comercial ordinario,Empresarial en pesos,2229754644674.74,9699,35177802510407.3823
+1,2026-09-04T00:00:00.000,Comercial ordinario,Empresarial en UVR,11400000000,2,83660000000.0
+1,2026-09-04T00:00:00.000,Comercial ordinario,Factoring,1167882205980.04,25432,16709056793322.2310
+1,2026-09-04T00:00:00.000,Comercial ordinario,Financiero e institucional,31837383746,22,457841680347.03
+1,2026-09-04T00:00:00.000,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,97599513680,36,1578548360998.31
+1,2026-09-04T00:00:00.000,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,247447919912,65,3341938126913.87
+1,2026-09-04T00:00:00.000,Comercial ordinario,Leasing financiero - financiación vehículos,45845515956.66,129,787759748521.4314
+1,2026-09-04T00:00:00.000,Comercial ordinario,Leasing financiero - otros,51931884021,78,762250057361.51
+1,2026-09-04T00:00:00.000,Comercial ordinario,Oficial o Gobierno,65551433711,38,954813611160.06
+1,2026-09-04T00:00:00.000,Comercial ordinario,Otros Comercial,40594638033.56,368,721795563602.3776
+1,2026-09-04T00:00:00.000,Comercial ordinario,Otros Construcción (Colocacion en pesos),2291693000,5,45473744530.00
+1,2026-09-04T00:00:00.000,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,2932073911968.29,21186,73232208835157.6373
+1,2026-09-04T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,304884405200.27,497066,2999746587928.2508
+1,2026-09-04T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda no vis (colocación en pesos),620000000,1,8990000000.0
+1,2026-09-04T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda no vis (colocación en uvr),27795000000,22,201076400000.00
+1,2026-09-04T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda vis (colocación en pesos),1000000000,1,14950000000.00
+1,2026-09-04T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda  vis (colocación en uvr),44814451685,26,315943846119.00
+1,2026-09-04T00:00:00.000,Comercial preferencial o corporativo,Corporativo,2262616820094.22,3724,31144732492287.5964
+1,2026-09-04T00:00:00.000,Comercial preferencial o corporativo,Otros Construcción (Colocacion en UVR),3140000000,1,23550000000.0
+1,2026-09-04T00:00:00.000,Comercial tesoreria,Empresarial - Tesoreria,158562092865.43,1592,2141443935784.1545
+1,2026-09-04T00:00:00.000,Consumo,Consumo empleados,9678476152.44,1399,117305242312.9832
+1,2026-09-04T00:00:00.000,Consumo,Consumo otros,12571463756.70,2614,163886905164.0354
+1,2026-09-04T00:00:00.000,Consumo,Crédito rotativo,161815681513.50,81575,4458481093092.6702
+1,2026-09-04T00:00:00.000,Consumo,Créditos de consumo de bajo monto,27931848408.54,18800,1295784266621.2322
+1,2026-09-04T00:00:00.000,Consumo,Créditos educativos diferentes a libranza,49359455.14,4,1079343754.3152
+1,2026-09-04T00:00:00.000,Consumo,Libranza otros,676378640986.08,14276,12322042698228.3721
+1,2026-09-04T00:00:00.000,Consumo,Libre inversión,1019933563351.09,51830,22555730865510.3028
+1,2026-09-04T00:00:00.000,Consumo,Sobregiro en cuenta corriente persona natural,61295800328.96,56388,1796154604583.6113
+1,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,470606792506.01,2950146,9183888909903.7508
+1,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,2249148012882.67,9325534,38886227210920.2176
+1,2026-09-04T00:00:00.000,Consumo,Vehículo,266565297388.62,3380,5429693430325.6841
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),7957245360,1168,118163994020.20
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),13447239625.33,3485,759336364344.2418
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano  (con recursos de redescuento),6648589630,979,99476503232.70
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),65337768915.43,17526,4035198705301.7336
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),27880663090,481,384508477574.50
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),103012688435.19,1432,3073275537638.3552
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),48749187650,2224,677643973016.00
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),20372945099.84,1175,631147543058.4848
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),35808981300,1649,485131205644.40
+1,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),83237814905.30,4292,3862762259153.3661
+1,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),211923367756.71,873,3300577768777.3679
+1,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en uvr),18150445136,64,165437832668.54
+1,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),124599920574.57,1089,1820159474399.7251
+1,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en uvr),46425884639,382,383728046583.07
+1,2026-09-04T00:00:00.000,Vivienda,Adquisición leasing habitacional no vis (colocación en pesos),60712794909.64,153,915627745043.3772
+1,2026-09-04T00:00:00.000,Vivienda,Adquisición leasing habitacional no vis (colocación en uvr),1031205200,4,9127441600.0
+1,2026-09-04T00:00:00.000,Vivienda,Adquisición leasing habitacional vis (colocación en pesos),4350919699,28,60114079847.55
+1,2026-09-04T00:00:00.000,Vivienda,Adquisición leasing habitacional vis (colocación en uvr),415000000,3,3216250000.00
+1,2026-09-04T00:00:00.000,Vivienda,Construcción de vivienda individual no vis (colocación en pesos),11508243131,58,176661124511.60
+1,2026-09-04T00:00:00.000,Vivienda,Construcción de vivienda individual no vis (colocación en uvr),250043897,3,2422465308.2
+1,2026-09-04T00:00:00.000,Vivienda,Construcción de vivienda individual vis (colocación en pesos),1465544899,20,22347095533.86
+1,2026-09-04T00:00:00.000,Vivienda,Construcción de vivienda individual vis (colocación en uvr),114326000,3,1053876400.0
+1,2026-09-04T00:00:00.000,Vivienda,Vivienda empleados,10737540289.08,59,74811225857.070
+2,2026-09-04T00:00:00.000,Comercial ordinario,Factoring,343060549.66,18,5427832064.644
+4,2026-09-04T00:00:00.000,Comercial ordinario,Empresarial en pesos,128349707772,193,2284379856439.63
+4,2026-09-04T00:00:00.000,Comercial ordinario,Factoring,40355311274,1499,775892048780.58
+4,2026-09-04T00:00:00.000,Comercial ordinario,Otros Comercial,5255993769.23,24,109335660642.9957
+4,2026-09-04T00:00:00.000,Comercial ordinario,Otros Construcción (Colocacion en pesos),225000000,1,4158000000.00
+4,2026-09-04T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,34253294,60,997786003.82
+4,2026-09-04T00:00:00.000,Consumo,Consumo empleados,138900000,3,1389000000.0
+4,2026-09-04T00:00:00.000,Consumo,Créditos de consumo de bajo monto,29565328196.85,27021,1234846060263.0652
+4,2026-09-04T00:00:00.000,Consumo,Libranza otros,21094337916,930,452092848795.32
+4,2026-09-04T00:00:00.000,Consumo,Libre inversión,26585267658,3161,666614178881.48
+4,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,231140263105.97,1722472,6307668500334.0794
+4,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,250772347308.95,1554947,6868785779970.8324
+4,2026-09-04T00:00:00.000,Consumo,Vehículo,62898213330,999,1478560165331.54
+4,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),653131743,194,40609193199.28
+4,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),3202172237.27,2439,217327990777.8062
+4,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),2969911936.90,132,88758129165.8412
+4,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),1101153219,73,35697102788.44
+4,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),3293042741.84,893,158818977946.8609
+4,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),220000000,4,3681700000.00
+4,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en uvr),282100000,1,3018470000.0
+4,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),575348244,5,9582700978.12
+4,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en uvr),3737472597,36,35872151816.21
+32,2026-09-04T00:00:00.000,Comercial ordinario,Comerciales con recursos provenientes de redescuento,496500000,3,12269200000.0
+32,2026-09-04T00:00:00.000,Comercial ordinario,Empresarial en pesos,4014011587,514,101301243020.82
+32,2026-09-04T00:00:00.000,Comercial ordinario,Financiero e institucional,500000000,1,9375000000.00
+32,2026-09-04T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,21840307,22,608689356.09
+32,2026-09-04T00:00:00.000,Consumo,Consumo empleados,172500000,2,1423750000.0
+32,2026-09-04T00:00:00.000,Consumo,Consumo otros,125676756,13,3612599900.32
+32,2026-09-04T00:00:00.000,Consumo,Crédito rotativo,780206323,736,21558796132.22
+32,2026-09-04T00:00:00.000,Consumo,Libranza otros,12974372412,678,228184353839.96
+32,2026-09-04T00:00:00.000,Consumo,Libre inversión,35378047373,1991,745745482089.56
+32,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,996018971,3810,27200844653.22
+32,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,575853626,1577,15773911360.52
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),17200000,2,349848000.00
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),59639000,10,2465363400.00
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano  (con recursos de redescuento),7300000,1,145854000.00
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),838122797,136,34377784904.12
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),230791008,3,4441553612.28
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),1881980570,27,62516846076.62
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),141519961,5,2630915699.77
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),178865730,10,5486475377.70
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),203240333,10,4899612928.48
+32,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),2651737238,125,90050671059.78
+32,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),1625651555,8,25332694658.75
+32,2026-09-04T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),2562697613,61,37173708239.75
+32,2026-09-04T00:00:00.000,Vivienda,Vivienda empleados,73127634,1,438765804.0
+1,2026-09-11T00:00:00.000,Comercial especial,Comerciales especiales establecidos mediante leyes,14646314121,463,210848028817.50
+1,2026-09-11T00:00:00.000,Comercial ordinario,Comerciales con recursos provenientes de redescuento,174701092245,290,2478801979500.44
+1,2026-09-11T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en pesos),28232263848,21,422001653695.04
+1,2026-09-11T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en uvr),61985180651,29,468182082579.30
+1,2026-09-11T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),33796137232,23,461891132895.44
+1,2026-09-11T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en uvr),74489304596,35,559867094830.89
+1,2026-09-11T00:00:00.000,Comercial ordinario,Construcción - financiación de proyectos viales en pesos,866655052,6,17579642658.28
+1,2026-09-11T00:00:00.000,Comercial ordinario,Empresarial en pesos,2042702600375.63,8414,31280444566970.5301
+1,2026-09-11T00:00:00.000,Comercial ordinario,Empresarial en UVR,1728144000,2,14969284800.0
+1,2026-09-11T00:00:00.000,Comercial ordinario,Factoring,1295629447274.81,28418,18449989029791.8495
+1,2026-09-11T00:00:00.000,Comercial ordinario,Financiero e institucional,66287388934,16,896448971054.65
+1,2026-09-11T00:00:00.000,Comercial ordinario,Financiero e institucional para colocaciones con recursos de redescuento,403620000000,1,5347965000000.00
+1,2026-09-11T00:00:00.000,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,32580978656,35,551044515826.65
+1,2026-09-11T00:00:00.000,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,46015114018,68,741569097325.83
+1,2026-09-11T00:00:00.000,Comercial ordinario,Leasing financiero - financiación vehículos,57050800501,123,923067712273.30
+1,2026-09-11T00:00:00.000,Comercial ordinario,Leasing financiero - otros,47372701768,79,729643717659.17
+1,2026-09-11T00:00:00.000,Comercial ordinario,Oficial o Gobierno,493729503645.12,42,7022762759813.4464
+1,2026-09-11T00:00:00.000,Comercial ordinario,Otros Comercial,29504450365.58,287,522234374095.1546
+1,2026-09-11T00:00:00.000,Comercial ordinario,Otros Construcción (Colocacion en pesos),922600000,5,17620594000.00
+1,2026-09-11T00:00:00.000,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,2517660708631.71,19561,51123184140267.7833
+1,2026-09-11T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,343978588670.95,493792,3733240078870.1918
+1,2026-09-11T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda no vis (colocación en uvr),42828616008,26,305147126027.40
+1,2026-09-11T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda  vis (colocación en uvr),50452286000,36,348905158350.00
+1,2026-09-11T00:00:00.000,Comercial preferencial o corporativo,Corporativo,1663095063860.11,3349,23390389295735.0624
+1,2026-09-11T00:00:00.000,Comercial preferencial o corporativo,Otros Construcción (Colocacion en UVR),3600000000,1,27360000000.0
+1,2026-09-11T00:00:00.000,Comercial tesoreria,Empresarial - Tesoreria,183227318300.76,1506,2477356394196.7794
+1,2026-09-11T00:00:00.000,Consumo,Consumo empleados,8980287268.31,1298,103527561813.6070
+1,2026-09-11T00:00:00.000,Consumo,Consumo otros,9465744162.75,2206,152732584157.9771
+1,2026-09-11T00:00:00.000,Consumo,Crédito rotativo,158782208301.18,91270,4383601529359.1318
+1,2026-09-11T00:00:00.000,Consumo,Créditos de consumo de bajo monto,9227162705,6124,499955531465.89
+1,2026-09-11T00:00:00.000,Consumo,Créditos educativos diferentes a libranza,36809951,4,957037378.73
+1,2026-09-11T00:00:00.000,Consumo,Libranza otros,601091755421.80,13468,10954586995432.7975
+1,2026-09-11T00:00:00.000,Consumo,Libre inversión,978074756772.65,47551,21339543438012.2101
+1,2026-09-11T00:00:00.000,Consumo,Sobregiro en cuenta corriente persona natural,57716747837.43,50885,1685077202341.0257
+1,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,457152103522.38,3019577,8939183192024.8953
+1,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,2186631854567.06,9449894,38187707090029.3295
+1,2026-09-11T00:00:00.000,Consumo,Vehículo,186366139309.52,2319,3729587002280.5030
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),7036380700,1012,97036168193.00
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),14605467809.13,3560,829685221433.9153
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano  (con recursos de redescuento),5300260927,782,74604139435.11
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),67351373108.68,17050,4173126606020.9521
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),27704289380,456,343949540391.00
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),96820609073.19,1405,3045425464358.9812
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),43967849361,1933,550643880315.66
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),22936563529.43,1315,703276451880.335
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),30700882968,1377,375848469125.10
+1,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),86242980421.35,4498,4013630848777.7465
+1,2026-09-11T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),165754727205.37,691,2572924305397.8945
+1,2026-09-11T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en uvr),17011772891,66,160904440234.27
+1,2026-09-11T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),118493165098.81,1005,1740721923052.0122
+1,2026-09-11T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en uvr),39056030578,309,326977309397.40
+1,2026-09-11T00:00:00.000,Vivienda,Adquisición leasing habitacional no vis (colocación en pesos),39921148430,119,598629746356.09
+1,2026-09-11T00:00:00.000,Vivienda,Adquisición leasing habitacional no vis (colocación en uvr),1042397600,3,9485818160.0
+1,2026-09-11T00:00:00.000,Vivienda,Adquisición leasing habitacional vis (colocación en pesos),4491134456,32,62610333099.80
+1,2026-09-11T00:00:00.000,Vivienda,Adquisición leasing habitacional vis (colocación en uvr),170000000,1,1317500000.00
+1,2026-09-11T00:00:00.000,Vivienda,Construcción de vivienda individual no vis (colocación en pesos),10231681918,54,156870079741.72
+1,2026-09-11T00:00:00.000,Vivienda,Construcción de vivienda individual no vis (colocación en uvr),66583210,1,705782026.0
+1,2026-09-11T00:00:00.000,Vivienda,Construcción de vivienda individual vis (colocación en pesos),1468814724,22,22661461089.4
+1,2026-09-11T00:00:00.000,Vivienda,Construcción de vivienda individual vis (colocación en uvr),159592981,3,1440893110.4
+1,2026-09-11T00:00:00.000,Vivienda,Vivienda empleados,13139648544,56,93750972499.44
+2,2026-09-11T00:00:00.000,Comercial ordinario,Factoring,549081690.17,18,8630886163.9936
+4,2026-09-11T00:00:00.000,Comercial ordinario,Empresarial en pesos,39585467579,160,729585780512.91
+4,2026-09-11T00:00:00.000,Comercial ordinario,Factoring,77855923468,2191,1457983707061.90
+4,2026-09-11T00:00:00.000,Comercial ordinario,Otros Comercial,2325658252.44,29,61062864360.3356
+4,2026-09-11T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,35331534,74,1027441008.72
+4,2026-09-11T00:00:00.000,Consumo,Consumo empleados,176876500,10,1768765000.0
+4,2026-09-11T00:00:00.000,Consumo,Créditos de consumo de bajo monto,52580295819.63,44024,2235957987612.0834
+4,2026-09-11T00:00:00.000,Consumo,Libranza otros,18577836579,806,389512351283.50
+4,2026-09-11T00:00:00.000,Consumo,Libre inversión,33922069916.92,4012,888088588465.9072
+4,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,216786778684.12,1771364,5919655619149.0267
+4,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,237806709281.95,1593415,6505781533639.9594
+4,2026-09-11T00:00:00.000,Consumo,Vehículo,27182027637,446,631061436819.39
+4,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),1063248148,299,66067233824.60
+4,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),3607622911.51,2776,236495957522.1575
+4,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),4162959902.92,111,111780323381.7474
+4,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),876354026,63,28466309523.55
+4,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),3233676039.94,902,161261999317.3220
+4,2026-09-11T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en uvr),350000000,1,2975000000.0
+4,2026-09-11T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),228182450,3,3711681405.0
+4,2026-09-11T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en uvr),2185480944,19,18542729950.24
+32,2026-09-11T00:00:00.000,Comercial ordinario,Comerciales con recursos provenientes de redescuento,468848531,1,12635467910.45
+32,2026-09-11T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),1992000000,3,32370000000.00
+32,2026-09-11T00:00:00.000,Comercial ordinario,Empresarial en pesos,3316666121,492,76687253700.92
+32,2026-09-11T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,37460483,23,1045073661.21
+32,2026-09-11T00:00:00.000,Consumo,Consumo otros,143350000,10,4030112000.00
+32,2026-09-11T00:00:00.000,Consumo,Crédito rotativo,796691838,826,21605967857.34
+32,2026-09-11T00:00:00.000,Consumo,Libranza otros,10575443174,615,187095878149.28
+32,2026-09-11T00:00:00.000,Consumo,Libre inversión,27849528025,1677,592289270366.63
+32,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,956801164,4121,26210699334.48
+32,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,534460801,1717,14561429557.70
+32,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),7300000,1,148263000.00
+32,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),68210000,12,2716321000.00
+32,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano  (con recursos de redescuento),22331091,3,322684305.41
+32,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),682255287,115,26612348246.66
+32,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),471872076,8,14289320641.26
+32,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),59413105,4,1387643980.85
+32,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),298300834,13,8971701594.66
+32,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),57786385,4,1141714540.35
+32,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),1454174214,67,53951277345.99
+32,2026-09-11T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),130000000,1,1982500000.00
+32,2026-09-11T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),661964146,18,9683060733.64
+32,2026-09-11T00:00:00.000,Vivienda,Vivienda empleados,528261971,1,3613311881.64
+1,2026-09-18T00:00:00.000,Comercial especial,Comerciales especiales establecidos mediante leyes,3963691468,347,59329499483.89
+1,2026-09-18T00:00:00.000,Comercial ordinario,Comerciales con recursos provenientes de redescuento,446293892552,269,5805651315891.49
+1,2026-09-18T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en pesos),34716206639,25,505860819995.52
+1,2026-09-18T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en uvr),41278472489.4,23,319500888146.44
+1,2026-09-18T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),27311484650,18,396979533491.47
+1,2026-09-18T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en uvr),84366729725,37,636295575180.10
+1,2026-09-18T00:00:00.000,Comercial ordinario,Construcción - financiación de proyectos viales en pesos,1596753000,8,34510421170.00
+1,2026-09-18T00:00:00.000,Comercial ordinario,Empresarial en pesos,2678227062544.77,10059,43421721222064.7009
+1,2026-09-18T00:00:00.000,Comercial ordinario,Factoring,1325989133253.57,33272,19032330976760.8214
+1,2026-09-18T00:00:00.000,Comercial ordinario,Financiero e institucional,61253780000,27,855535430600.00
+1,2026-09-18T00:00:00.000,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,63822927899,40,1061062819847.62
+1,2026-09-18T00:00:00.000,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,51792584449,65,836882254468.50
+1,2026-09-18T00:00:00.000,Comercial ordinario,Leasing financiero - financiación vehículos,44373782300,134,745553308182.30
+1,2026-09-18T00:00:00.000,Comercial ordinario,Leasing financiero - otros,42758139573,75,653375426895.30
+1,2026-09-18T00:00:00.000,Comercial ordinario,Oficial o Gobierno,210984348019.86,39,3116431054540.8454
+1,2026-09-18T00:00:00.000,Comercial ordinario,Otros Comercial,27435223227.24,317,503481488358.0432
+1,2026-09-18T00:00:00.000,Comercial ordinario,Otros Construcción (Colocacion en pesos),5907019000,8,96472186550.00
+1,2026-09-18T00:00:00.000,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,2937790400623.69,21807,62585928970467.9411
+1,2026-09-18T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,401019602465.50,496102,4521834742089.2883
+1,2026-09-18T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda no vis (colocación en pesos),1240000000,1,17980000000.0
+1,2026-09-18T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda no vis (colocación en uvr),46435900000,23,336897425000.00
+1,2026-09-18T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda  vis (colocación en uvr),39151745471,31,277142782416.62
+1,2026-09-18T00:00:00.000,Comercial preferencial o corporativo,Corporativo,1760823698636.52,3886,25596491334447.4735
+1,2026-09-18T00:00:00.000,Comercial preferencial o corporativo,Otros Construcción (Colocacion en UVR),2519000000,3,19374400000.00
+1,2026-09-18T00:00:00.000,Comercial tesoreria,Empresarial - Tesoreria,188856755265.02,2266,2480664629596.7244
+1,2026-09-18T00:00:00.000,Comercial tesoreria,Otros Comercial,350000000,1,7462000000.00
+1,2026-09-18T00:00:00.000,Consumo,Consumo empleados,10367264768.74,1356,121469887617.0834
+1,2026-09-18T00:00:00.000,Consumo,Consumo otros,6987241682.35,1950,110536742000.4148
+1,2026-09-18T00:00:00.000,Consumo,Crédito rotativo,173249887560.91,97920,4658167423565.4585
+1,2026-09-18T00:00:00.000,Consumo,Créditos de consumo de bajo monto,11363058632,7174,620240285451.07
+1,2026-09-18T00:00:00.000,Consumo,Créditos educativos diferentes a libranza,14856996,2,386573040.72
+1,2026-09-18T00:00:00.000,Consumo,Libranza otros,622736218821.70,14187,11414843975336.9183
+1,2026-09-18T00:00:00.000,Consumo,Libre inversión,923737463419.65,47293,20344461420834.8015
+1,2026-09-18T00:00:00.000,Consumo,Sobregiro en cuenta corriente persona natural,60840593817.26,55077,1776416773498.4006
+1,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,458797818248.31,3094858,9071844920192.8992
+1,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,2475111144183.22,9809729,43855552110759.4813
+1,2026-09-18T00:00:00.000,Consumo,Vehículo,218119800385.36,2639,4417233728009.1218
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),6727010540,1009,114389495009.40
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),14806415388.07,3578,830348391656.1589
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo urbano  (con recursos de redescuento),5119234820,765,86484329348.80
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),68737565292.23,17750,4247929119098.2458
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),22387509658,375,366527849017.40
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),98657904034.45,1424,3036312344466.2307
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),35798395175,1589,557737967809.50
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),23739790422.11,1371,728646556690.001
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),26946210600,1219,430215249435.00
+1,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),90342693920.23,4683,4185138031866.7154
+1,2026-09-18T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),195430660344,834,3049884798538.77
+1,2026-09-18T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en uvr),14380110923,59,135503762790.91
+1,2026-09-18T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),123849073226.13,1085,1820484427325.6749
+1,2026-09-18T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en uvr),62770742329,489,528693130614.56
+1,2026-09-18T00:00:00.000,Vivienda,Adquisición leasing habitacional no vis (colocación en pesos),55260137917,157,829224563195.02
+1,2026-09-18T00:00:00.000,Vivienda,Adquisición leasing habitacional no vis (colocación en uvr),594308400,2,4778206440.0
+1,2026-09-18T00:00:00.000,Vivienda,Adquisición leasing habitacional vis (colocación en pesos),4148556344,31,58773901333.20
+1,2026-09-18T00:00:00.000,Vivienda,Adquisición leasing habitacional vis (colocación en uvr),159300000,1,1083240000.0
+1,2026-09-18T00:00:00.000,Vivienda,Construcción de vivienda individual no vis (colocación en pesos),9348600472,47,143001556658.70
+1,2026-09-18T00:00:00.000,Vivienda,Construcción de vivienda individual no vis (colocación en uvr),188325900,1,1883259000.0
+1,2026-09-18T00:00:00.000,Vivienda,Construcción de vivienda individual vis (colocación en pesos),596842124,11,9096849108.8
+1,2026-09-18T00:00:00.000,Vivienda,Construcción de vivienda individual vis (colocación en uvr),383500000,5,3714500000.00
+1,2026-09-18T00:00:00.000,Vivienda,Vivienda empleados,13999730373.04,69,103246394606.940
+2,2026-09-18T00:00:00.000,Comercial ordinario,Factoring,343802255.68,17,5459631409.4822
+4,2026-09-18T00:00:00.000,Comercial ordinario,Empresarial en pesos,68377678066,191,1252427559070.66
+4,2026-09-18T00:00:00.000,Comercial ordinario,Factoring,77281212906,1825,1426246753539.59
+4,2026-09-18T00:00:00.000,Comercial ordinario,Otros Comercial,2374067563.17,12,58405562519.2747
+4,2026-09-18T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,29995690,112,872274665.20
+4,2026-09-18T00:00:00.000,Consumo,Consumo empleados,90000000,4,1138850000.00
+4,2026-09-18T00:00:00.000,Consumo,Créditos de consumo de bajo monto,51284613677.64,45638,2213823735671.3921
+4,2026-09-18T00:00:00.000,Consumo,Libranza otros,23457896077,915,500821441718.43
+4,2026-09-18T00:00:00.000,Consumo,Libre inversión,32325261322.15,3924,852632056922.7672
+4,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,229210705496.79,1845402,6283529126268.0758
+4,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,249433557342.40,1646551,6838444984886.4558
+4,2026-09-18T00:00:00.000,Consumo,Vehículo,34330073981,574,810125902724.95
+4,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),1056804722.8,299,65559948748.586
+4,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),3279580077.54,2763,225732885016.5188
+4,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),2198791991.68,99,65001403240.5733
+4,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),1089154245,79,35412733000.99
+4,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),3068147015.86,939,156086076705.9433
+4,2026-09-18T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),192900000,4,3267726000.00
+4,2026-09-18T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),432477391,8,7324117579.86
+4,2026-09-18T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en uvr),3788453413,45,36584812451.93
+32,2026-09-18T00:00:00.000,Comercial ordinario,Comerciales con recursos provenientes de redescuento,7712741687,1,147930385556.66
+32,2026-09-18T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en pesos),320000000,1,5728000000.0
+32,2026-09-18T00:00:00.000,Comercial ordinario,Empresarial en pesos,4546505862,504,101981854925.59
+32,2026-09-18T00:00:00.000,Comercial ordinario,Otros Comercial,36000000,1,880200000.00
+32,2026-09-18T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,13598351,21,379076042.37
+32,2026-09-18T00:00:00.000,Consumo,Consumo otros,245742080,13,5711132297.60
+32,2026-09-18T00:00:00.000,Consumo,Crédito rotativo,816618933,892,21618258606.74
+32,2026-09-18T00:00:00.000,Consumo,Libranza otros,12029568176,677,211727530927.16
+32,2026-09-18T00:00:00.000,Consumo,Libre inversión,28598323056,1776,614227883088.13
+32,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,1050508371,4443,28741128511.92
+32,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,540471734,1752,14813061433.08
+32,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),16433613,2,405106245.87
+32,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),20919735,5,625318946.50
+32,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),699139476,127,29112480305.64
+32,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),226367750,3,4344919346.08
+32,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),1075233156,17,33495399710.36
+32,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),18000000,1,463140000.00
+32,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),277560000,15,8808000400.00
+32,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),52857308,3,1175201670.36
+32,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),1836291526,93,65083902780.92
+32,2026-09-18T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),727020457,5,10824325027.00
+32,2026-09-18T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),2070976948,26,29418772180.43
+1,2026-09-25T00:00:00.000,Comercial especial,Comerciales especiales establecidos mediante leyes,6680867233,292,98217522252.26
+1,2026-09-25T00:00:00.000,Comercial ordinario,Comerciales con recursos provenientes de redescuento,84350095221,273,1352853091288.08
+1,2026-09-25T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en pesos),31811300877,26,430723608078.96
+1,2026-09-25T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en uvr),54341720335.08,16,218296234764.8756
+1,2026-09-25T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),22115847826,21,325191558282.11
+1,2026-09-25T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en uvr),52927362364.26,24,390672617965.5168
+1,2026-09-25T00:00:00.000,Comercial ordinario,Construcción - financiación de proyectos viales en pesos,1348265000,6,26888944200.00
+1,2026-09-25T00:00:00.000,Comercial ordinario,Empresarial en pesos,2164146366935.29,8029,33560448965778.1087
+1,2026-09-25T00:00:00.000,Comercial ordinario,Factoring,1528084233195.76,47604,22131798827979.7964
+1,2026-09-25T00:00:00.000,Comercial ordinario,Financiero e institucional,678018521228,31,9564071721541.19
+1,2026-09-25T00:00:00.000,Comercial ordinario,Leasing financiero - financiación inmuebles diferente de habitacional,86327041296,38,1425203646527.46
+1,2026-09-25T00:00:00.000,Comercial ordinario,Leasing financiero - financiación maquinaria y equipo,51911596774,74,826157082824.91
+1,2026-09-25T00:00:00.000,Comercial ordinario,Leasing financiero - financiación vehículos,68780965505.03,265,1122044666965.3127
+1,2026-09-25T00:00:00.000,Comercial ordinario,Leasing financiero - otros,49325366458,78,717689637309.91
+1,2026-09-25T00:00:00.000,Comercial ordinario,Oficial o Gobierno,352969819030.6,44,5430448620051.566
+1,2026-09-25T00:00:00.000,Comercial ordinario,Otros Comercial,46261080782,300,803933703028.75
+1,2026-09-25T00:00:00.000,Comercial ordinario,Otros Construcción (Colocacion en pesos),730771000,6,12296184960.00
+1,2026-09-25T00:00:00.000,Comercial ordinario,Sobregiro en cuenta corriente persona jurídica o persona natural,2915966206782.23,20355,68483986956589.4672
+1,2026-09-25T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,284342881141.14,500555,2693660797398.5627
+1,2026-09-25T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda no vis (colocación en pesos),3800000000,2,55100000000.0
+1,2026-09-25T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda no vis (colocación en uvr),21198960623,20,155742319828.25
+1,2026-09-25T00:00:00.000,Comercial preferencial o corporativo,Construcción de proyectos de vivienda  vis (colocación en uvr),66945248358,47,478455378420.94
+1,2026-09-25T00:00:00.000,Comercial preferencial o corporativo,Corporativo,2202439920603.02,3462,31986606679996.3626
+1,2026-09-25T00:00:00.000,Comercial preferencial o corporativo,Otros Construcción (Colocacion en UVR),1000000000,1,7500000000.0
+1,2026-09-25T00:00:00.000,Comercial tesoreria,Empresarial - Tesoreria,223430759680.07,2138,2919431137299.3463
+1,2026-09-25T00:00:00.000,Consumo,Consumo empleados,11972759357.92,1283,119865885125.0062
+1,2026-09-25T00:00:00.000,Consumo,Consumo otros,9201088871.48,2050,132692855204.0584
+1,2026-09-25T00:00:00.000,Consumo,Crédito rotativo,157595401604.52,96610,4164887306754.0605
+1,2026-09-25T00:00:00.000,Consumo,Créditos de consumo de bajo monto,11146123036,6956,609367710208.00
+1,2026-09-25T00:00:00.000,Consumo,Créditos educativos diferentes a libranza,13023975,3,308063664.25
+1,2026-09-25T00:00:00.000,Consumo,Libranza otros,777358988930.17,15938,14013478921861.3199
+1,2026-09-25T00:00:00.000,Consumo,Libre inversión,927791828982.55,46463,20412885433729.0812
+1,2026-09-25T00:00:00.000,Consumo,Sobregiro en cuenta corriente persona natural,55989805925.51,55695,1634772481332.1073
+1,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,451905741509.05,3122737,8690188270922.4773
+1,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,2353637804670.50,9944167,40988292294014.2460
+1,2026-09-25T00:00:00.000,Consumo,Vehículo,252221704552.02,3151,5112433950989.9901
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),8288753340,1236,155145467897.40
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),14798533745.48,3575,823425879545.5632
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano  (con recursos de redescuento),6531710800,976,123068405854.60
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),66395097041.70,17031,4064787751289.9575
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),28163027497.99,465,536958333195.9717
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),101453486057.68,1463,3082139796907.1752
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),46648888110,2097,852343888994.30
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),23704866817.68,1346,720619578482.8770
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),34917175276,1594,657819806801.56
+1,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),89419161579.31,4609,4106382588232.9708
+1,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),222986981986.52,949,3465156680879.418
+1,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en uvr),21500353730,81,201688919138.61
+1,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),142254286732.06,1300,2089140802398.8125
+1,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en uvr),62981833050,502,518332277437.81
+1,2026-09-25T00:00:00.000,Vivienda,Adquisición leasing habitacional no vis (colocación en pesos),60847271901,169,907797790326.66
+1,2026-09-25T00:00:00.000,Vivienda,Adquisición leasing habitacional no vis (colocación en uvr),3293301600,9,28046930960.00
+1,2026-09-25T00:00:00.000,Vivienda,Adquisición leasing habitacional vis (colocación en pesos),6349345680,42,88380865646.00
+1,2026-09-25T00:00:00.000,Vivienda,Adquisición leasing habitacional vis (colocación en uvr),150000000,1,1192500000.00
+1,2026-09-25T00:00:00.000,Vivienda,Construcción de vivienda individual no vis (colocación en pesos),6966339137,40,107085700751.00
+1,2026-09-25T00:00:00.000,Vivienda,Construcción de vivienda individual no vis (colocación en uvr),233430256,3,2272244406.4
+1,2026-09-25T00:00:00.000,Vivienda,Construcción de vivienda individual vis (colocación en pesos),1296697492,23,19684093075.8
+1,2026-09-25T00:00:00.000,Vivienda,Construcción de vivienda individual vis (colocación en uvr),89663000,2,846000700.0
+1,2026-09-25T00:00:00.000,Vivienda,Vivienda empleados,13897701108.29,60,90617900505.770
+2,2026-09-25T00:00:00.000,Comercial ordinario,Factoring,283123497.02,28,4496885838.8288
+4,2026-09-25T00:00:00.000,Comercial ordinario,Empresarial en pesos,92385955202,206,1645056048343.31
+4,2026-09-25T00:00:00.000,Comercial ordinario,Factoring,90586865658,2063,1740639792327.81
+4,2026-09-25T00:00:00.000,Comercial ordinario,Leasing financiero - otros,4000000000,1,84400000000.0
+4,2026-09-25T00:00:00.000,Comercial ordinario,Otros Comercial,1743021521,15,42558525871.53
+4,2026-09-25T00:00:00.000,Comercial ordinario,Otros Construcción (Colocacion en pesos),45000000,1,832050000.00
+4,2026-09-25T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,42384420,108,1232538933.60
+4,2026-09-25T00:00:00.000,Consumo,Consumo empleados,96700000,6,1016104000.00
+4,2026-09-25T00:00:00.000,Consumo,Créditos de consumo de bajo monto,41756942100.77,40877,1812045611559.8754
+4,2026-09-25T00:00:00.000,Consumo,Libranza otros,24831221448.31,1044,520799466119.7357
+4,2026-09-25T00:00:00.000,Consumo,Libre inversión,28570710811.96,3306,748586614032.5613
+4,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,225824392392.30,1884108,6209681130149.1753
+4,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,251254928744.73,1673840,6895835720990.5085
+4,2026-09-25T00:00:00.000,Consumo,Vehículo,35645929845,599,848000696303.43
+4,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),1102393899,304,67867511301.78
+4,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),3583188783.13,2854,241140315699.2771
+4,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),3404738167.20,115,103251284398.5148
+4,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),1185305049,81,38584458347.66
+4,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),3524039103.20,932,176057172474.1610
+4,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),95000000,2,1609300000.00
+4,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en uvr),215549425,1,1832170112.5
+4,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),186539690,4,3158395116.60
+4,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en uvr),2295692722,25,20680870951.36
+32,2026-09-25T00:00:00.000,Comercial ordinario,Comerciales con recursos provenientes de redescuento,1998158028,6,44900406760.31
+32,2026-09-25T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda no vis (colocación en pesos),2889937321,1,44071544145.25
+32,2026-09-25T00:00:00.000,Comercial ordinario,Construcción de proyectos de vivienda vis (colocación en pesos),500000000,1,8125000000.00
+32,2026-09-25T00:00:00.000,Comercial ordinario,Empresarial en pesos,5329910216,494,117373146265.84
+32,2026-09-25T00:00:00.000,Comercial ordinario,Financiero e institucional,1170000000,2,20286000000.0
+32,2026-09-25T00:00:00.000,Comercial ordinario,Tarjeta de crédito empresarial,24463243,22,682135582.41
+32,2026-09-25T00:00:00.000,Consumo,Consumo empleados,6995839,1,35678778.9
+32,2026-09-25T00:00:00.000,Consumo,Consumo otros,223751954,23,5583742012.70
+32,2026-09-25T00:00:00.000,Consumo,Crédito rotativo,1081061631,1003,28182147586.34
+32,2026-09-25T00:00:00.000,Consumo,Libranza otros,11890573011,676,209807511149.24
+32,2026-09-25T00:00:00.000,Consumo,Libre inversión,32936668229,1880,698080546857.82
+32,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,936033420,4388,25623303209.70
+32,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,527510984,1814,14387125404.03
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (con recursos de redescuento),28300000,4,574517000.00
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),74174525,11,2886266252.50
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano  (con recursos de redescuento),23183613,3,466237785.70
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),900742735,148,36096909462.54
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (con recursos de redescuento),355385044,4,7053320754.64
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),1319853879,21,44368419205.10
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo rural  (con recursos de redescuento),181479580,7,3787438281.41
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),236674402,12,7082738908.62
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano  (con recursos de redescuento),198440012,9,3900845612.22
+32,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),2300348503,118,80533552952.39
+32,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda no vis (colocación en pesos),1085260024,6,16295065366.00
+32,2026-09-25T00:00:00.000,Vivienda,Adquisición de vivienda vis (colocación en pesos),2125697127,35,31635003351.39
