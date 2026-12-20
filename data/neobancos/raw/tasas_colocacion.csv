@@ -4122,3 +4122,257 @@ tipo_entidad,codigo_entidad,fecha_corte,tipo_de_cr_dito,producto_de_cr_dito,tipo
 4,128,2026-08-28T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,98436278862.52,775212,2772613591575.9878
 4,129,2026-08-28T00:00:00.000,Consumo,Libranza otros,Natural,Femenino,4279679589,238,91477536864.31
 4,129,2026-08-28T00:00:00.000,Consumo,Libranza otros,Natural,Masculino,7092226312,320,153734475575.18
+1,65,2026-09-04T00:00:00.000,Comercial ordinario,Factoring,Jurídica,No aplica,2985254195.52,29,51726645887.1536
+1,65,2026-09-04T00:00:00.000,Comercial ordinario,Otros Comercial,Jurídica,No aplica,3000000000,1,41190000000.00
+1,65,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,8594660792.22,952,189971831590.1515
+1,65,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,11297679601.47,1147,247135386398.3114
+1,65,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,2447815122.92,18921,34173448423.1557
+1,65,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,4075527747.52,32518,48280668471.6658
+4,26,2026-09-04T00:00:00.000,Consumo,Consumo empleados,Natural,Femenino,2900000,1,29000000.0
+4,26,2026-09-04T00:00:00.000,Consumo,Consumo empleados,Natural,Masculino,136000000,2,1360000000.0
+4,26,2026-09-04T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,794607788,4233,45694006096.0
+4,26,2026-09-04T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,633143585,3453,36621275541.0
+4,26,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,864950000,91,24135650000.0
+4,26,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,1192250000,119,33212800000.0
+4,26,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Femenino,28586277733,106246,744008890170.0
+4,26,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Masculino,21387406997,78520,553028719598.0
+4,26,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,29605239957,113551,746412428399.0
+4,26,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,29359329251,103450,741271943906.0
+4,108,2026-09-04T00:00:00.000,Comercial ordinario,Empresarial en pesos,Jurídica,No aplica,2383073300,6,52201013684.00
+4,108,2026-09-04T00:00:00.000,Comercial ordinario,Factoring,Jurídica,No aplica,11200010619,298,204604344505.75
+4,108,2026-09-04T00:00:00.000,Comercial ordinario,Otros Construcción (Colocacion en pesos),Jurídica,No aplica,225000000,1,4158000000.00
+4,108,2026-09-04T00:00:00.000,Consumo,Libranza otros,Natural,Femenino,1948414010,83,35850817784.0
+4,108,2026-09-04T00:00:00.000,Consumo,Libranza otros,Natural,Masculino,2190942426,117,40313340638.4
+4,118,2026-09-04T00:00:00.000,Comercial ordinario,Otros Comercial,Natural,Femenino,100000000,1,2816000000.00
+4,118,2026-09-04T00:00:00.000,Comercial ordinario,Otros Comercial,Natural,Masculino,854000000,9,23601100000.00
+4,118,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,141200000,7,3693527000.00
+4,118,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,164159000,8,4367981260.00
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Femenino,257140000,72,16042487000.00
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Masculino,364730000,84,22871772500.00
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Femenino,688950000,178,42961033300.00
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Masculino,540540000,138,34396867600.00
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Femenino,339000000,6,12893800000.0
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Masculino,460000000,8,17828400000.0
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Femenino,443650000,26,14479655000.00
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Masculino,624350000,38,20375308000.00
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Femenino,363950000,21,19926010000.00
+4,118,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Masculino,252510000,13,13737179200.00
+4,124,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,3265099100,328,82635462875.00
+4,124,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,6063203537,591,152251598628.95
+4,127,2026-09-04T00:00:00.000,Comercial ordinario,Otros Comercial,Jurídica,No aplica,7100000,1,128936000.00
+4,127,2026-09-04T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,6742715.25,103,0.000
+4,127,2026-09-04T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,13449770.04,302,0.000
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Jurídica,No aplica,6161530,2,393352075.20
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Femenino,15843732,25,744910139.28
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Masculino,9256481,11,556671484.80
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Jurídica,No aplica,204377520.87,208,12952890193.3257
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Femenino,751481597.51,836,54816472339.6688
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Masculino,1016823118.89,1079,72200727344.8117
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Jurídica,No aplica,654993565.90,81,17657512446.8912
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Femenino,251459067,13,6466648342.99
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Masculino,155401516,11,5295378428.38
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Jurídica,No aplica,12213721,1,245862203.73
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Femenino,16239498,7,501666584.71
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Masculino,4700000,1,94611000.00
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Jurídica,No aplica,693418752.59,317,28681371971.0478
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Femenino,810545560,214,41567146463.35
+4,127,2026-09-04T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Masculino,1056550095.25,325,51871240878.5431
+4,128,2026-09-04T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,2206351937.04,1251,94355755480.4228
+4,128,2026-09-04T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,2398200782.08,1500,99663157726.1344
+4,128,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,2097967000,351,44534431460.00
+4,128,2026-09-04T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,2483127000,438,54166275200.00
+4,128,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Femenino,96095109848.84,746886,2681327396213.6798
+4,128,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Masculino,85004153312.13,790485,2327826294897.9996
+4,128,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,80726836203.13,546613,2275529802995.6354
+4,128,2026-09-04T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,110277947584.82,788355,3086668279908.5670
+4,129,2026-09-04T00:00:00.000,Consumo,Libranza otros,Natural,Femenino,4402150120,253,93660735904.78
+4,129,2026-09-04T00:00:00.000,Consumo,Libranza otros,Natural,Masculino,5444135615,279,116090504112.28
+1,65,2026-09-11T00:00:00.000,Comercial ordinario,Factoring,Jurídica,No aplica,5747917246.81,20,101603320792.9342
+1,65,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,6250182174.50,773,139486989949.6104
+1,65,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,9364121225.69,982,206642806793.6944
+1,65,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,2421646967.62,19028,33362464880.4429
+1,65,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,4103988234.07,33355,52153125209.6028
+4,26,2026-09-11T00:00:00.000,Consumo,Consumo empleados,Natural,Femenino,89763000,4,897630000.0
+4,26,2026-09-11T00:00:00.000,Consumo,Consumo empleados,Natural,Masculino,87113500,6,871135000.0
+4,26,2026-09-11T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,879500378,4272,51044368110.0
+4,26,2026-09-11T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,725341141,3645,42511817447.0
+4,26,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,1152150000,124,32338350000.0
+4,26,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,1374600000,143,38293050000.0
+4,26,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Femenino,26289512784,106827,698963174377.0
+4,26,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Masculino,19784107637,79559,527077542746.0
+4,26,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,27227928302,114439,699187192054.0
+4,26,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,27292679565,105155,700748742372.0
+4,108,2026-09-11T00:00:00.000,Comercial ordinario,Empresarial en pesos,Jurídica,No aplica,200000000,1,4446000000.00
+4,108,2026-09-11T00:00:00.000,Comercial ordinario,Factoring,Jurídica,No aplica,16453809156,417,314077987364.47
+4,108,2026-09-11T00:00:00.000,Consumo,Libranza otros,Natural,Femenino,2262839329,69,41523101687.15
+4,108,2026-09-11T00:00:00.000,Consumo,Libranza otros,Natural,Masculino,1786165403,78,32776135145.05
+4,118,2026-09-11T00:00:00.000,Comercial ordinario,Otros Comercial,Natural,Femenino,420000000,3,11047600000.00
+4,118,2026-09-11T00:00:00.000,Comercial ordinario,Otros Comercial,Natural,Masculino,220000000,2,5928800000.00
+4,118,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,93971000,4,2303688500.00
+4,118,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,35200000,6,929302000.00
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Femenino,424200000,115,26557178500.00
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Masculino,595246000,142,37397331400.00
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Femenino,956880000,250,60077690800.00
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Masculino,968170000,239,61217405700.00
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Femenino,583800000,9,22340260000.0
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Masculino,576800000,9,22318880000.0
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Femenino,430800000,24,14034324000.00
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Masculino,405050000,24,13216781500.00
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Femenino,417100000,24,23179340000.00
+4,118,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Masculino,414100000,21,22341860000.00
+4,124,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,3515641000,385,91510602740.00
+4,124,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,7883882497,749,200987268100.95
+4,127,2026-09-11T00:00:00.000,Comercial ordinario,Otros Comercial,Jurídica,No aplica,1000000,1,18160000.00
+4,127,2026-09-11T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,6750571.50,97,0.000
+4,127,2026-09-11T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,11384934.13,292,0.000
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Femenino,20976535,21,921409322.20
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Masculino,22825613,21,1191314602.40
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Jurídica,No aplica,183290486.66,277,11344839317.3743
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Femenino,662269171.56,871,46821611942.3820
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Masculino,837013253.29,1139,57034409762.4012
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Jurídica,No aplica,573112693.92,64,15106491546.2974
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Femenino,321896109,8,7381728223.38
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Masculino,89782383,6,2453263512.06
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Jurídica,No aplica,3131073,2,97282438.11
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Femenino,26862254,9,810849699.21
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Masculino,10510699,4,307071886.23
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Jurídica,No aplica,746599564.71,320,32628472645.5020
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Femenino,806852298.99,203,41504774344.0484
+4,127,2026-09-11T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Masculino,823370926.24,333,40935437177.7716
+4,128,2026-09-11T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,1848716695,1065,84230757070.00
+4,128,2026-09-11T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,2025848600.06,1191,91962476095.800
+4,128,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,1344868000,259,29856118240.00
+4,128,2026-09-11T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,1841598647,305,42059319292.60
+4,128,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Femenino,90972555812.96,774436,2527437182987.4007
+4,128,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Masculino,79653060436.16,810112,2164310956367.0160
+4,128,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,77149892143.96,564655,2160442990168.6211
+4,128,2026-09-11T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,105297503254.99,805852,2925899761563.3783
+4,129,2026-09-11T00:00:00.000,Consumo,Libranza otros,Natural,Femenino,4467302142,225,91971049588.61
+4,129,2026-09-11T00:00:00.000,Consumo,Libranza otros,Natural,Masculino,4757329842,257,98945656309.06
+1,65,2026-09-18T00:00:00.000,Comercial ordinario,Factoring,Jurídica,No aplica,3562922798.19,31,63906630287.8526
+1,65,2026-09-18T00:00:00.000,Comercial ordinario,Otros Comercial,Jurídica,No aplica,300000000,1,5310000000.0
+1,65,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,6446580028.36,724,143078803445.1551
+1,65,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,11023999343.71,1094,241898110931.0328
+1,65,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,2759205095.08,20934,40579643325.4897
+1,65,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,4370517142.72,35466,56559588593.2527
+4,26,2026-09-18T00:00:00.000,Consumo,Consumo empleados,Natural,Femenino,55000000,2,550000000.0
+4,26,2026-09-18T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,993471332,4393,58911167791.0
+4,26,2026-09-18T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,831677924,3855,49147788576.0
+4,26,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,1117900000,119,31036450000.0
+4,26,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,1691550000,164,46509950000.0
+4,26,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Femenino,28626958019,113455,766347875186.0
+4,26,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Masculino,21061516003,81987,561004403492.0
+4,26,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,31159356952,122982,804551424754.0
+4,26,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,29752507492,111061,772352905630.0
+4,108,2026-09-18T00:00:00.000,Comercial ordinario,Empresarial en pesos,Jurídica,No aplica,4013330000,9,85762341220.00
+4,108,2026-09-18T00:00:00.000,Comercial ordinario,Factoring,Jurídica,No aplica,13935775193,152,264404812622.20
+4,108,2026-09-18T00:00:00.000,Comercial ordinario,Factoring,Natural,Femenino,74372567,2,1450265056.5
+4,108,2026-09-18T00:00:00.000,Consumo,Libranza otros,Natural,Femenino,2924409066,89,53894561903.33
+4,108,2026-09-18T00:00:00.000,Consumo,Libranza otros,Natural,Masculino,3595358479,121,66288702732.53
+4,118,2026-09-18T00:00:00.000,Comercial ordinario,Otros Comercial,Natural,Masculino,1189800000,6,30775312000.00
+4,118,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,186299000,9,4964259500.00
+4,118,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,205925000,9,5530094760.00
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Femenino,448450000,113,27963257000.00
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Masculino,567990000,137,35450015700.00
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Femenino,845800000,219,53500481500.00
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Masculino,789026000,188,50398299540.00
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Femenino,458000000,8,17520800000.0
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Masculino,210000000,4,7968600000.0
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Femenino,412950000,24,13474558500.00
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Masculino,650300000,37,21219289000.00
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Femenino,333900000,17,18222684000.00
+4,118,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Masculino,352700000,21,19243072000.00
+4,124,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,3208998000,332,81631686480.00
+4,124,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,5957807150,627,153253216618.50
+4,127,2026-09-18T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,9479171.74,147,0.000
+4,127,2026-09-18T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,17297364.27,387,0.000
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Jurídica,No aplica,3000000,1,191520000.00
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Femenino,18399684,16,1136590099.56
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Masculino,18965038.8,32,818565949.026
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Jurídica,No aplica,231505486.35,288,16240152043.6386
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Femenino,649592164.25,864,48206839325.0986
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Masculino,763656426.94,1204,57387112607.7816
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Jurídica,No aplica,961000719.57,62,24341718951.3664
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Femenino,14002436,5,381040819.49
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Masculino,35657162.11,13,1045488222.3169
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Jurídica,No aplica,3800000,2,76494000.00
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Femenino,13361729,11,421163637.13
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Masculino,8742516,5,221227863.86
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Jurídica,No aplica,599153951.15,323,27313374625.1671
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Femenino,683618820,186,33011663710.42
+4,127,2026-09-18T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Masculino,1098774244.71,392,58295282370.3562
+4,128,2026-09-18T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,2775791142,1350,137392947574.02
+4,128,2026-09-18T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,2797083548.01,1476,138750936258.1205
+4,128,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,1983309000,314,48617441250.00
+4,128,2026-09-18T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,2096093000,347,51166875600.00
+4,128,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Femenino,96332688586.57,810909,2677725486521.4591
+4,128,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Masculino,83094669950.22,838624,2276404960480.2467
+4,128,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,79910476489.07,585279,2241508873940.2775
+4,128,2026-09-18T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,107807036490.33,823919,3002101120713.9683
+4,129,2026-09-18T00:00:00.000,Consumo,Libranza otros,Natural,Femenino,4588481787,242,96949630432.86
+4,129,2026-09-18T00:00:00.000,Consumo,Libranza otros,Natural,Masculino,4823078214,234,102505345880.41
+1,65,2026-09-25T00:00:00.000,Comercial ordinario,Factoring,Jurídica,No aplica,3359264375.84,28,60923296899.5958
+1,65,2026-09-25T00:00:00.000,Comercial ordinario,Otros Comercial,Jurídica,No aplica,3418010948,6,58193873806.64
+1,65,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,6310457702.83,667,140160449153.1193
+1,65,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,8475564285.34,927,189999951268.5763
+1,65,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,3326637278.57,22244,51478999878.2018
+1,65,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,5249762396.94,37333,67462662114.2626
+4,26,2026-09-25T00:00:00.000,Consumo,Consumo empleados,Natural,Femenino,21000000,1,210000000.0
+4,26,2026-09-25T00:00:00.000,Consumo,Consumo empleados,Natural,Masculino,69500000,4,695000000.0
+4,26,2026-09-25T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,1071283151,4735,63998000252.0
+4,26,2026-09-25T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,833531481,3848,49820476487.0
+4,26,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,1189930000,129,33499320000.0
+4,26,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,1591370000,154,44108930000.0
+4,26,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Femenino,28678776312,111410,772001489692.0
+4,26,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Masculino,21536788590,82190,577825498198.0
+4,26,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,32284189053,124271,837178728466.0
+4,26,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,32169057476,113428,835033809363.0
+4,108,2026-09-25T00:00:00.000,Comercial ordinario,Empresarial en pesos,Jurídica,No aplica,5200714474,8,98018513995.00
+4,108,2026-09-25T00:00:00.000,Comercial ordinario,Factoring,Jurídica,No aplica,10024078961,263,192072489501.18
+4,108,2026-09-25T00:00:00.000,Comercial ordinario,Otros Construcción (Colocacion en pesos),Jurídica,No aplica,45000000,1,832050000.00
+4,108,2026-09-25T00:00:00.000,Consumo,Libranza otros,Natural,Femenino,2872027525,119,52944317527.36
+4,108,2026-09-25T00:00:00.000,Consumo,Libranza otros,Natural,Masculino,3608272065,136,66498143229.10
+4,118,2026-09-25T00:00:00.000,Comercial ordinario,Leasing financiero - otros,Jurídica,No aplica,4000000000,1,84400000000.0
+4,118,2026-09-25T00:00:00.000,Comercial ordinario,Otros Comercial,Jurídica,No aplica,90000000,1,2496600000.00
+4,118,2026-09-25T00:00:00.000,Comercial ordinario,Otros Comercial,Natural,Femenino,130000000,2,3606200000.00
+4,118,2026-09-25T00:00:00.000,Comercial ordinario,Otros Comercial,Natural,Masculino,963000000,11,26414540000.00
+4,118,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,236847000,12,6350726480.00
+4,118,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,332187430,17,8722017053.20
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Femenino,475650000,118,29338865500.00
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Masculino,589330000,151,36600826000.00
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Femenino,1043830000,253,65467681500.00
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Masculino,952081000,230,60145249070.00
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Femenino,453800000,9,17386280000.0
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Masculino,849000000,15,31367000000.0
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Femenino,428500000,25,13981955000.00
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Masculino,724900000,44,23653487000.00
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Femenino,443100000,27,24524100000.00
+4,118,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Masculino,574000000,28,30931600000.00
+4,124,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,3341225079,331,86182973263.44
+4,124,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,5913314000,559,148160170000.00
+4,127,2026-09-25T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,9364012.19,164,0.000
+4,127,2026-09-25T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,13428922.70,349,0.000
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Jurídica,No aplica,540000,1,34473600.00
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Femenino,12237018,12,771000169.62
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo rural (sin recursos de redescuento),Natural,Masculino,24636881,22,1122346032.16
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Jurídica,No aplica,155090760.24,244,10941529142.0882
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Femenino,615904606.95,855,44900618354.9695
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito popular productivo urbano (sin recursos de redescuento),Natural,Masculino,816282415.94,1272,59685237632.2194
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Jurídica,No aplica,895996615.02,55,23922292718.8106
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Femenino,163737661,5,4195069668.02
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo de mayor monto (sin recursos de redescuento),Natural,Masculino,290441840.18,21,8039678446.3142
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Femenino,9718134,8,271789523.38
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo rural (sin recursos de redescuento),Natural,Masculino,22186915,4,677226824.28
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Jurídica,No aplica,824831958.78,327,35933034050.3665
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Femenino,626782766.36,190,32783897630.0692
+4,127,2026-09-25T00:00:00.000,Crédito productivo,Crédito productivo urbano (sin recursos de redescuento),Natural,Masculino,1016093365.06,359,50810395657.7853
+4,128,2026-09-25T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Femenino,2260758999.99,1235,112580202129.4795
+4,128,2026-09-25T00:00:00.000,Consumo,Créditos de consumo de bajo monto,Natural,Masculino,2658874888.79,1491,130890103931.5441
+4,128,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Femenino,2068004916,336,51024916552.80
+4,128,2026-09-25T00:00:00.000,Consumo,Libre inversión,Natural,Masculino,2476639527.17,371,60807979359.8499
+4,128,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Femenino,94125104607.20,829699,2621667055414.8933
+4,128,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos hasta 2 SMMLV,Natural,Masculino,81420988827.10,860420,2236908991561.7020
+4,128,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Femenino,78700028058.66,590337,2208513723364.4291
+4,128,2026-09-25T00:00:00.000,Consumo,Tarjeta de crédito para ingresos superiores a 2 SMMLV,Natural,Masculino,107358465569.07,842763,2998159770622.4094
+4,129,2026-09-25T00:00:00.000,Consumo,Libranza otros,Natural,Femenino,4229132761,231,90036697980.65
+4,129,2026-09-25T00:00:00.000,Consumo,Libranza otros,Natural,Masculino,6111533802,294,133140946240.61
